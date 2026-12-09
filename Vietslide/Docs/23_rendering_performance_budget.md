@@ -84,3 +84,17 @@ Each report includes commit SHA, build mode, device/browser, test fixture versio
 - Cached and uncached transitions are not conflated.
 - Memory is measured across repeated open/back cycles.
 - Budget changes are versioned and justified by benchmark evidence.
+
+
+## 10. Metric definitions and benchmark acceptance
+
+The terms in section 3 are measured as follows:
+
+- Frame time: duration between consecutive presented frames, measured from browser performance/frame instrumentation; report p50/p95/p99. FPS is derived from presented frame intervals, not requested render-loop callbacks.
+- Input-to-visible-response: elapsed time from timestamped pointer/keyboard input to the first presented frame showing the corresponding selection/feedback state.
+- Transition latency: cached transition is measured from accepted transition request to committed child frame when all required assets are already resident. Uncached asset/network preparation is reported separately.
+- Renderer memory attributable to active scene: report JS heap delta and GPU/texture memory separately where the platform exposes them; also report decoded image/texture bytes and retained resources after repeated open/back cycles. Do not combine these into an unlabeled single memory number.
+- Compressed exploration JS transfer: sum of exploration-specific JavaScript chunks transferred over the network, reported separately for gzip and Brotli according to actual response encoding. Exclude unrelated Next.js application chunks and do not compare differently compressed builds.
+- Visible display-object count: number of renderer display objects participating in the active scene render traversal; do not count DOM overlays, hidden pooled objects, or the d3-geo map in the Pixi scene count. Report those separately if relevant.
+
+Every benchmark report must include exact device model, OS/build, browser/version, viewport CSS dimensions, DPR, power mode, network profile, scene/manifest hash, cold/warm cache state, run duration, sample count, and measurement tooling. A target becomes a release gate only after a baseline report records reproducible measurements on the stated device class. Provisional targets remain advisory until that evidence exists.
