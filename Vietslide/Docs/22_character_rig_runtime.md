@@ -87,3 +87,30 @@ At build time validate required slots, asset references, anchor sets, compatible
 - Pronoun resolution is independent of character rendering.
 - Appearance changes do not mutate learning or curriculum state.
 - Invalid combinations fail predictably with an explicit fallback/error.
+
+
+## 10. Canonical slot mapping to document 09
+
+The broad slots in section 3 are grouping concepts only; they are not the serialized rig slot enum. The canonical source layers and their exact SVG IDs are defined by document 09. Runtime slot identity must preserve these layers:
+
+| Canonical slot ID | Document 09 SVG layer | Group |
+|---|---|---|
+| shadowGround | char_shadow_ground | body |
+| hairBack | char_hair_back | hair |
+| legs | char_legs | body |
+| torsoBase | char_torso_base | body |
+| outfit | char_outfit | outfit |
+| arms | char_arms | body |
+| head | char_head | body |
+| headShape | head_shape | body |
+| eyes | face_eyes | expression |
+| mouth | face_mouth | expression |
+| hairFront | char_hair_front | hair |
+| headgear | char_headgear | accessory |
+| statusBadge | char_status_badge | accessory |
+
+A runtime schema must represent every listed layer; the five broad grouping labels must not collapse or discard the independently variable source layers. Existing age/base-rig, expression, outfit, and crop categories from document 09 remain unchanged.
+
+### 10.1 Anchor set resolution
+
+anchorSetId refers to a versioned anchor-set record in the compiled character-rig manifest, not an implicit constant from document 09. The record contains named finite coordinates in the 120×220 logical character coordinate system (or the documented portrait crop mapping). Every interchangeable part declares the anchor-set ID it was authored against. The compiler rejects missing IDs, missing required anchors, and incompatible anchor-set versions; runtime does not synthesize offsets. Exact anchor coordinates must be authored with the character asset and are not guessed by this specification.
