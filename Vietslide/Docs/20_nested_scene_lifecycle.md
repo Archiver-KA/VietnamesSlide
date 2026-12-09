@@ -115,3 +115,10 @@ The implementation may use more granular internal states, but externally observa
 - Double activation cannot duplicate stack entries.
 - Child disposal cannot destroy parent/shared assets.
 - Learning state is unchanged by navigation alone.
+
+
+## 11. Concurrency clarification: frozen parent during prepare
+
+During resolving and preparing, parent scene input is disabled as specified in step 4. Therefore the parent camera cannot be panned by ordinary user input during that interval. The stale-parent guard protects against external state replacement, viewport/camera updates from the application shell, another authorized SceneManager command, or a superseding request—not against a user pan that the disabled input contract forbids.
+
+A test for stale parent state must inject a versioned external SceneManager update or superseding request while preparation is pending. It must not ask a user to pan the parent while input is disabled. Parent snapshot creation remains after successful preparation and before the atomic child commit.
