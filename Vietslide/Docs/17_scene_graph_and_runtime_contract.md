@@ -146,3 +146,87 @@ A build-time validator must check graph integrity, asset references, hotspot tar
 - Runtime emits intents and does not write learning state.
 - Scene serialization contains domain data only, never renderer instances.
 - A scene manifest can be versioned and validated independently of the application bundle.
+
+
+## 10. Canonical schema and runtime binding (normative)
+
+### 10.1 Persisted hotspot contract
+
+The persisted hotspot type is the existing VectorHotspot from document 03 and MapNode.hotspotsJson from document 02:
+
+~~~ts
+interface VectorHotspot {
+  hotspotId: string;
+  targetNodeId: string;
+  label: LocalizedText;
+}
+~~~
+
+Do not persist the illustrative id / sceneNodeId / geometryAssetId / target / accessibleLabelKey / enabled shape shown in the earlier conceptual snippet as a replacement. The SVG convention remains <g id="hotspot_<name>" data-target-node="<node_id>">; its id maps to hotspotId, and data-target-node maps to targetNodeId. label remains localized data from the canonical schema.
+
+The compiler emits runtime-only geometry metadata keyed by hotspotId. The runtime binding is:
+
+~~~ts
+type RuntimeHotspotBinding = {
+  hotspotId: string;
+  geometryId: string;       // compiler output, not persisted in MapNode.hotspotsJson
+  priority?: number;        // optional authored priority; no priority field is added to VectorHotspot
+};
+~~~
+
+A hotspot is actionable only when the persisted hotspot, SVG/manifest geometry, and target MapNode all resolve. Missing or mismatched records fail closed. If no explicit priority is supplied, ties are resolved by stable lexical hotspotId order. Never infer the target from the SVG element's visual position.
+
+### 10.2 Scene graph discriminated union
+
+The earlier illustrative SceneNodeBase | SceneAssetNode | SceneGroupNode union is superseded. Every serialized node must have a concrete discriminator; a bare base node is invalid.
+
+~~~ts
+type SceneNodeBase = {
+  sceneNodeId: string;
+  parentId: string | null;
+  transform: SceneTransform;
+  visible: boolean;
+  zIndex: number;
+};
+
+type SceneAssetNode = SceneNodeBase & {
+  kind: "asset";
+  assetId: string;
+};
+
+type SceneGroupNode = SceneNodeBase & {
+  kind: "group";
+  children: string[];
+};
+
+type SceneNode = SceneAssetNode | SceneGroupNode;
+~~~
+
+SceneDefinition.nodes is Record<string, SceneNode>; each record key must equal sceneNodeId. A group may contain only existing child IDs, and each child has at most one parent.
+
+### 10.3 MapNode-to-scene resolver
+
+The existing database field MapNode.sceneAssetId is retained. Its value is the stable lookup key for a published SceneDefinition/scene manifest; despite the historical field name, it is not a raw SVG file path. The resolver maps MapNode.id + MapNode.sceneAssetId to published SceneDefinition.id + version + manifestHash.
+
+No new MapNode.sceneId field, duplicate scene pointer, or client-side inferred mapping is introduced. MapNode.hotspotsJson remains the canonical persisted hotspot array. Scene reuse is allowed only when the resolved manifest and hotspot geometry bindings are valid for that MapNode.
+
+### 10.4 Camera and coordinate contract
+
+~~~ts
+type ViewportState = {
+  widthCssPx: number;
+  heightCssPx: number;
+  devicePixelRatio: number;
+};
+
+type CameraState = {
+  x: number;
+  y: number;
+  zoom: number;
+  rotationRad: number;
+};
+~~~
+
+The authored logical viewport is SceneDefinition.viewport (normally 800×450 for scene artwork per document 05). Scene origin is top-left; +X points right and +Y points down; units are logical scene units. Viewport dimensions are CSS pixels; DPR affects backing-store resolution only. Apply transforms in this order: local pivot/scale/rotation/translation, parent transforms from child to root, camera transform, then viewport-to-CSS-pixel mapping. Hit testing applies the exact inverse transform chain from CSS pointer coordinates to scene coordinates. Camera rotation defaults to zero. Non-finite values, zero/negative zoom, and invalid viewport dimensions are rejected.
+
+The geographic Layer 0 map continues to use d3-geo/TopoJSON and its geographic coordinate convention; these scene-space rules do not redefine map coordinates.
