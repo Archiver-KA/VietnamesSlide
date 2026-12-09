@@ -14,6 +14,16 @@ export type Dialect = "NORTHERN" | "SOUTHERN";
 
 export type CefrLevel = "PRE_A1" | "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
 
+// Canonical six-tone identity for tone definitions and visualizer examples.
+// This is distinct from VocabItem.tonePattern, which stores word-level phonetic metadata.
+export type VietnameseToneId =
+  | "NGANG"
+  | "HUYEN"
+  | "SAC"
+  | "HOI"
+  | "NGA"
+  | "NANG";
+
 export type AccessTier = "FREE" | "PRO";
 
 export type SubscriptionStatus = "ACTIVE" | "PAST_DUE" | "CANCELED" | "EXPIRED";
