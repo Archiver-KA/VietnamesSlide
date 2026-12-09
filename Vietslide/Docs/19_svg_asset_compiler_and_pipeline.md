@@ -42,7 +42,7 @@ Sanitization is not a substitute for output encoding. Runtime must load only com
 
 Visible artwork and interaction geometry are separate artifacts. A hotspot has a stable `hotspot_<name>` identity according to the style guide, but the hotspot geometry must be emitted as explicit metadata or a dedicated hit-area asset. Do not infer hit regions from arbitrary decorative SVG paths at runtime.
 
-Geometry is stored in the same logical coordinate system as its SceneDefinition. The compiler verifies that hotspot geometry is finite, non-empty, and within allowed bounds. Overlap is allowed only when the scene author supplies deterministic priority.
+Geometry is stored in the same logical coordinate system as its SceneDefinition. The compiler verifies that hotspot geometry is finite, non-empty, and within allowed bounds. Overlapping hit regions are resolved by the stable lexical `hotspotId` ordering defined in document 17; do not emit or depend on an author-supplied priority field.
 
 ## 6. Character asset handling
 
