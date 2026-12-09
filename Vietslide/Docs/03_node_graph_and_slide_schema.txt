@@ -1,0 +1,186 @@
+// ============================================================================
+// Node Graph & Slide-as-Code Schema (TypeScript + Sample JSON)
+// ============================================================================
+
+export type SourceLang = "en" | "ja" | "ko";
+export type CefrLevel = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
+
+export interface LocalizedText {
+  en: string;
+  ja: string;
+  ko: string;
+}
+
+export interface VectorHotspot {
+  hotspotId: string;        // Trùng với id của &lt;g&gt; trong SVG scene
+  targetNodeId: string;     // Node đích sẽ zoom tới khi nhấp
+  label: LocalizedText;
+  requiredParentPassPct: number; // vd: 75 (Mastery Gate)
+}
+
+export interface MapNodeSchema {
+  id: string;
+  arcId: string;
+  parentId: string | null;
+  layer: 1 | 2 | 3 | 4;
+  cefrLevel: CefrLevel;
+  accessTier: "FREE" | "PRO";
+  passThresholdPct: number; // 70 - 80
+  titleVi: string;
+  titleLocalized: LocalizedText;
+  mapCoords?: [number, number]; // [lng, lat] cho bản đồ Layer 0 / chuyển vùng
+  sceneAssetId: string;
+  hotspots: VectorHotspot[];
+  slides: SlideDefinition[];
+}
+
+export type SlideDefinition =
+  | IntroSceneSlide
+  | ToneVisualizerSlide
+  | PronounMapSlide
+  | SentenceBuilderSlide;
+
+export interface IntroSceneSlide {
+  id: string;
+  type: "IntroSceneSlide";
+  title: LocalizedText;
+  characters: Array<{ id: string; mood: "happy" | "curious" | "confused" }>;
+  dialogue: {
+    speakerId: string;
+    fullTextVi: string;
+    audioUrl: string;
+    translation: LocalizedText;
+    tokens: Array<{
+      word: string;
+      ipa: string;
+      tone: string;
+      meaning: LocalizedText;
+      vocabId?: string;
+    }>;
+  };
+  maxPoints: number;
+}
+
+export interface ToneVisualizerSlide {
+  id: string;
+  type: "ToneVisualizerSlide";
+  title: LocalizedText;
+  tones: Array<{
+    id: string;
+    nameVi: string;
+    example: string;
+    svgPath: string;
+    color: string;
+    audioUrl: string;
+    meaning: LocalizedText;
+  }>;
+  quiz: {
+    prompt: LocalizedText;
+    targetWord: string;
+    options: Array<{ id: string; label: LocalizedText }>;
+    correctId: string;
+    explanation: LocalizedText;
+  };
+  maxPoints: number;
+  penaltyOnRetry: number;
+}
+
+export interface PronounMapSlide {
+  id: string;
+  type: "PronounMapSlide";
+  title: LocalizedText;
+  scenario: LocalizedText;
+  options: Array<{
+    id: string;
+    textVi: string;
+    characterMood: "happy" | "confused";
+    isCorrect: boolean;
+    feedback: LocalizedText;
+  }>;
+  maxPoints: number;
+  penaltyOnRetry: number;
+}
+
+export interface SentenceBuilderSlide {
+  id: string;
+  type: "SentenceBuilderSlide";
+  title: LocalizedText;
+  targetMeaning: LocalizedText;
+  wordBank: string[];
+  correctOrder: string[];
+  grammarTip: LocalizedText;
+  maxPoints: number;
+  penaltyOnRetry: number;
+}
+
+// ============================================================================
+// SAMPLE JSON: TUYẾN CÀ PHÊ (Layer 1 Sài Gòn -> Layer 2 Ly Cà Phê)
+// ============================================================================
+export const SAMPLE_SAIGON_NODE: MapNodeSchema = {
+  id: "node_sg_l1_cafe_intro",
+  arcId: "arc_coffee_journey",
+  parentId: null,
+  layer: 1,
+  cefrLevel: "A1",
+  accessTier: "FREE",
+  passThresholdPct: 75,
+  titleVi: "Sài Gòn: Quán cà phê vỉa hè",
+  titleLocalized: {
+    en: "Saigon: Sidewalk Café",
+    ja: "サイゴン：路上のカフェ",
+    ko: "사이공: 길거리 카페"
+  },
+  mapCoords: [106.7009, 10.7769],
+  sceneAssetId: "scene_sidewalk_cafe",
+  hotspots: [
+    {
+      hotspotId: "hotspot_coffee_glass",
+      targetNodeId: "node_sg_l2_order_coffee",
+      label: {
+        en: "Zoom into Iced Milk Coffee (A2)",
+        ja: "ベトナムコーヒーを拡大して学ぶ (A2)",
+        ko: "연유 아이스 커피 확대해서 배우기 (A2)"
+      },
+      requiredParentPassPct: 75
+    }
+  ],
+  slides: [
+    {
+      id: "s1",
+      type: "IntroSceneSlide",
+      title: {
+        en: "Greeting at a sidewalk café",
+        ja: "路上のカフェでの挨拶",
+        ko: "길거리 카페에서의 인사"
+      },
+      characters: [
+        { id: "co_lan", mood: "happy" },
+        { id: "alex", mood: "curious" }
+      ],
+      dialogue: {
+        speakerId: "alex",
+        fullTextVi: "Chào cô, cho cháu một ly cà phê sữa đá.",
+        audioUrl: "https://www.google.com/search?q=https://cdn.example.com/audio/sg\_l1\_s1\_full.mp3",
+        translation: {
+          en: "Hello ma'am, please give me one iced milk coffee.",
+          ja: "こんにちは（おばさん）、アイスミルクコーヒーを1杯ください。",
+          ko: "안녕하세요(아주머니), 연유 아이스 커피 한 잔 주세요."
+        },
+        tokens: [
+          {
+            word: "cà phê sữa đá",
+            ipa: "kaː˨˩ fe˧˧ sɨə˧ˀ˥ ɗaː˧˥",
+            tone: "Huyền-Ngang-Ngã-Sắc",
+            vocabId: "voc_caphe_suada",
+            meaning: {
+              en: "iced milk coffee",
+              ja: "ベトナム風練乳アイスコーヒー",
+              ko: "연유 아이스 커피"
+            }
+          }
+        ]
+      },
+      maxPoints: 10
+    }
+  ]
+};
