@@ -38,7 +38,7 @@ type ToneContour = {
 
 type ToneExample = {
   id: string;
-  toneId: string;
+  toneId: VietnameseToneId;
   audioAssetId: string;
   locale: string;
   dialect?: string;
