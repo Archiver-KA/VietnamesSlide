@@ -85,3 +85,10 @@ Before adoption, benchmark representative low-end mobile and desktop scenes agai
 - Shared assets survive child-scene disposal.
 - No unsafe dynamic SVG injection path exists.
 - Renderer meets the provisional budgets in document 23 or the budgets are revised using recorded measurements.
+
+
+## 11. Concrete adapter types and authority
+
+The RendererOptions, ViewportState, and CameraState names in the adapter are defined by document 17, section 10.4 and the renderer's mount options contract. Document 17's logical scene coordinate system and transform order are normative for rendering and hit testing.
+
+A call to loadScene is permitted only with a resolved, immutable scene manifest. A call to setCamera updates the renderer projection only; SceneManager remains the authoritative owner of camera state. The renderer must not commit a navigation request or treat OPEN_MAP_NODE as an authorization result. The application performs the backend gate defined in documents 01, 10, and 16 before committing a curriculum child MapNode.
