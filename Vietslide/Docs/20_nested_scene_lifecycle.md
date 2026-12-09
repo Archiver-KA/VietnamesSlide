@@ -44,17 +44,15 @@ The shape is illustrative. Use the repository's canonical state conventions and 
 ## 3. Open-child transition
 
 1. Validate the source hotspot and target MapNode against the active scene manifest.
-2. Resolve the target MapNode and determine whether the existing backend unlock gate applies (document 01: Layer >= 2).
-3. For a gated MapNode, request authorization from the existing backend node-open/unlock operation; do not trust client-calculated mastery, entitlement, quota, or progress state. If denied, abort with the active scene and stack unchanged.
+2. Create a unique transition request identity; set transition status to resolving and disable scene input before starting asynchronous work.
+3. Determine whether the existing backend unlock gate applies (document 01: Layer >= 2). For a gated MapNode, request authorization from the existing backend node-open/unlock operation; do not trust client-calculated mastery, entitlement, quota, or progress state. If denied, clear the pending transition and restore parent input; leave the active scene and stack unchanged.
 4. Resolve the authorized target MapNode to a SceneDefinition and published manifest version.
-5. Create a unique transition request identity.
-6. Mark the transition as resolving/preparing; disable scene input.
-7. Preload required manifest assets and prepare the child runtime context.
-8. Validate that the request is still current and the parent context has not been replaced.
-9. Snapshot the committed parent context.
-10. Atomically push the parent snapshot and commit the child as active.
-11. Set the child camera to its authored initial state.
-12. Re-enable input after the transition reaches its committed state.
+5. Preload required manifest assets and prepare the child runtime context.
+6. Validate that the request is still current and the parent context has not been replaced.
+7. Snapshot the committed parent context.
+8. Atomically push the parent snapshot and commit the child as active.
+9. Set the child camera to its authored initial state.
+10. Re-enable input after the transition reaches its committed state.
 
 Do not push the parent snapshot before successful preparation. Otherwise a failed child load can leave an invalid stack entry.
 
@@ -79,7 +77,7 @@ Only one transition owner may commit navigation state. Double-clicks, repeated k
 ## 6. Failure handling
 
 On resolve, preload, or prepare failure:
-- clear the pending transition state;
+- clear the pending transition state (including backend authorization denial);
 - restore input to the previously active scene;
 - keep the previous active context and stack unchanged;
 - expose a localized, recoverable error;
