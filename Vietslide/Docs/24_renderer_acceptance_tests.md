@@ -123,14 +123,3 @@ A renderer release is blocked when:
 ## 13. Test ownership
 
 Scene Runtime owns graph, rendering, input, and disposal tests. Asset Pipeline owns SVG and manifest validation. Learning Engine owns learning-state tests. Application integration owns navigation routing, localization, and accessibility. A test may span components, but its authoritative assertion must remain with the subsystem that owns the state.
-
-
-## 14. NL-04 concurrency test correction
-
-Replace the earlier NL-04 scenario (“Open child, pan parent before commit race”) with:
-
-| ID | Scenario | Expected result |
-|---|---|---|
-| NL-04 | While child preparation is pending and parent input is disabled, inject a newer versioned parent-context update or superseding SceneManager request through the authorized application/test seam | The stale preparation cannot commit over the newer state; acquired stale resources are released; no duplicate stack entry is created |
-
-The test must not simulate a user pan during the input-disabled interval. A separate ordinary pan test belongs to the idle parent-scene input state.
