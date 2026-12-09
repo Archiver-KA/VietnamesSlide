@@ -20,7 +20,7 @@ All persisted entities use stable opaque IDs. IDs are not array indexes, display
 | SlideDefinition | `slideId` | Instructional content |
 | Asset | `assetId` | Versioned visual/audio resource |
 
-A scene node may reference an asset. A hotspot may reference a MapNode or SlideDefinition. These references must be explicit typed references, not overloaded string fields.
+A scene node may reference an asset. A persisted VectorHotspot targets a MapNode only through targetNodeId, as defined in document 03. Do not infer slide or informational targets from this schema.
 
 ## 3. Suggested TypeScript contract
 
@@ -36,10 +36,6 @@ type SceneReference = {
 
 type MapNodeReference = {
   mapNodeId: Id;
-};
-
-type SlideReference = {
-  slideId: Id;
 };
 
 type SceneTransform = {
@@ -72,21 +68,15 @@ type SceneGroupNode = SceneNodeBase & {
 
 type SceneNode = SceneAssetNode | SceneGroupNode;
 
-type HotspotTarget =
-  | { kind: "map-node"; target: MapNodeReference }
-  | { kind: "slide"; target: SlideReference }
-  | { kind: "info"; contentKey: string };
-
 // VectorHotspot is the persisted type from document 03.
 // SceneDefinition stores runtime geometry bindings, not a second persisted hotspot schema.
 type RuntimeHotspotBinding = {
   hotspotId: Id;
   geometryId: Id;
-  priority?: number;
 };
 
 type SceneDefinition = {
-  id: Id;
+  sceneId: Id;
   version: number;
   viewport: { width: number; height: number };
   rootNodeIds: Id[];
@@ -106,16 +96,17 @@ The snippet is illustrative and does not supersede the repository's existing sha
 4. The parent/child graph is acyclic.
 5. Every root node has `parentId = null`.
 6. Every asset reference resolves in the scene's asset manifest.
-7. Every hotspot references an existing scene node and valid geometry asset.
-8. Every hotspot target resolves to the declared target type.
-9. A scene cannot directly mutate another scene's graph.
+7. Every persisted VectorHotspot resolves exactly one runtime geometry binding by hotspotId.
+8. Every geometry binding resolves to valid geometry within the scene viewport.
+9. Every VectorHotspot.targetNodeId resolves to an existing MapNode; otherwise the hotspot is rejected.
 10. Runtime-only display objects are never serialized as authored scene data.
+A scene cannot directly mutate another scene's graph.
 
 ## 5. Coordinate and hit-test contract
 
 Scene geometry is authored in a fixed logical viewport. Renderer resolution and device pixel ratio affect rasterization, not authored coordinates. The runtime transforms pointer coordinates from screen space into scene space before hit testing.
 
-Hit testing must use the hotspot geometry, not the visible illustration bounds unless those bounds are explicitly designated as the hit area. Decorative nodes are non-interactive by default. Overlapping hotspots require deterministic priority: explicit authored priority first, then stable ID ordering as a tie-breaker. Do not rely on incidental display-list insertion order.
+Hit testing must use the hotspot geometry, not the visible illustration bounds unless those bounds are explicitly designated as the hit area. Decorative nodes are non-interactive by default. Overlapping hotspots are resolved by stable lexical hotspotId order. Do not rely on incidental display-list insertion order or introduce an unpersisted priority field.
 
 ## 6. Event contract
 
@@ -171,11 +162,10 @@ The compiler emits runtime-only geometry metadata keyed by hotspotId. The runtim
 type RuntimeHotspotBinding = {
   hotspotId: string;
   geometryId: string;       // compiler output, not persisted in MapNode.hotspotsJson
-  priority?: number;        // optional authored priority; no priority field is added to VectorHotspot
 };
 ~~~
 
-A hotspot is actionable only when the persisted hotspot, SVG/manifest geometry, and target MapNode all resolve. Missing or mismatched records fail closed. If no explicit priority is supplied, ties are resolved by stable lexical hotspotId order. Never infer the target from the SVG element's visual position.
+A hotspot is actionable only when the persisted hotspot, SVG/manifest geometry, and target MapNode all resolve. Missing or mismatched records fail closed. Overlapping hit regions are resolved by stable lexical hotspotId order. Never infer the target from the SVG element's visual position.
 
 ### 10.2 Scene graph discriminated union
 
@@ -183,7 +173,7 @@ The discriminated union defined in section 3 is normative. Every serialized node
 
 ### 10.3 MapNode-to-scene resolver
 
-The existing database field MapNode.sceneAssetId is retained. Its value is the stable lookup key for a published SceneDefinition/scene manifest; despite the historical field name, it is not a raw SVG file path. The resolver maps MapNode.id + MapNode.sceneAssetId to published SceneDefinition.id + version + manifestHash.
+The existing database field MapNode.sceneAssetId is retained. Its value is the stable lookup key for a published SceneDefinition/scene manifest; despite the historical field name, it is not a raw SVG file path. The resolver maps MapNode.id + MapNode.sceneAssetId to published SceneDefinition.sceneId + version + manifestHash.
 
 No new MapNode.sceneId field, duplicate scene pointer, or client-side inferred mapping is introduced. MapNode.hotspotsJson remains the canonical persisted hotspot array. Scene reuse is allowed only when the resolved manifest and hotspot geometry bindings are valid for that MapNode.
 
