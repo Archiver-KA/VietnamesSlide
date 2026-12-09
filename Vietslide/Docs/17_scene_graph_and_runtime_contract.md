@@ -75,13 +75,12 @@ type HotspotTarget =
   | { kind: "slide"; target: SlideReference }
   | { kind: "info"; contentKey: string };
 
-type VectorHotspot = {
-  id: Id;
-  sceneNodeId: Id;
-  geometryAssetId: Id;
-  target: HotspotTarget;
-  accessibleLabelKey: string;
-  enabled: boolean;
+// VectorHotspot is the persisted type from document 03.
+// SceneDefinition stores runtime geometry bindings, not a second persisted hotspot schema.
+type RuntimeHotspotBinding = {
+  hotspotId: Id;
+  geometryId: Id;
+  priority?: number;
 };
 
 type SceneDefinition = {
@@ -89,8 +88,8 @@ type SceneDefinition = {
   version: number;
   viewport: { width: number; height: number };
   rootNodeIds: Id[];
-  nodes: Record<Id, SceneNodeBase | SceneAssetNode | SceneGroupNode>;
-  hotspots: Record<Id, VectorHotspot>;
+  nodes: Record<Id, SceneNode>;
+  hotspotGeometry: Record<Id, RuntimeHotspotBinding>;
   assetIds: Id[];
 };
 ```
