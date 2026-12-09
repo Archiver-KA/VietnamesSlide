@@ -55,6 +55,8 @@ Define release-verifiable tests for the exploration renderer and its boundaries.
 | NL-06 | Back with empty stack | No state mutation |
 | NL-07 | Stale load completion after back | Completion ignored; no unexpected navigation |
 | NL-08 | Dispose child | Parent and shared assets remain valid |
+| NL-09 | Existing backend unlock gate denies a gated target MapNode | Child is not prepared/committed; parent and stack remain unchanged; backend transaction has no partial progress/quota mutation |
+| NL-10 | Client submits a fabricated or stale authorization result | Application ignores client claim and requires the backend result; no child commit occurs |
 
 ## 6. Learning isolation tests
 
