@@ -94,7 +94,7 @@ MapNode.hotspotsJson remains the serialized VectorHotspot[] defined in document 
 
 ### 11.2 Authorization is server-authoritative
 
-A renderer event such as OPEN_MAP_NODE is an untrusted request, not authorization and not an unlock result. For a curriculum MapNode, the application must call the existing backend node-open/unlock operation. That backend operation is the only authority for the parent mastery gate, entitlement, monthly quota, and progress creation, under the atomic transaction defined by documents 01 and 10. The transaction uses MapNode.passThresholdPct as the sole threshold source and the existing progress/entitlement records.
+A renderer event such as OPEN_MAP_NODE is an untrusted request, not authorization and not an unlock result. For a MapNode subject to the existing unlock flow (document 01 specifies the gate for Layer >= 2), the application must call the existing backend node-open/unlock operation. That backend operation is the only authority for the parent mastery gate, entitlement, monthly quota, and progress creation, under the atomic transaction defined by documents 01 and 10. The transaction uses MapNode.passThresholdPct as the sole threshold source and the existing progress/entitlement records.
 
 The client and renderer must not calculate, cache as authoritative, bypass, or override those checks. The application commits the child scene transition only after the backend returns an authorized result and scene preparation succeeds. A denied or failed request leaves the active scene and navigation stack unchanged. Reopening a node with existing progress follows the idempotent behavior in document 10; scene navigation does not create a second progress record or consume quota independently.
 
