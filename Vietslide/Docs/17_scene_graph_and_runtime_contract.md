@@ -110,7 +110,7 @@ Hit testing must use the hotspot geometry, not the visible illustration bounds u
 
 ## 6. Event contract
 
-Runtime emits typed intents; it does not execute curriculum mutations.
+Runtime emits typed intents; it does not execute curriculum mutations. OPEN_MAP_NODE is emitted from a persisted VectorHotspot. OPEN_SLIDE and SHOW_INFO may be emitted by separate application or slide-renderer controls; they are not alternate target forms for MapNode.hotspotsJson.
 
 ```ts
 type SceneIntent =
