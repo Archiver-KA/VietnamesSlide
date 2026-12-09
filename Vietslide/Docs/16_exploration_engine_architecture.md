@@ -82,3 +82,28 @@ This document does not prescribe a full game engine, physics simulation, multipl
 - Geographic projection and object-scene rendering have explicit separate ownership.
 - A failed scene load does not destroy the current scene.
 - All interactive visual targets have stable IDs and accessible equivalents.
+
+
+## 11. Canonical integration contract (normative)
+
+### 11.1 MapNode resolution and persistence
+
+MapNode.sceneAssetId remains the persisted scene lookup key defined by 02_database_schema.txt; no new scene foreign-key column is introduced. Its value resolves to the stable SceneDefinition.id/published scene-manifest key. The resolver returns an immutable { sceneId, version, manifestHash } reference. Version and manifest hash belong to the published asset manifest, not to a client-generated value.
+
+MapNode.hotspotsJson remains the serialized VectorHotspot[] defined in document 03. It is not replaced by a second runtime hotspot schema. The asset compiler emits a separate geometry index keyed by hotspotId; runtime joins that geometry to the persisted hotspot record by exact ID.
+
+### 11.2 Authorization is server-authoritative
+
+A renderer event such as OPEN_MAP_NODE is an untrusted request, not authorization and not an unlock result. For a curriculum MapNode, the application must call the existing backend node-open/unlock operation. That backend operation is the only authority for the parent mastery gate, entitlement, monthly quota, and progress creation, under the atomic transaction defined by documents 01 and 10. The transaction uses MapNode.passThresholdPct as the sole threshold source and the existing progress/entitlement records.
+
+The client and renderer must not calculate, cache as authoritative, bypass, or override those checks. The application commits the child scene transition only after the backend returns an authorized result and scene preparation succeeds. A denied or failed request leaves the active scene and navigation stack unchanged. Reopening a node with existing progress follows the idempotent behavior in document 10; scene navigation does not create a second progress record or consume quota independently.
+
+Opening a non-curriculum visual context is not an implicit MapNode unlock. It must be represented by a scene-only reference, not by forging a MapNode identity.
+
+### 11.3 Canonical language and curriculum enums
+
+Persisted/shared SourceLang values are "JA" | "KO" | "EN", matching Prisma and document 03b. UI locale strings ja | ko | en are boundary values and must be normalized at the localization/API boundary; they are not persisted enum values. CefrLevel includes PRE_A1 followed by A1–C2, matching Prisma and the curriculum CSV. Document 03 is updated to this canonical contract.
+
+### 11.4 Renderer and learning state boundary
+
+The SceneManager owns transient scene navigation only. It does not own the unlock decision, UserNodeProgress, mastery, score, vocabulary introduction, or FSRS state. A backend authorization response is a gate result, not a learning-state mutation by the renderer.
