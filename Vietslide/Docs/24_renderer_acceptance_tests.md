@@ -26,7 +26,7 @@ Define release-verifiable tests for the exploration renderer and its boundaries.
 | SG-04 | Missing asset reference | Validation rejects scene |
 | SG-05 | Invalid hotspot target | Validation rejects scene |
 | SG-06 | Decorative node receives pointer input | No hotspot event |
-| SG-07 | Overlapping hotspots | Explicit priority resolves deterministically |
+| SG-07 | Overlapping hotspots | Stable lexical hotspotId ordering resolves deterministically |
 | SG-08 | Stale scene schema version | Safe rejection/fallback; no partial interaction |
 
 ## 4. Renderer tests
