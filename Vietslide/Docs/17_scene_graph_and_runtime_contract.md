@@ -53,7 +53,7 @@ type SceneTransform = {
 };
 
 type SceneNodeBase = {
-  id: Id;
+  sceneNodeId: Id;
   parentId: Id | null;
   transform: SceneTransform;
   visible: boolean;
@@ -69,6 +69,8 @@ type SceneGroupNode = SceneNodeBase & {
   kind: "group";
   children: Id[];
 };
+
+type SceneNode = SceneAssetNode | SceneGroupNode;
 
 type HotspotTarget =
   | { kind: "map-node"; target: MapNodeReference }
@@ -177,31 +179,7 @@ A hotspot is actionable only when the persisted hotspot, SVG/manifest geometry, 
 
 ### 10.2 Scene graph discriminated union
 
-The earlier illustrative SceneNodeBase | SceneAssetNode | SceneGroupNode union is superseded. Every serialized node must have a concrete discriminator; a bare base node is invalid.
-
-~~~ts
-type SceneNodeBase = {
-  sceneNodeId: string;
-  parentId: string | null;
-  transform: SceneTransform;
-  visible: boolean;
-  zIndex: number;
-};
-
-type SceneAssetNode = SceneNodeBase & {
-  kind: "asset";
-  assetId: string;
-};
-
-type SceneGroupNode = SceneNodeBase & {
-  kind: "group";
-  children: string[];
-};
-
-type SceneNode = SceneAssetNode | SceneGroupNode;
-~~~
-
-SceneDefinition.nodes is Record<string, SceneNode>; each record key must equal sceneNodeId. A group may contain only existing child IDs, and each child has at most one parent.
+The discriminated union defined in section 3 is normative. Every serialized node must have kind = "asset" or kind = "group"; a bare SceneNodeBase is invalid. SceneDefinition.nodes is Record<Id, SceneNode>; each record key must equal sceneNodeId. A group may contain only existing child IDs, and each child has at most one parent.
 
 ### 10.3 MapNode-to-scene resolver
 
