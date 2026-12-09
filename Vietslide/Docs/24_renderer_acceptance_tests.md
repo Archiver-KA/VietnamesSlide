@@ -50,7 +50,7 @@ Define release-verifiable tests for the exploration renderer and its boundaries.
 | NL-01 | Open valid child | Parent snapshot pushed once; child becomes active |
 | NL-02 | Child asset preparation fails | Parent and stack remain unchanged |
 | NL-03 | Activate same hotspot repeatedly | No duplicate stack entries |
-| NL-04 | Open child, pan parent before commit race | Stale request cannot overwrite current state |
+| NL-04 | While child preparation is pending and parent input is disabled, inject a newer versioned parent-context update or superseding SceneManager request through the authorized application/test seam | Stale preparation cannot commit over newer state; stale resources are released; no duplicate stack entry is created |
 | NL-05 | Back from child | Parent scene, camera, and selection restored |
 | NL-06 | Back with empty stack | No state mutation |
 | NL-07 | Stale load completion after back | Completion ignored; no unexpected navigation |
