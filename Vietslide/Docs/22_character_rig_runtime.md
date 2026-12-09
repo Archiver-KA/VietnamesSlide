@@ -109,8 +109,38 @@ The broad slots in section 3 are grouping concepts only; they are not the serial
 | headgear | char_headgear | accessory |
 | statusBadge | char_status_badge | accessory |
 
+The serialized RigPartSlot union is the exact set of canonical slot IDs above:
+
+~~~ts
+type RigPartSlot =
+  | "shadowGround"
+  | "hairBack"
+  | "legs"
+  | "torsoBase"
+  | "outfit"
+  | "arms"
+  | "head"
+  | "headShape"
+  | "eyes"
+  | "mouth"
+  | "hairFront"
+  | "headgear"
+  | "statusBadge";
+~~~
+
 A runtime schema must represent every listed layer; the five broad grouping labels must not collapse or discard the independently variable source layers. Existing age/base-rig, expression, outfit, and crop categories from document 09 remain unchanged.
 
 ### 10.1 Anchor set resolution
 
-anchorSetId refers to a versioned anchor-set record in the compiled character-rig manifest, not an implicit constant from document 09. The record contains named finite coordinates in the 120×220 logical character coordinate system (or the documented portrait crop mapping). Every interchangeable part declares the anchor-set ID it was authored against. The compiler rejects missing IDs, missing required anchors, and incompatible anchor-set versions; runtime does not synthesize offsets. Exact anchor coordinates must be authored with the character asset and are not guessed by this specification.
+The compiled character-rig manifest defines the anchor-set record shape as:
+
+~~~ts
+type RigAnchorSet = {
+  id: string;
+  version: number;
+  coordinateSpace: "CHARACTER_120x220" | "PORTRAIT_90x90";
+  anchors: Record<string, { x: number; y: number }>;
+};
+~~~
+
+anchorSetId refers to a versioned RigAnchorSet record in the compiled character-rig manifest, not an implicit constant from document 09. The record contains named finite coordinates in the 120×220 logical character coordinate system (or the documented portrait crop mapping). Every interchangeable part declares the anchor-set ID it was authored against. The compiler rejects missing IDs, missing required anchors, and incompatible anchor-set versions; runtime does not synthesize offsets. Exact anchor coordinates must be authored with the character asset and are not guessed by this specification.
