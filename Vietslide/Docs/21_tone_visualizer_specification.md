@@ -95,3 +95,24 @@ Provide text labels and a concise textual description of the contour. Playback c
 - Locale changes labels, not tone identity.
 - Visualizer does not own assessment, mastery, or FSRS state.
 - Content communicates dialect/context limitations and remains accessible without animation.
+
+
+## 11. Canonical six-tone identifier
+
+Document 03b is the canonical shared-type source for tone identity. It defines:
+
+~~~ts
+export type VietnameseToneId =
+  | "NGANG"
+  | "HUYEN"
+  | "SAC"
+  | "HOI"
+  | "NGA"
+  | "NANG";
+~~~
+
+All ToneDefinition.id and ToneExample.toneId values use this type. The order above is the canonical presentation order. Localized labels and explanatory text remain separate localization data. The existing VocabItem.tonePattern is pronunciation/content metadata and must not be reinterpreted as this enum or used as the visualizer's tone-definition ID.
+
+### 11.1 Legacy contour compatibility
+
+The current slide schema's legacy tone record contains svgPath, color, audioUrl, and explanatory fields. This specification does not silently reinterpret or delete those fields. Until a content migration is explicitly approved, the legacy record remains the persisted source; the visualizer may consume a ToneContour only when explicit contour samples and their provenance are present in the compiled content manifest. There is no automatic conversion from svgPath to pitch samples. Missing samples produce the unavailable state defined in section 4.
