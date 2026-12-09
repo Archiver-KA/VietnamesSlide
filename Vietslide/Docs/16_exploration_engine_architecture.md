@@ -98,7 +98,7 @@ A renderer event such as OPEN_MAP_NODE is an untrusted request, not authorizatio
 
 The client and renderer must not calculate, cache as authoritative, bypass, or override those checks. The application commits the child scene transition only after the backend returns an authorized result and scene preparation succeeds. A denied or failed request leaves the active scene and navigation stack unchanged. Reopening a node with existing progress follows the idempotent behavior in document 10; scene navigation does not create a second progress record or consume quota independently.
 
-Opening a non-curriculum visual context is not an implicit MapNode unlock. It must be represented by a scene-only reference, not by forging a MapNode identity.
+A non-curriculum visual context is outside the current MapNode unlock contract. Do not represent it as a fabricated MapNode or infer a new authorization path; its domain contract must be specified separately before implementation.
 
 ### 11.3 Canonical language and curriculum enums
 
