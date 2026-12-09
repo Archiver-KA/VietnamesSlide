@@ -27,11 +27,19 @@ A conceptual rig record:
 
 ```ts
 type RigPartSlot =
-  | "body"
-  | "hair"
+  | "shadowGround"
+  | "hairBack"
+  | "legs"
+  | "torsoBase"
   | "outfit"
-  | "accessory"
-  | "expression";
+  | "arms"
+  | "head"
+  | "headShape"
+  | "eyes"
+  | "mouth"
+  | "hairFront"
+  | "headgear"
+  | "statusBadge";
 
 type RigPart = {
   id: string;
@@ -108,25 +116,6 @@ The broad slots in section 3 are grouping concepts only; they are not the serial
 | hairFront | char_hair_front | hair |
 | headgear | char_headgear | accessory |
 | statusBadge | char_status_badge | accessory |
-
-The serialized RigPartSlot union is the exact set of canonical slot IDs above:
-
-~~~ts
-type RigPartSlot =
-  | "shadowGround"
-  | "hairBack"
-  | "legs"
-  | "torsoBase"
-  | "outfit"
-  | "arms"
-  | "head"
-  | "headShape"
-  | "eyes"
-  | "mouth"
-  | "hairFront"
-  | "headgear"
-  | "statusBadge";
-~~~
 
 A runtime schema must represent every listed layer; the five broad grouping labels must not collapse or discard the independently variable source layers. Existing age/base-rig, expression, outfit, and crop categories from document 09 remain unchanged.
 
