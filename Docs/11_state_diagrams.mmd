@@ -1,0 +1,136 @@
+%% ============================================================================
+%% Biểu đồ trạng thái & luồng gọi — VietSlide (Mastery Gate, Quota, Payment)
+%% Đồng bộ với: 01_system_architecture_and_tech_spec.md, 02_database_schema.txt,
+%% 03_node_graph_and_slide_schema.txt, 10_invariant_and_state_transition.md
+%% ============================================================================
+
+%% ---------------------------------------------------------------------------
+%% 1. State Transition — Mastery Gate (UserNodeProgress)
+%% ---------------------------------------------------------------------------
+stateDiagram-v2
+    [*] --> NEW : Tạo UserNodeProgress (unlock gate)
+    NEW --> IN_PROGRESS : Làm bài đầu tiên
+    IN_PROGRESS --> PASSED : bestScorePct >= passThresholdPct
+    PASSED --> REEVALUATE : passThresholdPct thay đổi
+    REEVALUATE --> PASSED : Vẫn đạt ngưỡng (bestScorePct >= passThresholdPct mới)
+    REEVALUATE --> FAILED_REEVAL : Không còn đạt ngưỡng
+    FAILED_REEVAL --> PASSED : Làm bài lại đạt ngưỡng
+
+    note right of NEW
+        attempts = 0
+        bestScorePct = 0
+        isPassed = false
+    end note
+
+    note right of IN_PROGRESS
+        attempts += 1
+        bestScorePct = max(bestScorePct, actualPct)
+    end note
+
+    note right of PASSED
+        isPassed = true
+        completedAt = now()
+    end note
+
+    note right of REEVALUATE
+        recompute:
+        isPassed = (bestScorePct >= passThresholdPct mới)
+    end note
+
+    note right of FAILED_REEVAL
+        isPassed = false
+    end note
+
+%% ---------------------------------------------------------------------------
+%% 2. State Transition — Monthly Node Quota (SubscriptionEntitlement cycle)
+%% ---------------------------------------------------------------------------
+stateDiagram-v2
+    [*] --> ACTIVE_CYCLE : Tạo SubscriptionEntitlement
+    ACTIVE_CYCLE --> ACTIVE_CYCLE : Mở node mới (nodesUnlockedThisCycle += 1)
+    ACTIVE_CYCLE --> ACTIVE_NEW_CYCLE : Webhook subscription.paid (cycle mới)
+    ACTIVE_NEW_CYCLE --> ACTIVE_CYCLE : nodesUnlockedThisCycle = 0
+    ACTIVE_CYCLE --> PAST_DUE : Subscription hết hạn / hủy / quá hạn
+    ACTIVE_NEW_CYCLE --> PAST_DUE : Subscription hết hạn / hủy / quá hạn
+
+    note right of ACTIVE_CYCLE
+        nodesUnlockedThisCycle <= monthlyNodeQuota
+        (hoặc monthlyNodeQuota = -1 unlimited)
+    end note
+
+    note right of ACTIVE_NEW_CYCLE
+        Chỉ reset quota khi currentPeriodStart/End
+        thực sự thay đổi (idempotency evt_id)
+    end note
+
+%% ---------------------------------------------------------------------------
+%% 3. Flowchart — Payment Webhook Processing (Creem)
+%% ---------------------------------------------------------------------------
+flowchart TD
+    A([Nhận webhook Creem]) --> B[Verify creem-signature<br/>HMAC-SHA256 trên raw body]
+    B -->|Sai| C([Từ chối 401])
+    B -->|Đúng| D[Kiểm tra idempotency<br/>evt_id đã xử lý?]
+    D -->|Có| E([Bỏ qua, không làm gì])
+    D -->|Chưa| F[Transaction atomic:<br/>Ghi PaymentEvent(id=evt_id)<br/>+ Cập nhật SubscriptionEntitlement]
+    F --> G[currentPeriodStart/End<br/>thay đổi?]
+    G -->|Có| H[Reset nodesUnlockedThisCycle = 0<br/>Cycle mới]
+    G -->|Không| I[Giữ nguyên nodesUnlockedThisCycle]
+    H --> J([Hoàn tất])
+    I --> J
+
+    style A fill:#e1f5fe,stroke:#01579b
+    style C fill:#ffebee,stroke:#b71c1c
+    style E fill:#fff3e0,stroke:#e65100
+    style F fill:#e8f5e9,stroke:#1b5e20
+    style J fill:#f3e5f5,stroke:#4a148c
+
+%% ---------------------------------------------------------------------------
+%% 4. Flowchart — Unlock Node Algorithm (tổng hợp)
+%% ---------------------------------------------------------------------------
+flowchart TD
+    A([Người dùng bấm mở Node N]) --> B[1. Mastery Gate<br/>N.parent.isPassed == true?]
+    B -->|Không| C([Chặn: hiển thị % hiện tại,<br/>yêu cầu hoàn thành node cha])
+    B -->|Có| D[2. Entitlement<br/>FREE hoặc ArcPurchase hoặc<br/>Subscription ACTIVE?]
+    D -->|Không| E([Chặn: chưa có quyền truy cập])
+    D -->|Có| F[3. Monthly Quota (nếu gói hạn mức)<br/>trong cùng transaction atomic]
+    F -->|Vượt quota| G([Chặn: đã hết quota tháng])
+    F -->|Hợp lệ| H[Tạo UserNodeProgress (NEW)<br/>nodesUnlockedThisCycle += 1]
+    H --> I([Mở khóa Node N thành công])
+
+    style A fill:#e1f5fe,stroke:#01579b
+    style C fill:#ffebee,stroke:#b71c1c
+    style E fill:#ffebee,stroke:#b71c1c
+    style G fill:#ffebee,stroke:#b71c1c
+    style H fill:#e8f5e9,stroke:#1b5e20
+    style I fill:#c8e6c9,stroke:#2e7d32
+
+%% ---------------------------------------------------------------------------
+%% 5. Entity Relationship — DB core tables (tham khảo nhanh)
+%% ---------------------------------------------------------------------------
+erDiagram
+    User ||--o{ Account : owns
+    User ||--o{ Session : owns
+    User ||--o{ UserNodeProgress : has
+    User ||--o{ UserVocabCard : has
+    User ||--|| SubscriptionEntitlement : has
+    User ||--o{ ArcPurchase : purchases
+
+    StoryArc ||--o{ MapNode : contains
+    StoryArc ||--o{ ArcPurchase : purchased_by
+
+    MapNode ||--o{ MapNode : hierarchy (parent-child)
+    MapNode ||--o{ LessonSlide : contains
+    MapNode ||--o{ UserNodeProgress : tracked_by
+
+    UserNodeProgress }o--|| User : belongs_to
+    UserNodeProgress }o--|| MapNode : tracks
+
+    UserVocabCard }o--|| User : belongs_to
+    UserVocabCard }o--|| VocabItem : tracks
+
+    SubscriptionEntitlement }o--|| User : belongs_to
+    ArcPurchase }o--|| User : belongs_to
+    ArcPurchase }o--|| StoryArc : purchases
+
+%% ---------------------------------------------------------------------------
+%% Kết thúc
+%% ---------------------------------------------------------------------------
