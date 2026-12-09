@@ -36,11 +36,11 @@ The following concepts are distinct:
 - `MapNode`: curriculum/exploration destination with stable identity and learning relationships.
 - `SceneDefinition`: reusable visual environment and its authored scene-node data.
 - `SceneNode`: visual object or group within a scene.
-- `VectorHotspot`: interactive hit region that references an action or learning destination.
+- `VectorHotspot`: persisted interactive hit region whose `targetNodeId` resolves to a `MapNode`, as defined in document 03.
 - `SlideDefinition`: instructional content definition.
 - `LessonSlide`: persisted or resolved lesson-slide instance.
 
-A `MapNode` may reference a `SceneDefinition`. A scene may be reused by multiple map nodes and may contain multiple hotspots. A hotspot may request opening a child map node, opening a slide, or displaying contextual information. A scene ID must not be used as a curriculum-node ID.
+A `MapNode` may reference a `SceneDefinition`. A scene may be reused by multiple map nodes and may contain multiple hotspots. Persisted `VectorHotspot` records in `MapNode.hotspotsJson` navigate to `MapNode` destinations only. Slide opening and contextual-information actions are separate application/slide-renderer intents; they are not encoded by overloading `VectorHotspot.targetNodeId`. A scene ID must not be used as a curriculum-node ID.
 
 The root Vietnam map is an exploration entry point. It is not automatically a curriculum unit and must not be treated as completed or unlocked merely because it is visible.
 
