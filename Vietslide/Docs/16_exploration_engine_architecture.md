@@ -88,7 +88,7 @@ This document does not prescribe a full game engine, physics simulation, multipl
 
 ### 11.1 MapNode resolution and persistence
 
-MapNode.sceneAssetId remains the persisted scene lookup key defined by 02_database_schema.txt; no new scene foreign-key column is introduced. Its value resolves to the stable SceneDefinition.id/published scene-manifest key. The resolver returns an immutable { sceneId, version, manifestHash } reference. Version and manifest hash belong to the published asset manifest, not to a client-generated value.
+MapNode.sceneAssetId remains the persisted scene lookup key defined by 02_database_schema.txt; no new scene foreign-key column is introduced. Its value resolves to the stable SceneDefinition.sceneId/published scene-manifest key. The resolver returns an immutable { sceneId, version, manifestHash } reference. Version and manifest hash belong to the published asset manifest, not to a client-generated value.
 
 MapNode.hotspotsJson remains the serialized VectorHotspot[] defined in document 03. It is not replaced by a second runtime hotspot schema. The asset compiler emits a separate geometry index keyed by hotspotId; runtime joins that geometry to the persisted hotspot record by exact ID.
 
