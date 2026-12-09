@@ -163,7 +163,7 @@ interface VectorHotspot {
 }
 ~~~
 
-Do not persist the illustrative id / sceneNodeId / geometryAssetId / target / accessibleLabelKey / enabled shape shown in the earlier conceptual snippet as a replacement. The SVG convention remains <g id="hotspot_<name>" data-target-node="<node_id>">; its id maps to hotspotId, and data-target-node maps to targetNodeId. label remains localized data from the canonical schema.
+Do not add runtime geometry, renderer state, or a second target representation to the persisted VectorHotspot record. The SVG convention remains <g id="hotspot_<name>" data-target-node="<node_id>">; its id maps to hotspotId, and data-target-node maps to targetNodeId. label remains localized data from the canonical schema.
 
 The compiler emits runtime-only geometry metadata keyed by hotspotId. The runtime binding is:
 
