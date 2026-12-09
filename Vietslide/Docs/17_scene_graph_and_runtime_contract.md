@@ -47,7 +47,7 @@ type SceneTransform = {
   y: number;
   scaleX: number;
   scaleY: number;
-  rotation: number;
+  rotation: number;        // radians
   pivotX: number;
   pivotY: number;
 };
@@ -220,10 +220,17 @@ type ViewportState = {
 };
 
 type CameraState = {
-  x: number;
-  y: number;
-  zoom: number;
-  rotationRad: number;
+  x: number;                // scene-space logical units
+  y: number;                // scene-space logical units
+  zoom: number;             // finite and > 0
+  rotationRad: number;      // radians; defaults to 0
+};
+
+type RendererOptions = {
+  viewport: ViewportState;
+  clearColor?: number;
+  clearAlpha?: number;      // finite, 0..1
+  antialias?: boolean;
 };
 ~~~
 
