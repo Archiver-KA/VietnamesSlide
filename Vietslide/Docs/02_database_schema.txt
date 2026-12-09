@@ -22,6 +22,7 @@ enum Dialect {
 }
 
 enum CefrLevel {
+  PRE_A1 // Nhập môn âm thanh & Telex (layer 0, chưa thuộc CEFR A1–C2)
   A1
   A2
   B1
@@ -40,6 +41,14 @@ enum SubscriptionStatus {
   PAST_DUE
   CANCELED
   EXPIRED
+}
+
+enum SlideType {
+  IntroSceneSlide
+  ToneVisualizerSlide
+  PronounMapSlide
+  SentenceBuilderSlide
+  SummaryScoreSlide
 }
 
 // ============================================================================
@@ -126,8 +135,10 @@ model MapNode {
   mapCoordsJson    Json?      // { lng: 106.7009, lat: 10.7769 } cho Layer 0/4
   sceneAssetId     String     // vd: "scene_sidewalk_cafe"
   hotspotsJson     Json       // Danh sách vùng bấm SVG dẫn tới các childNodes
+  // maxScore = SUM(slide.maxPoints) của tất cả slide trong node (invariant, không tự ý thay đổi).
   maxScore         Int        @default(80)
   isPublished      Boolean    @default(false)
+  releasePhase     String?    // v1.0 | v1.1 | v2.0 — đồng bộ với cột release_phase trong 07_Master_Curriculum_Nodes_A1_to_C2.csv
 
   arc          StoryArc           @relation(fields: [arcId], references: [id])
   parent       MapNode?           @relation("NodeHierarchy", fields: [parentId], references: [id])
@@ -140,7 +151,7 @@ model LessonSlide {
   id          String  @id @default(cuid())
   nodeId      String
   orderIndex  Int
-  slideType   String  // IntroSceneSlide | ToneVisualizerSlide | PronounMapSlide | SentenceBuilderSlide | SummaryScoreSlide
+  slideType   SlideType // IntroSceneSlide | ToneVisualizerSlide | PronounMapSlide | SentenceBuilderSlide | SummaryScoreSlide
   contentJson Json    // Schema Slide-as-Code đa ngôn ngữ gốc (ja/ko/en)
   maxPoints   Int     @default(20)
 
@@ -158,7 +169,10 @@ model UserNodeProgress {
   nodeId       String
   bestScore    Int       @default(0)
   bestScorePct Int       @default(0) // 0 - 100
-  isPassed     Boolean   @default(false) // true khi bestScorePct >= node.passThresholdPct
+  // isPassed là cached snapshot của (bestScorePct >= node.passThresholdPct).
+  // Nguồn duy nhất của truth là MapNode.passThresholdPct + UserNodeProgress.bestScorePct;
+  // isPassed phải được recompute khi passThresholdPct thay đổi.
+  isPassed     Boolean   @default(false)
   attempts     Int       @default(0)
   unlockedAt   DateTime  @default(now())
   completedAt  DateTime?
@@ -169,16 +183,21 @@ model UserNodeProgress {
 }
 
 model VocabItem {
-  id          String    @id // vd: "voc_caphe_suada"
-  wordVi      String
-  ipa         String
-  tonePattern String
-  cefrLevel   CefrLevel
-  meaningJson Json      // { en: "...", ja: "...", ko: "..." }
-  audioUrl    String    // URL trên Cloudflare R2
-  assetId     String?   // Mapping tới Vector Asset (vd: "prop_caphe_suada")
+  id                  String     @id // vd: "voc_caphe_suada"
+  wordVi              String
+  ipa                 String
+  tonePattern         String
+  cefrLevel           CefrLevel
+  meaningJson         Json       // { en: "...", ja: "...", ko: "..." }
+  audioUrl            String     // URL trên Cloudflare R2
+  assetId             String?    // Mapping tới Vector Asset (vd: "prop_caphe_suada")
+  // Node khai sinh từ vựng này. Mỗi vocab chỉ được gắn vào duy nhất 1 node khai sinh
+  // (quy tắc blueprint #2). Các node cấp cao hơn tái sử dụng ở dạng đọc hiểu,
+  // không tạo thẻ FSRS mới.
+  introducedInNodeId  String?    // MapNode.id khai sinh vocab này
+  introducedInNode    MapNode?   @relation("VocabIntroduction", fields: [introducedInNodeId], references: [id])
 
-  userCards UserVocabCard[]
+  userCards           UserVocabCard[]
 }
 
 model UserVocabCard {

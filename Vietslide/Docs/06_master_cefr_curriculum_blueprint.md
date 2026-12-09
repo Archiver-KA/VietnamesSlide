@@ -8,7 +8,7 @@ Toàn bộ **50 Nodes** từ Pre-A1 đến C2 được định danh cố định
 
 | Giai đoạn | Số Tuyến (Arcs) | Số Nodes | Cấp độ CEFR phủ | Vốn từ tích lũy | Trọng tâm tính năng |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`v1.0` (MVP)** | 3 Tuyến + Nhập môn | **19 Nodes** | Pre-A1 $\rightarrow$ B2 (mẫu) | ~360 từ cốt lõi | Nhập môn 6 thanh điệu & Telex, Bản đồ VN, Slide-as-Code, Google Auth, Mastery Gate 75–80%, Boss A1, Creem Quota, `ts-fsrs`, Pre-generated TTS. |
+| **`v1.0` (MVP)** | 3 Tuyến + Nhập môn | **20 Nodes** | Pre-A1 $\rightarrow$ B2 (mẫu) | ~360 từ cốt lõi | Nhập môn 6 thanh điệu & Telex, Bản đồ VN, Slide-as-Code, Google Auth, Mastery Gate 75–80%, Boss A1, Creem Quota, `ts-fsrs`, Pre-generated TTS. |
 | **`v1.1` (Mở rộng)** | +2 Tuyến (tổng 5) | +14 Nodes (tổng 33) | Củng cố A2–B2 + Boss A2/B2 | ~1.600 từ | Thêm tuyến Miền Tây, Hạ Long, Đời sống (Grab/QR/Gia đình), Micro ASR chấm thanh điệu, giọng Miền Nam. |
 | **`v2.0` (Toàn diện)** | +3 Tuyến (tổng 8) | +17 Nodes (tổng 50) | Chuyên sâu C1–C2 | ~4.500+ từ | Tuyến Công sở, Văn hóa–Thành ngữ, Thời sự–Pháp lý, AI Roleplay Tutor (LLM + Streaming TTS). |
 

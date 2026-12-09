@@ -33,7 +33,7 @@ node_biz_l4_startup_pitch,arc_business_vietnam,node_biz_l3_negotiation,4,C1,v2.0
 node_cul_l1_tet_holiday,arc_culture_literature,,1,B2,v2.0,FREE,75,"Tết Nguyên Đán & Phong tục gia đình","Lời chúc Tết & câu đối cơ bản","Nhận diện từ Hán-Việt thông dụng",24,custom_pipeline
 node_cul_l2_proverbs_idioms,arc_culture_literature,node_cul_l1_tet_holiday,2,C1,v2.0,PRO,80,"Thành ngữ 4 chữ trong giao tiếp hàng ngày","Nghĩa đen vs nghĩa bóng của thành ngữ","Nhịp điệu 2/2 trong thành ngữ",28,opus_direct_svg
 node_cul_l3_folk_songs,arc_culture_literature,node_cul_l2_proverbs_idioms,3,C2,v2.0,PRO,80,"Ca dao tục ngữ & Thể thơ Lục bát","Cấu trúc ẩn dụ trong ca dao","Thanh bằng / thanh trắc (Luật thơ)",30,custom_pipeline
-node_cul_l4_kieu_literature,arc_culture_literature,node_cul_l3_folk_songs,4,C2,v2.0,PRO,85,"Văn học cổ điển & Nghệ thuật chơi chữ","Từ cổ & biện pháp tu từ chơi chữ","Đọc diễn cảm văn bản văn học",32,custom_pipeline
+node_cul_l4_kieu_literature,arc_culture_literature,node_cul_l3_folk_songs,4,C2,v2.0,PRO,80,"Văn học cổ điển & Nghệ thuật chơi chữ","Từ cổ & biện pháp tu từ chơi chữ","Đọc diễn cảm văn bản văn học",32,custom_pipeline
 node_soc_l1_news_reading,arc_society_debate,,1,C1,v2.0,FREE,75,"Đọc hiểu báo chí & Thời sự Việt Nam","Văn phong báo chí & thuật ngữ kinh tế","Phân biệt từ đồng âm khác nghĩa",28,opus_direct_svg
 node_soc_l2_environment,arc_society_debate,node_soc_l1_news_reading,2,C1,v2.0,PRO,80,"Đô thị hóa & Môi trường xanh","Câu phức nguyên nhân – hệ quả đa tầng","Trình bày quan điểm có dẫn chứng",30,custom_pipeline
 node_soc_l3_legal_rights,arc_society_debate,node_soc_l2_environment,3,C2,v2.0,PRO,80,"Thủ tục hành chính, Visa & Pháp luật cơ bản","Văn phong hành chính công vụ","Đọc hiểu văn bản quy phạm đơn giản",32,opus_direct_svg
@@ -41,8 +41,8 @@ node_soc_l4_public_debate,arc_society_debate,node_soc_l3_legal_rights,4,C2,v2.0,
 node_sp_l1_hue_royal,arc_heritage_central,node_ha_l4_cham_heritage,4,C1,v2.0,PRO,80,"Cố đô Huế: Nhã nhạc & Phương ngữ Trung","Từ vựng cung đình & kính ngữ Huế","Làm quen thanh điệu đặc trưng Huế",26,custom_pipeline
 node_sp_l2_sapa_highland,arc_hanoi_pho,node_hn_l4_craft_village,4,C1,v2.0,PRO,80,"Tây Bắc - Sa Pa: Chợ phiên vùng cao","Miêu tả cảnh quan & văn hóa dân tộc","Nghe hiểu đa giọng vùng miền Bắc",26,custom_pipeline
 node_sp_l3_phuquoc_eco,arc_mekong_delta,node_mt_l4_flood_season,4,C1,v2.0,PRO,80,"Phú Quốc: Du lịch sinh thái & Bảo tồn biển","Thuyết minh dự án bảo tồn thiên nhiên","Thuật ngữ sinh thái & du lịch bền vững",26,custom_pipeline
-node_pre_alphabet_tones,arc_foundation,,0,A1,v1.0,FREE,75,"Nhập môn 1: 29 Chữ cái & 6 Thanh điệu","Ghép phụ âm đầu + nguyên âm đơn","Cặp tối thiểu ma-má-mà-mả-mã-mạ",20,opus_direct_svg
-node_pre_spelling_telex,arc_foundation,node_pre_alphabet_tones,0,A1,v1.0,FREE,75,"Nhập môn 2: Quy tắc chính tả & Gõ Telex","Phân biệt c/k/q, g/gh, ng/ngh","Luyện gõ dấu tiếng Việt kiểu Telex",15,opus_direct_svg
+node_pre_alphabet_tones,arc_foundation,,0,PRE_A1,v1.0,FREE,75,"Nhập môn 1: 29 Chữ cái & 6 Thanh điệu","Ghép phụ âm đầu + nguyên âm đơn","Cặp tối thiểu ma-má-mà-mả-mã-mạ",20,opus_direct_svg
+node_pre_spelling_telex,arc_foundation,node_pre_alphabet_tones,0,PRE_A1,v1.0,FREE,75,"Nhập môn 2: Quy tắc chính tả & Gõ Telex","Phân biệt c/k/q, g/gh, ng/ngh","Luyện gõ dấu tiếng Việt kiểu Telex",15,opus_direct_svg
 node_life_time_schedule,arc_urban_living,,1,A1,v1.0,FREE,75,"Thời gian, Thứ ngày & Hẹn gặp","Hỏi mấy giờ, thứ mấy, hôm nay/ngày mai","Phát âm số đếm & giờ giấc chuẩn",22,open_source_recolor
 node_life_grab_qr,arc_urban_living,node_life_time_schedule,2,A1,v1.1,PRO,75,"Đặt xe công nghệ & Chuyển khoản QR","Đọc biển số xe, xác nhận điểm đón","Đọc số tiền lớn & mã xác nhận",20,open_source_recolor
 node_life_family_feelings,arc_urban_living,node_life_time_schedule,2,A2,v1.1,PRO,75,"Gia đình, Cảm xúc & Thời tiết","Hệ thống xưng hô gia đình mở rộng","Từ vựng thời tiết & tính từ cảm xúc",24,custom_pipeline

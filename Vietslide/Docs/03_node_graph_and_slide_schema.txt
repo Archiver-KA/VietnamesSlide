@@ -15,14 +15,17 @@ export interface VectorHotspot {
   hotspotId: string;        // Trùng với id của &lt;g&gt; trong SVG scene
   targetNodeId: string;     // Node đích sẽ zoom tới khi nhấp
   label: LocalizedText;
-  requiredParentPassPct: number; // vd: 75 (Mastery Gate)
+  // Mastery threshold lấy duy nhất từ MapNode.passThresholdPct của node cha;
+  // hotspot KHÔNG được tự định nghĩa ngưỡng khác (single source of truth).
 }
 
 export interface MapNodeSchema {
   id: string;
   arcId: string;
   parentId: string | null;
-  layer: 1 | 2 | 3 | 4;
+  // layer: 0 = Root Map (bản đồ tổng thể, KHÔNG là node học);
+  // 1 = City, 2 = Object Hotspot, 3 = Process, 4 = Region (các node curriculum).
+  layer: 0 | 1 | 2 | 3 | 4;
   cefrLevel: CefrLevel;
   accessTier: "FREE" | "PRO";
   passThresholdPct: number; // 70 - 80
@@ -32,13 +35,29 @@ export interface MapNodeSchema {
   sceneAssetId: string;
   hotspots: VectorHotspot[];
   slides: SlideDefinition[];
+  // maxScore = SUM(slide.maxPoints) của tất cả slide trong node (invariant, không tự ý thay đổi).
+  maxScore: number;
 }
 
 export type SlideDefinition =
   | IntroSceneSlide
   | ToneVisualizerSlide
   | PronounMapSlide
-  | SentenceBuilderSlide;
+  | SentenceBuilderSlide
+  | SummaryScoreSlide;
+
+export interface SummaryScoreSlide {
+  id: string;
+  type: "SummaryScoreSlide";
+  title: LocalizedText;
+  nodeId: string;
+  actualScore: number;
+  maxScore: number;           // = SUM(slide.maxPoints) của node cha
+  scorePct: number;           // actualScore / maxScore * 100
+  passed: boolean;            // scorePct >= node.passThresholdPct
+  message: LocalizedText;
+  maxPoints: number;
+}
 
 export interface IntroSceneSlide {
   id: string;
@@ -132,6 +151,7 @@ export const SAMPLE_SAIGON_NODE: MapNodeSchema = {
   },
   mapCoords: [106.7009, 10.7769],
   sceneAssetId: "scene_sidewalk_cafe",
+  maxScore: 10, // = SUM(slide.maxPoints) = 10
   hotspots: [
     {
       hotspotId: "hotspot_coffee_glass",
@@ -140,8 +160,8 @@ export const SAMPLE_SAIGON_NODE: MapNodeSchema = {
         en: "Zoom into Iced Milk Coffee (A2)",
         ja: "ベトナムコーヒーを拡大して学ぶ (A2)",
         ko: "연유 아이스 커피 확대해서 배우기 (A2)"
-      },
-      requiredParentPassPct: 75
+      }
+      // requiredParentPassPct đã loại bỏ — mastery threshold lấy duy nhất từ MapNode.passThresholdPct của node cha
     }
   ],
   slides: [
