@@ -99,8 +99,8 @@ The snippet is illustrative and does not supersede the repository's existing sha
 7. Every persisted VectorHotspot resolves exactly one runtime geometry binding by hotspotId.
 8. Every geometry binding resolves to valid geometry within the scene viewport.
 9. Every VectorHotspot.targetNodeId resolves to an existing MapNode; otherwise the hotspot is rejected.
-10. Runtime-only display objects are never serialized as authored scene data.
-A scene cannot directly mutate another scene's graph.
+10. A scene cannot directly mutate another scene's graph.
+11. Runtime-only display objects are never serialized as authored scene data.
 
 ## 5. Coordinate and hit-test contract
 
