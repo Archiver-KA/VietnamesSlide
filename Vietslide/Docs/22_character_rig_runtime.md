@@ -59,7 +59,7 @@ type CharacterRigDefinition = {
 };
 ```
 
-Reconcile the slot names with the existing rig specification before implementation. This document does not authorize replacing existing character IDs or the documented age/expression/outfit categories.
+The slot IDs map directly to the source SVG layers in section 10. This document does not authorize replacing existing character IDs or the documented age/expression/outfit categories.
 
 ## 4. Anchor contract
 
