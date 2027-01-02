@@ -32,12 +32,12 @@ Phiếu phiên cho biết diễn viên, vai, xưng hô, chiều cao tính bằng
 
 ## Phim trường dùng lại
 
-10 phim trường là kế hoạch cho 47 bối cảnh của 50 bài. Ba phòng mẫu Blender đã có bản ngày và đêm gồm quán trà `lotus`, hiệu sách `pages`, gác nhỏ `attic`. Hình phòng trong Studio minh họa cách bố trí. Mỗi phim trường cần duyệt lại kiến trúc, phông, nhân vật và đạo cụ riêng.
+10 phim trường là kế hoạch cho 48 bối cảnh của 51 bài. Ba phòng mẫu Blender đã có bản ngày và đêm gồm quán trà `lotus`, hiệu sách `pages`, gác nhỏ `attic`. Hình phòng trong Studio minh họa cách bố trí. Mỗi phim trường cần duyệt lại kiến trúc, phông, nhân vật và đạo cụ riêng.
 
 - `studio.json` nối mã phim trường với phòng tham khảo, bộ khung, lịch dựng, linh kiện và chỉ mục ngược theo đạo cụ. `kit` liệt kê mẫu nên thử từ 24 collection có sẵn. Phần tử trong kit có thể phải đổi chất liệu hoặc kiểm tra kích thước.
 - `changes.csv` nhóm bài theo phim trường, theo thứ tự bối cảnh trong `backlot.json` rồi theo thứ tự giáo án trong cùng bối cảnh. Khi đổi phim trường, danh sách đạo cụ đầu kỳ rỗng. Lịch này độc lập với thứ tự học.
 - Mã như `prop_chair` là nhu cầu của bài. `chair` là linh kiện hình học. Đọc trường reference trước khi liên kết hai mã. Một vật đã có trong bộ khung chỉ cần gán vai phù hợp. Cất khỏi danh sách dạy học có thể chỉ cần tắt tương tác hoặc đổi góc. Giữ nguyên nguồn thư viện.
-- Bộ đạo cụ có 90 mục. 10 mục có mẫu đối chiếu, 80 mục cần tra kho. Ưu tiên sổ ghi chép, bản đồ và ảnh đối chiếu vì mỗi mục có mặt trong 12 bài. Cho phép thay nội dung bề mặt, tách chữ, giá và dữ liệu từng bài khỏi lưới.
+- Bộ đạo cụ có 90 mục. 10 mục có mẫu đối chiếu, 80 mục cần tra kho. Ưu tiên bản đồ có mặt trong 13 bài, sổ ghi chép và ảnh đối chiếu có mặt trong 12 bài. Cho phép thay nội dung bề mặt, tách chữ, giá và dữ liệu từng bài khỏi lưới.
 
 ## Lô đầu tiên
 

@@ -2,28 +2,28 @@
 
 Tài liệu quy hoạch tổng thể toàn bộ giáo trình Tiếng Việt cho người nước ngoài theo chuẩn **Khung năng lực tiếng Việt 6 bậc (Thông tư 17/2015/TT-BGDĐT)** tương thích **CEFR (A1–C2)**, bổ sung Module Nhập môn Ngữ âm (Pre-A1), Đời sống hiện đại và các bài kiểm tra chuyển bậc (Milestone Boss Nodes).
 
-## 1. Phân kỳ phát hành (đã đồng bộ 2026-12-26)
+## 1. Phân kỳ phát hành (đã đồng bộ 2027-01-02)
 
-Nguồn duy nhất của graph và chỉ tiêu từ vựng là CSV 07; matrix 04 giữ chỉ tiêu phiên/slide. 11 arc gồm 9 tuyến chủ đề, nhập môn và tổng kiểm tra. 50 node được giữ nguyên ID, parent, layer, tier và phase. Các số là mục tiêu sản xuất, không phải số nội dung đã hoàn thành.
+Nguồn duy nhất của graph và chỉ tiêu từ vựng là CSV 07; matrix 04 giữ chỉ tiêu phiên/slide. 11 arc gồm 9 tuyến chủ đề, nhập môn và tổng kiểm tra. 50 node ban đầu được giữ nguyên ID, parent, layer, tier và phase. ADR-027 thêm `node_sg_l2_street_directions` vào v1.1, nâng tổng số lên 51. Các số là mục tiêu sản xuất, không phải số nội dung đã hoàn thành.
 
 | Release | Node mới | Tổng node | Phiên mới | Mục từ mới | Mục từ tích lũy | Slide dự kiến mới |
 |---|---:|---:|---:|---:|---:|---:|
 | v1.0 | 19 | 19 | 170 | 1.360 | 1.360 | 1.020 |
-| v1.1 | 16 | 35 | 156 | 1.241 | 2.601 | 936 |
-| v2.0 | 15 | 50 | 250 | 1.934 | 4.535 | 1.500 |
-| Tổng | 50 | 50 | 576 | 4.535 | 4.535 | 3.456 |
+| v1.1 | 17 | 36 | 163 | 1.297 | 2.657 | 978 |
+| v2.0 | 15 | 51 | 250 | 1.934 | 4.591 | 1.500 |
+| Tổng | 51 | 51 | 583 | 4.591 | 4.591 | 3.498 |
 
 | Cấp | Phiên | Mục từ mới | Mục từ tích lũy |
 |---|---:|---:|---:|
 | Pre-A1 | 6 | 35 | 35 |
 | A1 | 60 | 500 | 535 |
-| A2 | 80 | 650 | 1.185 |
-| B1 | 100 | 800 | 1.985 |
-| B2 | 110 | 850 | 2.835 |
-| C1 | 110 | 875 | 3.710 |
-| C2 | 110 | 825 | 4.535 |
+| A2 | 87 | 706 | 1.241 |
+| B1 | 100 | 800 | 2.041 |
+| B2 | 110 | 850 | 2.891 |
+| C1 | 110 | 875 | 3.766 |
+| C2 | 110 | 825 | 4.591 |
 
-Mục tiêu tổng: 180 chủ điểm ngữ pháp, 1.000 mẫu câu, 600 hội thoại, 6.000–9.000 câu hỏi/bài luyện. 3.456 slide nằm trong khoảng 3.000–4.000. Mục tiêu được duyệt không phải định mức CEFR; 4.535 chưa phải catalog item duy nhất đã kiểm định. Chi tiết 50 node trong 13b; v1.0 index 13. Không thêm node chỉ để khớp số đếm cũ. Roadmap ASR, giọng vùng miền, AI Tutor, Slide Studio vẫn là roadmap, không xác nhận triển khai.
+Mục tiêu tổng: 180 chủ điểm ngữ pháp, 1.000 mẫu câu, 600 hội thoại, 6.000–9.000 câu hỏi/bài luyện. 3.498 slide nằm trong khoảng 3.000–4.000. Mục tiêu được duyệt không phải định mức CEFR; 4.591 chưa phải catalog item duy nhất đã kiểm định. Chi tiết 51 node trong 13b; v1.0 index 13. Không thêm node chỉ để khớp số đếm cũ. Roadmap ASR, giọng vùng miền, AI Tutor, Slide Studio vẫn là roadmap, không xác nhận triển khai.
 
 ## 2. Lộ trình Sư phạm từ Pre-A1 đến C2
 

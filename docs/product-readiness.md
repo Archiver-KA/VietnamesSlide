@@ -9,7 +9,7 @@ Tài liệu này theo dõi việc còn mở và bằng chứng đóng việc. [S
 | Phạm vi | Node | Buổi | Slide | Mục từ |
 |---|---:|---:|---:|---:|
 | [v1.0](specs/13_curriculum_syllabus_v1.0.md) | 7 FREE + 12 PRO | 170 | 1.020 | 315 FREE + 1.045 PRO |
-| [Toàn bộ giáo trình](../content/sources/07_Master_Curriculum_Nodes_A1_to_C2.csv) | 50 | 576 | 3.456 | 4.535 |
+| [Toàn bộ giáo trình](../content/sources/07_Master_Curriculum_Nodes_A1_to_C2.csv) | 51 | 583 | 3.498 | 4.591 |
 
 API hiện lọc v1.0 và yêu cầu cả node lẫn tuyến đã xuất bản. Đã diễn tập nhập và quay lui 19 node ở dạng văn bản và lựa chọn trên PostgreSQL tạm. 29 bài viết S06 không tính điểm. Chưa có bằng chứng nhập và chạy đủ 19 node từ một gói nội dung đã duyệt. Công cụ kiểm tra xuất bản từ vựng hiện xét toàn bộ danh mục.
 
@@ -28,7 +28,7 @@ Thứ tự dưới đây ưu tiên rủi ro mất dữ liệu và nội dung ch�
 
 | Việc | Đang chờ | Điều kiện nghiệm thu |
 |---|---|---|
-| [ ] 5. Ngôn ngữ và audio | Chuyên gia duyệt nghĩa, ví dụ, bốn bản dịch và IPA Bắc/Nam. Audio tiếp tục hoãn đến khi có quyết định mở lại, quyền sử dụng và kế hoạch giọng theo [35](specs/35_curriculum_handoff.md). | Có hồ sơ duyệt gắn đúng phiên bản, tài sản thật và kiểm tra `--publish-ready` đạt. Cả 4.535 mục hiện bị chặn. Không seed bản nháp. |
+| [ ] 5. Ngôn ngữ và audio | Chuyên gia duyệt nghĩa, ví dụ, bốn bản dịch và IPA Bắc/Nam. Audio tiếp tục hoãn đến khi có quyết định mở lại, quyền sử dụng và kế hoạch giọng theo [35](specs/35_curriculum_handoff.md). | Có hồ sơ duyệt gắn đúng phiên bản, tài sản thật và kiểm tra `--publish-ready` đạt. Cả 4.591 mục hiện bị chặn. Không seed bản nháp. |
 | [ ] 6. Web staging | Cần origin HTTPS, cấu hình Google OAuth và kết nối server riêng qua kho bí mật theo [hướng dẫn web](../apps/web/README.md). [B6](../packages/db/README.md) ghi nhận 18 bảng riêng có RLS tại lần kiểm tra trước. | Kiểm tra cấu hình, sau đó thử đồng ý, hủy, đăng nhập lại, thu hồi phiên và ghi/đọc theo tài khoản trên môi trường được phép. Xác minh quyền DB và khôi phục bản sao. Không chạy lại ba migration hoặc đưa fixture lên Supabase. |
 | [ ] 7. Cảnh và tài sản | Chốt metadata camera, giới hạn và bộ mẫu theo [17](specs/17_scene_graph_and_runtime_contract.md), [19](specs/19_svg_asset_compiler_and_pipeline.md) và [37](specs/37_adaptive_viewport_and_2_5d_projection.md). | Manifest có phiên bản, hash và nguồn tài sản. Kiểm tra vẽ và nhận chạm cùng phép biến đổi, Back, xoay, mất tài sản, cache theo người dùng. Đo theo [23](specs/23_rendering_performance_budget.md) và [24](specs/24_renderer_acceptance_tests.md) trước quyết định PixiJS. |
 | [ ] 8. Thanh toán | Creem hiện chỉ giả lập trên máy cục bộ. Chờ xác minh hợp đồng nhà cung cấp, liên kết tài khoản, đối soát và đánh giá RevenueCat theo [38](specs/38_platform_adapter_contract.md) và [39](specs/39_build_release_and_store_compliance.md). | Kiểm tra môi trường thử của nhà cung cấp cho mua, gia hạn, sự kiện trùng hoặc đến muộn, đổi nhà cung cấp, hoàn tiền, khôi phục và xung đột chủ sở hữu. Đối chiếu quyền và quota với [10](specs/10_invariant_and_state_transition.md). Giữ thanh toán thật tắt trong khi chờ. |
@@ -38,7 +38,7 @@ Thứ tự dưới đây ưu tiên rủi ro mất dữ liệu và nội dung ch�
 
 - Node 24.22.3, Next.js 16.5.3, TypeScript và phép chiếu schema đạt. PostgreSQL 17.12 cục bộ áp dụng ba migration, chạy lần hai không còn thay đổi, không lệch schema và bài SQL kết thúc bằng rollback.
 - Web/server đạt 11/11 với bản dựng Next mới, Google và Creem giả lập. Chromium 143 đi qua 54 trạng thái. Bộ UI riêng đạt 864 bố cục, 6 luồng và bài kiểm thử thành phần bài tập ở cả hai chế độ.
-- Kiểm thử giáo trình và cấu hình staging đạt 4/4. 50/50 hash sư phạm còn khớp. Các kiểm tra này chưa xác thực thông tin đăng nhập thật, ảnh chuẩn, ngữ âm, khả năng chịu tải hay thiết bị native.
+- Kiểm thử giáo trình và cấu hình staging đạt 4/4. 50/50 hash sư phạm còn khớp tại mốc 29/12/2026. Bài `node_sg_l2_street_directions` thêm ngày 02/01/2027 thuộc v1.1 và đã qua review sư phạm AI độc lập, nên `check-content.mjs` báo đủ 51/51 hash. Các kiểm tra này chưa xác thực thông tin đăng nhập thật, ảnh chuẩn, ngữ âm, khả năng chịu tải hay thiết bị native.
 
 Chạy thủ công từ gốc repo. CI tiếp tục tạm hoãn. Lệnh cuối đang trả mã 1 do thiếu duyệt. Khi xét xuất bản phải trả mã 0.
 

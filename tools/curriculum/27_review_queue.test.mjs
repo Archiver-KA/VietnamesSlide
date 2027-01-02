@@ -66,7 +66,7 @@ test('One traceable editorial item per authored ID without publishing or exposin
   }
   assert.equal(counts.get('PRE_A1'), 35)
   assert.equal(counts.get('A1'), 500)
-  assert.equal(counts.get('A2'), 650)
+  assert.equal(counts.get('A2'), 706)
   assert.equal(counts.get('B1'), 800)
   assert.equal(counts.get('B2'), 850)
   assert.equal(counts.get('C1'), 875)

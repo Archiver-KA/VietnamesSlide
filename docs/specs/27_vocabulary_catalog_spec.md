@@ -1,6 +1,6 @@
 # Easy Viet — Kho từ vựng — giai đoạn từ và IPA
 
-**Cập nhật ngày 29/12/2026.** **Trạng thái:** đủ chỉ tiêu hình thức từ/cụm từ và IPA nháp Bắc và Nam; chưa nghiệm thu ngôn ngữ, chưa seed, chưa publish. Dừng toàn bộ tạo audio; không mở lại trong giai đoạn này. Chương trình 50 node, 4.535 mục từ mới theo CSV 07 đã duyệt. Kho thực tế tại [27_vocabulary_catalog.csv](../../content/sources/27_vocabulary_catalog.csv). Không tạo hàng giữ chỗ để đạt số lượng.
+**Cập nhật ngày 02/01/2027.** **Trạng thái:** đủ chỉ tiêu hình thức từ/cụm từ và IPA nháp Bắc và Nam; chưa nghiệm thu ngôn ngữ, chưa seed, chưa publish. Dừng toàn bộ tạo audio; không mở lại trong giai đoạn này. Chương trình 51 node, 4.591 mục từ mới theo CSV 07 đã duyệt. Kho thực tế tại [27_vocabulary_catalog.csv](../../content/sources/27_vocabulary_catalog.csv). Không tạo hàng giữ chỗ để đạt số lượng.
 
 ## 1. Nguồn sự thật và ranh giới
 
@@ -36,7 +36,7 @@
 | reference_dialect | Giọng tham chiếu cho phiên âm/âm thanh đích, giữ NORTHERN cho các trường IPA cũ; các trường ipa_southern_* luôn tham chiếu SOUTHERN; không nói rằng từ chỉ dùng ở vùng đó |
 | ipa_status | DRAFT_UNVERIFIED hoặc VERIFIED |
 | audio_url | URL audio chính thức; trống khi chưa có |
-| audio_status | `DEFERRED` cho toàn bộ 4.535 mục giai đoạn này; URL trống. `MISSING`/`VERIFIED` dành cho quy trình sau khi được cho phép mở lại; VERIFIED đòi URL thật được xác minh |
+| audio_status | `DEFERRED` cho toàn bộ 4.591 mục giai đoạn này; URL trống. `MISSING`/`VERIFIED` dành cho quy trình sau khi được cho phép mở lại; VERIFIED đòi URL thật được xác minh |
 | review_status | DRAFT_UNREVIEWED hoặc REVIEWED; chỉ REVIEWED sau kiểm chuyên môn tiếng Việt/bản dịch và ví dụ |
 | review_reference | Mã hoặc liên kết hồ sơ người duyệt, ngày, ngữ âm và nguồn/giọng/license audio; bắt buộc khi REVIEWED |
 | variant_of | ID mục từ form khác dùng để đối chiếu; tùy chọn, không là schema quan hệ DB hoặc trigger FSRS |
@@ -52,7 +52,7 @@ Phiên âm âm đoạn là dự thảo biên soạn, biểu diễn rộng theo c
 - Ký hiệu rộng, quy tắc nhất quán từ chính tả: d/gi/v dùng /j/ (biến thể lựa chọn), r dùng /ɣ/, tr /ʈ/, s /ʂ/, ch /c/, qu /w/. Âm cuối n/t sau nhóm nguyên âm trung tâm và sau thường chuyển về ŋ/k; nh/ch về n/t với biến đổi nguyên âm; một số vần có âm cuối kép môi–ngạc mềm. Chi tiết quy tắc nằm trong hàm `southern` của validator. Đây là lựa chọn mô hình biên soạn, không khẳng định mọi người nói đều dùng các âm này.
 - Thanh ngã/hỏi có cùng ký hiệu ˦˨˦, nhưng dấu chính tả vẫn phân biệt. Quy ước gần đúng: ngang ˧˧, huyền ˨˩, sắc ˧˥, nặng ˨˩˨; ở âm tiết tắc cuối sắc ˦˥ và nặng ˨˩. Không coi đây là số đo F0 hay phiên âm hẹp.
 - Tài liệu tham chiếu phương pháp: [Phạm & McLeod (2016), *Consonants, vowels and tones across Vietnamese dialects*](https://pubmed.ncbi.nlm.nih.gov/27172848/); [*Stress and phrasal prominence in tone languages: The case of Southern Vietnamese*](https://www.cambridge.org/core/journals/journal-of-the-international-phonetic-association/article/stress-and-phrasal-prominence-in-tone-languages-the-case-of-southern-vietnamese/13F3BF93FCA2C9BD365B2AC012C35B7D); [*The Vietnamese Language*, mục đặc điểm âm vị miền Nam](https://thanhvietcao.github.io/others/files/Vietnamese_LOTW_2025.pdf); [bảng vần Sài Gòn, tổng quan](https://en.wikipedia.org/wiki/Vietnamese_phonology#Table_of_Saigon_finals). Các nguồn mô tả hệ thống, không xác nhận từng mục từ.
-- Đủ 4.535 mục giọng Nam; mọi mục có IPA âm đoạn, bản có thanh và nhãn chưa kiểm định. Không tạo audio; review độc lập vẫn bắt buộc, đặc biệt tên riêng, từ mượn và biến thể vùng. Validator kiểm tra tính đầy đủ và nhất quán của quy tắc, không thay thế thẩm định ngôn ngữ. `--publish-ready` yêu cầu cả hai IPA đã được kiểm định, không phải điều kiện merge tài liệu biên soạn vào main.
+- Đủ 4.591 mục giọng Nam; mọi mục có IPA âm đoạn, bản có thanh và nhãn chưa kiểm định. Không tạo audio; review độc lập vẫn bắt buộc, đặc biệt tên riêng, từ mượn và biến thể vùng. Validator kiểm tra tính đầy đủ và nhất quán của quy tắc, không thay thế thẩm định ngôn ngữ. `--publish-ready` yêu cầu cả hai IPA đã được kiểm định, không phải điều kiện merge tài liệu biên soạn vào main.
 
 ## Rà soát IPA Bắc — chuẩn hóa nhóm âm cuối nh/ch
 
@@ -145,7 +145,7 @@ ALTER TABLE authoring.vocabulary_catalog_stage ENABLE ROW LEVEL SECURITY;
 ### Quy trình nhập khi được phê duyệt riêng
 
 1. Xác nhận database đích, quyền thực thi, phạm vi môi trường và bản backup phù hợp. Đọc schema thật; dừng nếu schema/table trùng tên hoặc cấu trúc không khớp. Không tự mở quyền hay chuyển môi trường.
-2. Chốt commit/blob SHA CSV và các nguồn master/matrix/syllabus cùng commit. Chạy validator `--complete`; kiểm tra đủ 4.535 ID duy nhất, 47 node dạy từ + 3 checkpoint và 576 phiên, cả hai IPA draft. Vẫn yêu cầu audio DEFERRED và URL trống ở giai đoạn này. Nếu lệch thì dừng trước ghi.
+2. Chốt commit/blob SHA CSV và các nguồn master/matrix/syllabus cùng commit. Chạy validator `--complete`; kiểm tra đủ 4.591 ID duy nhất, 48 node dạy từ + 3 checkpoint và 583 phiên, cả hai IPA draft. Vẫn yêu cầu audio DEFERRED và URL trống ở giai đoạn này. Nếu lệch thì dừng trước ghi.
 3. Trong một transaction, kiểm tra snapshot đã tồn tại theo source_commit. Nếu đã có, so toàn bộ bản ghi với CSV: khớp hoàn toàn thì no-op; lệch thì rollback. Nếu chưa có, chèn đủ snapshot (parameter hóa, chuyển ô trống thành NULL); không upsert âm thầm hoặc xoá dữ liệu cũ. Không thêm/bớt quyền hoặc liên kết runtime.
 4. Trước commit, kiểm tra số dòng, ID, quota, hai IPA, trạng thái review/audio, variant và đối chiếu nội dung từng trường. Sai bất kỳ điều kiện nào thì rollback toàn bộ. Sau commit đọc lại snapshot để xác thực.
 5. Chuyển sang `VocabItem` là bước riêng, chỉ sau khi `--publish-ready` đạt, đầy đủ nghĩa, IPA đã kiểm định, audio thật và migration runtime được duyệt. Không dùng staging thay generation FSRS hoặc tạo thẻ mới tự động.
@@ -158,17 +158,31 @@ ALTER TABLE authoring.vocabulary_catalog_stage ENABLE ROW LEVEL SECURITY;
 |---|---:|---:|---:|
 | PRE_A1 | 35 | 35 | 0 |
 | A1 | 500 | 500 | 0 |
-| A2 | 650 | 650 | 0 |
+| A2 | 706 | 706 | 0 |
 | B1 | 800 | 800 | 0 |
 | B2 | 850 | 850 | 0 |
 | C1 | 875 | 875 | 0 |
 | C2 | 825 | 825 | 0 |
-| **Tổng** | **4.535** | **4.535** | **0** |
+| **Tổng** | **4.591** | **4.591** | **0** |
 
-- 47 node dạy từ đạt chỉ tiêu; 3 checkpoint có 0 mục mới. 573 phiên có từ mới, 3 phiên không có từ mới; toàn bộ 576 phiên theo 13b đạt hạn mức từ.
-- B12 giữ nguyên 593 bản thảo trước đó và bổ sung 3.942 bản thảo từ A2 đến C2. Cả 4.535 mục đã có mã nghĩa, loại từ, nghĩa tiếng Việt, bản dịch EN/JA/KO/ZH và ví dụ tiếng Việt. Không còn mục có `sense_key=pending`.
+- 48 node dạy từ đạt chỉ tiêu; 3 checkpoint có 0 mục mới. 580 phiên có từ mới, 3 phiên không có từ mới; toàn bộ 583 phiên theo 13b đạt hạn mức từ.
+- B12 giữ nguyên 593 bản thảo trước đó và bổ sung 3.942 bản thảo từ A2 đến C2. Ngày 02/01/2027 thêm 56 bản thảo A2 của `node_sg_l2_street_directions`. Cả 4.591 mục đã có mã nghĩa, loại từ, nghĩa tiếng Việt, bản dịch EN/JA/KO/ZH và ví dụ tiếng Việt. Không còn mục có `sense_key=pending`.
 - Giữ nguyên các trường IPA, ID và quan hệ giới thiệu. Đối chiếu âm tiết lặp trong từng giọng chỉ phát hiện sai lệch nội bộ. Chưa xác nhận tính chính xác ngữ âm. Đề nghị người duyệt kiểm tra nghĩa của “họ” trong bài làm quen, cách phân chia phần thịt trong món phở, phạm vi nghĩa của “màu xanh” và ranh giới từ trong “sai số nhà”.
-- Toàn bộ 4.535 mục: IPA Bắc/Nam `DRAFT_UNVERIFIED`, audio `DEFERRED`, review `DRAFT_UNREVIEWED`; 0 IPA Bắc/Nam đã kiểm định, 0 audio được tạo, 0 mục nghiệm thu. Đủ quota không đồng nghĩa đủ chất lượng ngôn ngữ hoặc sẵn sàng học/publish.
+- Toàn bộ 4.591 mục: IPA Bắc/Nam `DRAFT_UNVERIFIED`, audio `DEFERRED`, review `DRAFT_UNREVIEWED`; 0 IPA Bắc/Nam đã kiểm định, 0 audio được tạo, 0 mục nghiệm thu. Đủ quota không đồng nghĩa đủ chất lượng ngôn ngữ hoặc sẵn sàng học/publish.
+
+### Từ đường phố miền Nam thêm ngày 02/01/2027
+
+Chủ dự án duyệt thêm từ mà thế giới 3D đang dùng nhưng kho từ chưa có. Tất cả được giới thiệu trong `node_sg_l2_street_directions`, 8 mục mỗi phiên. Đối chiếu 43 mục `pendingWords` của `assets/reference/world-v1/index.json` theo mục 1:
+
+| Xử lý | Mục |
+|---|---|
+| Thêm nguyên dạng | bánh kẹo, bình trà, bếp, chén, cây, cửa cuốn, cửa kính, cửa sắt, giao hàng, gánh hàng rong, hủ tiếu, mái hiên, mái ngói, mái nhà, mái tôn, máy may, mía, nón bảo hiểm, nước mía, nồi, quần áo, thau, thuốc, thớt, tạp hóa, tủ thuốc, xe ba gác, xe số, xe tay ga, xe tải, xe đạp, xe đạp điện, xích lô, áo, điện thoại |
+| Thêm bằng dạng miền Nam | ô thành `cây dù`; cây cảnh thành `cây kiểng` |
+| Gộp vào mục trên | gánh hàng vào `gánh hàng rong` |
+| Đã có dưới dạng khác | taxi, xe taxi là `tắc-xi` (`voc_tac_xi_3019e44b`) |
+| Không phải cụm cố định | quán phở, tiệm bánh mì, xe bánh mì; thay bằng hai từ dùng chung `tiệm`, `xe đẩy` |
+
+17 mục còn lại là từ chỉ đường và mốc đường: lạc đường, giùm, quẹo phải, quẹo trái, đầu hẻm, cuối hẻm, sát bên, bảng hiệu, góc đường, cây xăng, vòng xoay, đi lố, hẻm cụt, nhắc lại, đèn đỏ, kẹt xe, cột điện. Các từ băng qua, vỉa hè, kênh, cầu, hẻm đã có ID nên không khai sinh lại. `variant_of` nối quẹo phải, quẹo trái, nón bảo hiểm, chén, góc đường và kẹt xe với rẽ phải, rẽ trái, mũ bảo hiểm, bát, góc phố và tắc đường.
 
 ## 4. Quy trình và kiểm định
 
@@ -185,7 +199,7 @@ node tools/curriculum/27_validate_vocabulary.mjs --complete
 node tools/curriculum/27_validate_vocabulary.mjs --publish-ready
 ```
 
-Kết quả kiểm tra logic JS trên nội dung CSV với cả hai giọng: `--complete` đạt (4.535 mục, 0 lỗi); `--publish-ready` không đạt đúng dự kiến. Đã chạy bằng Node cục bộ. Không nhập hoặc công bố dữ liệu.
+Kết quả kiểm tra logic JS trên nội dung CSV với cả hai giọng: `--complete` đạt (4.591 mục, 0 lỗi); `--publish-ready` không đạt đúng dự kiến. Đã chạy bằng Node cục bộ. Không nhập hoặc công bố dữ liệu.
 
 ## Danh sách chờ duyệt ngày 29/12/2026
 
@@ -213,12 +227,12 @@ lời thoại và 720 mục cần đối chiếu tình huống ngoài lời tho�
 |---|---:|---:|---:|---:|
 | PRE_A1 | 35 | 35 | 0 | 32 |
 | A1 | 500 | 500 | 0 | 433 |
-| A2 | 650 | 650 | 0 | 586 |
+| A2 | 706 | 706 | 0 | 642 |
 | B1 | 800 | 800 | 0 | 605 |
 | B2 | 850 | 850 | 0 | 587 |
 | C1 | 875 | 875 | 0 | 739 |
 | C2 | 825 | 825 | 0 | 760 |
-| Tổng | 4.535 | 4.535 | 0 | 3.742 |
+| Tổng | 4.591 | 4.591 | 0 | 3.798 |
 
 Ưu tiên lời thoại chứa nguyên từ hoặc cụm từ trong buổi giới thiệu.
 Nếu không có lời thoại, ghi vị trí tương tác đầu tiên có từ đích. Có 407
@@ -230,7 +244,7 @@ kể cả khi có lời thoại.
 - [ ] Đối chiếu “cất bến” với cách dùng tại bến tàu, “hạt nhân” với thuật ngữ
   cà phê và “ví dặm” với tên gọi dân ca ví, giặm. Kiểm tra vai giao tiếp
   của “mệ” và “o” trong bài Huế. Giữ nguyên dạng từ nguồn trong khi chờ duyệt.
-- [ ] Chuyên gia rà soát cả 4.535 mục. Chú ý cách gọi tiền ở hai miền,
+- [ ] Chuyên gia rà soát cả 4.591 mục. Chú ý cách gọi tiền ở hai miền,
   sự khác nhau giữa hóa đơn và biên lai, nghĩa của gửi tiền và tiền chẵn.
 - [ ] Kiểm định độc lập từng bản IPA Bắc và Nam, lưu hồ sơ duyệt.
 - [ ] Audio tiếp tục hoãn. Chỉ xử lý khi có quyết định mở lại.

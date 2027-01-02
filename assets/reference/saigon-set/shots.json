@@ -1,5 +1,5 @@
 {
-  "source": "2ced3159912df4cbabaf32fd8212b15b96475585579562aa410c08fd4001d7a0",
+  "source": "0be62eb000b5d9cb67c2feb1f19409f8529b48bf21cb6dc5b65041296e6d7819",
   "shots": {
     "overview": {
       "cast": {
@@ -317,7 +317,9 @@
     "hoi_duong": {
       "name": "Hỏi đường",
       "place": "Góc giao lộ",
-      "lessons": [],
+      "lessons": [
+        "node_sg_l2_street_directions"
+      ],
       "practice": [
         "node_hn_l2_direction"
       ],

@@ -125,3 +125,12 @@ The offline catalogue leaves lesson content and application gates unchanged.
 Phases 19 to 22 use ADR-026 for sidewalk, vehicle and house libraries and the
 linked Saigon film set. Start from `tools/scene3d/WORLD.md`. The learning index
 only points at existing words, props and lessons; unmatched words stay pending.
+
+2027-01-02 · The product owner approved one curriculum addition under ADR-027.
+It adds the A2 node node_sg_l2_street_directions (v1.1, PRO, seven sessions)
+and 56 vocabulary entries, including the street words that the learning index
+listed as pending. Totals are now 51 nodes, 583 sessions, 3,498 slides and
+4,591 words. The 50 earlier lessons, their review hashes, vocabulary IDs,
+quotas and the v1.0 release stay unchanged. An independent AI pedagogy review
+is recorded with its hash. Specialist language and IPA review, audio and
+publication remain open.

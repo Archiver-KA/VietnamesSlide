@@ -44,7 +44,7 @@ function checkParents(items) {
 }
 
 test('B13: every parent chain terminates and v1.0 prerequisites stay in the release', () => {
-  assert.equal(rows.length, 50)
+  assert.equal(rows.length, 51)
   checkParents(rows)
   assert.deepEqual(
     readdirSync(nodesDir)
@@ -116,7 +116,7 @@ test('B13: unique introductions and step keys, unambiguous answers, unscored wri
     }
     assert.ok(max > 0, node.id)
   }
-  assert.deepEqual([plans.size, slides.size, words.size], [576, 3456, 4535])
+  assert.deepEqual([plans.size, slides.size, words.size], [583, 3498, 4591])
   t.diagnostic(JSON.stringify({ mcq, scored, writing, duplicateDistractors: repeated }))
   // This review-bound file remains byte-identical until a replacement is approved.
   // A corrected item automatically drops off the list. Any *new* duplicate fails.

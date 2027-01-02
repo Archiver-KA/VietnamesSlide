@@ -335,7 +335,7 @@ test('B0/B8: unique source keys, all v1.0 projections and no answer fields', () 
     }
     count += steps.length
   }
-  assert.deepEqual([plans.size, ids.size, free, pro, count, written], [576, 3456, 7, 12, 1020, 29])
+  assert.deepEqual([plans.size, ids.size, free, pro, count, written], [583, 3498, 7, 12, 1020, 29])
   const rows = toTestRows(lessons[0])
   rows[0].contentJson.slideId = 'P002-S01'
   assert.throws(() => decode({ id: hanoi, slides: rows, maxScore: 230 }))

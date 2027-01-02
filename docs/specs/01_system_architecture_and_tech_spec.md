@@ -66,12 +66,12 @@ Khi người dùng bấm vào một Node `N` ở Layer >= 2:
 
 ## 4. Roadmap Mở rộng Sản phẩm
 
-Các số dưới đây là mục tiêu curriculum theo CSV 07/matrix 04, không phải dữ liệu đã publish. 11 arc, 50 node; tổng 576 phiên học, 4.535 mục từ mới, 3.456 slide dự kiến. Phiên chỉ là đơn vị kế hoạch biên soạn trong một node; không thay quyền hoặc quota.
+Các số dưới đây là mục tiêu curriculum theo CSV 07/matrix 04, không phải dữ liệu đã publish. 11 arc, 51 node; tổng 583 phiên học, 4.591 mục từ mới, 3.498 slide dự kiến. Phiên chỉ là đơn vị kế hoạch biên soạn trong một node; không thay quyền hoặc quota.
 
 | Giai đoạn | Nội dung mới (node / phiên / mục từ / slide) | Tính năng kế hoạch, chưa xác nhận hiện có |
 |---|---|---|
 | v1.0 (MVP) | 19 / 170 / 1.360 / 1.020 | Bản đồ, 5 SlideType, chấm điểm và mastery, ts-fsrs, TTS tiền tạo, Google Auth, Creem. Không ASR. |
-| v1.1 | 16 / 156 / 1.241 / 936 | Miền Tây, Hạ Long, đời sống; roadmap ASR và giọng Nam. |
+| v1.1 | 17 / 163 / 1.297 / 978 | Miền Tây, Hạ Long, đời sống; roadmap ASR và giọng Nam. |
 | v2.0 | 15 / 250 / 1.934 / 1.500 | Công sở, văn hóa, xã hội và mở rộng vùng; roadmap AI Roleplay và Slide Studio. |
 
 Ngôn ngữ hỗ trợ ZH/zh cần migration, bản địa hóa, validation và kiểm thử runtime trước phát hành. Không đổi contract quyền/FSRS/graph khi biên soạn. Tham chiếu 06, 07, 13b và 26.

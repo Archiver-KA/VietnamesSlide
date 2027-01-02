@@ -148,7 +148,7 @@ the original fixture when reconciling. No automatic reassignment or replay.
   monthStudyMinutes and daily xp/studyMinutes per spec 10. Minutes are
   estimated from accepted events up to 120 seconds apart. Time in the
   background cannot be distinguished within a short interval.
-- [ ] Production vocabulary, IPA and audio publication. The publish-ready check rejects all 4,535 entries. Tests use isolated data.
+- [ ] Production vocabulary, IPA and audio publication. The publish-ready check rejects all 4,591 entries. Tests use isolated data.
 - [ ] Live checkout, provider validation, operational reconciliation and native billing. No real payments or provider requests.
 - [x] B5 web integration with the shared UI, including empty, locked and quota states.
 - [x] B6 hosted private migrations and access checks. See packages/db/README.md.

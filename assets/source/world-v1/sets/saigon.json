@@ -92,7 +92,7 @@
     {"id":"mua_banh_mi","name":"Mua bánh mì","place":"Xe bánh mì","lessons":["node_sg_l2_order_coffee"],"practice":[],
       "camera":{"target":[-6.25,1.85,1.2],"yaw":7,"pitch":6,"span":4.1,"size":[1440,1080]},"hide":["bed_me","cay_me","scooter","pole_a","wires","pole_b"],"near":0.9,
       "cast":[{"actor":"son","pose":"offer","at":[-5.65,2.71,0.15],"yaw":-14,"prop":["sidewalk.banh_mi",-1]},{"actor":"minh","pose":"talk","at":[-7.23,1.55,0.15],"yaw":74}]},
-    {"id":"hoi_duong","name":"Hỏi đường","place":"Góc giao lộ","lessons":[],"practice":["node_hn_l2_direction"],
+    {"id":"hoi_duong","name":"Hỏi đường","place":"Góc giao lộ","lessons":["node_sg_l2_street_directions"],"practice":["node_hn_l2_direction"],
       "camera":{"target":[2.0,1.7,1.35],"yaw":8,"pitch":12,"span":4.9,"size":[1440,1080]},"hide":["pole_b","wires"],"near":-0.4,
       "cast":[{"actor":"son","pose":"point_left","at":[1.75,1.85,0.15],"yaw":-16},{"actor":"minh","pose":"hold","at":[0.85,1.7,0.15],"yaw":42,"prop":["sidewalk.phone",-1]}]},
     {"id":"dat_xe","name":"Đặt xe","place":"Điểm đón ven đường","lessons":["node_life_grab_qr"],"practice":[],

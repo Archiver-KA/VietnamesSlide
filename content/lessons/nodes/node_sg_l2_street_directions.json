@@ -1,0 +1,2911 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_sg_l2_street_directions",
+    "arcId": "arc_urban_living",
+    "parentId": "node_life_grab_qr",
+    "layer": 2,
+    "cefrLevel": "A2",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Sài Gòn: Hỏi đường trong khu phố",
+    "plannedSessions": 7,
+    "plannedSlides": 42,
+    "plannedNewVocabulary": 56,
+    "sceneAssetId": "scene_sg_neighbourhood",
+    "characterAssetIds": [
+      "minh",
+      "son",
+      "phuc",
+      "lien",
+      "hanh",
+      "vy",
+      "khoi"
+    ],
+    "propAssetIds": [
+      "prop_street_sign",
+      "prop_map",
+      "prop_traffic_light",
+      "prop_plant",
+      "prop_phone",
+      "prop_chair",
+      "prop_cyclo",
+      "prop_kettle",
+      "prop_table",
+      "prop_lime"
+    ]
+  },
+  "authoringNotes": {
+    "audio": "Deferred; no URLs or generated audio are included.",
+    "visuals": "Matrix asset IDs are referenced only as unverified production briefs.",
+    "vocabulary": "New IDs follow the catalog assignments; all content remains draft.",
+    "assessment": "Each session has a full scene, comprehension, a new word in use, an inference or form-of-address choice, phrase ordering and transfer. Final slide is a report-only summary placeholder with no score claim.",
+    "geography": "One street plan for every session. From the bus stop, straight on: grocery at the mouth of alley 45 (alley on the right, market road on the left), petrol station at the corner with traffic lights, then the roundabout; right at the roundabout leads to the bridge. Alley 45 is a dead end with the tailor and house 12 at the far end. The pharmacy is beside the bus stop.",
+    "runtimeAlignment": "Interaction payloads are draft authoring data; runtime mapping and specialist review remain pending."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_sg_l2_street_directions/P001",
+      "theme": "Hỏi đường vào hẻm",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Hỏi đường vào một con hẻm và hiểu lời chỉ quẹo trái, quẹo phải.",
+      "newVocabIds": [
+        "voc_lac_duong_a0edc796",
+        "voc_gium_34cd16dd",
+        "voc_tiem_b4451a01",
+        "voc_tap_hoa_e1f77120",
+        "voc_queo_phai_850d385e",
+        "voc_queo_trai_a017b44e",
+        "voc_dau_hem_efc5e082",
+        "voc_cuoi_hem_f2dc8a4a"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi đường vào hẻm: Minh bị lạc đường",
+          "learningOutcome": "Theo dõi một lượt hỏi đường trọn vẹn.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Trạm xe buýt trên đường lớn. Minh đứng trước xe bánh mì, chú Sơn đưa tay chỉ dọc theo đường. Phía xa, bên phải là tiệm tạp hóa và đầu hẻm 45, bên trái là đường ra chợ.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "son",
+                "role": "người bán bánh mì ở trạm xe buýt"
+              }
+            ],
+            "props": [
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Dạ chào chú. Con bị lạc đường. Chú chỉ giùm con, hẻm 45 ở đâu ạ?"
+            },
+            {
+              "speakerId": "son",
+              "textVi": "Con đi thẳng tới tiệm tạp hóa rồi quẹo phải. Đó là đầu hẻm 45."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Con tìm nhà số 12. Nhà đó ở đầu hẻm hay cuối hẻm vậy chú?"
+            },
+            {
+              "speakerId": "son",
+              "textVi": "Ở cuối hẻm, kế bên tiệm may."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Còn tới tiệm tạp hóa mà quẹo trái thì ra đâu hả chú?"
+            },
+            {
+              "speakerId": "son",
+              "textVi": "Quẹo trái là ra chợ đó con."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lac_duong_a0edc796",
+            "voc_gium_34cd16dd",
+            "voc_tiem_b4451a01",
+            "voc_tap_hoa_e1f77120",
+            "voc_queo_phai_850d385e",
+            "voc_queo_trai_a017b44e",
+            "voc_dau_hem_efc5e082",
+            "voc_cuoi_hem_f2dc8a4a",
+            "voc_hem_c6d048cb",
+            "voc_cho_7b572357",
+            "voc_di_thang_d3d4f635",
+            "voc_ke_ben_d3238811",
+            "voc_tiem_may_033878cb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi đường vào hẻm: Quẹo ở chỗ nào?",
+          "learningOutcome": "Xác định mốc để quẹo vào hẻm.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Minh nhìn theo tay chú Sơn về phía tiệm tạp hóa ở bên phải đường.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "son",
+                "role": "người bán bánh mì ở trạm xe buýt"
+              }
+            ],
+            "props": [
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "son",
+              "textVi": "Con đi thẳng tới tiệm tạp hóa rồi quẹo phải."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Dạ, con cảm ơn chú."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Minh quẹo ở chỗ nào để vào hẻm 45?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ở tiệm may"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ở tiệm tạp hóa"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ở trạm xe buýt"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ở tiệm tạp hóa",
+            "feedbackVi": "Chú Sơn dặn đi thẳng tới tiệm tạp hóa rồi mới quẹo phải. Tiệm may nằm ở cuối hẻm."
+          },
+          "vocabRefs": [
+            "voc_tiem_b4451a01",
+            "voc_tap_hoa_e1f77120",
+            "voc_queo_phai_850d385e",
+            "voc_cuoi_hem_f2dc8a4a",
+            "voc_hem_c6d048cb",
+            "voc_di_thang_d3d4f635",
+            "voc_tram_xe_buyt_9c2b66f4",
+            "voc_tiem_may_033878cb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi đường vào hẻm: Đầu hẻm hay cuối hẻm?",
+          "learningOutcome": "Phân biệt đầu hẻm với cuối hẻm.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Hình con hẻm nhìn từ đường lớn vào. Tiệm tạp hóa ở gần, tiệm may ở trong cùng.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "son",
+                "role": "người bán bánh mì ở trạm xe buýt"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_map"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Tiệm may cũng ở đầu hẻm hả chú?"
+            },
+            {
+              "speakerId": "son",
+              "textVi": "Không con. Đầu hẻm là tiệm tạp hóa, còn tiệm may ở cuối hẻm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Minh vừa quẹo vào hẻm 45, tiệm tạp hóa còn ở ngay bên cạnh. Minh đang ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ở đầu hẻm"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ở cuối hẻm"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ở trước nhà số 12"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ở đầu hẻm",
+            "feedbackVi": "Tiệm tạp hóa nằm ở đầu hẻm. Tiệm may và nhà số 12 nằm ở cuối hẻm."
+          },
+          "vocabRefs": [
+            "voc_tiem_b4451a01",
+            "voc_tap_hoa_e1f77120",
+            "voc_dau_hem_efc5e082",
+            "voc_cuoi_hem_f2dc8a4a",
+            "voc_hem_c6d048cb",
+            "voc_tiem_may_033878cb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hỏi đường vào hẻm: Nhờ người lớn tuổi hơn",
+          "learningOutcome": "Chọn cách xưng hô và lời nhờ lễ phép.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Chú Sơn quay lại nhìn Minh. Minh hơi cúi đầu, chuẩn bị hỏi.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "son",
+                "role": "người bán bánh mì ở trạm xe buýt"
+              }
+            ],
+            "props": [
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "son",
+              "textVi": "Con cần gì đó con?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chú Sơn bốn mươi tám tuổi, Minh hai mươi sáu tuổi. Minh nhờ chỉ đường bằng câu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, con chỉ đường giùm chú với ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ê, chỉ đường giùm coi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, chú chỉ đường giùm con với ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Dạ, chú chỉ đường giùm con với ạ.",
+            "feedbackVi": "Minh gọi người nghe là chú và xưng con. “Giùm” đứng sau động từ để nhờ vả, “dạ” và “ạ” giữ lời nói lễ phép."
+          },
+          "vocabRefs": [
+            "voc_gium_34cd16dd",
+            "voc_chi_duong_ca14f8e6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi đường vào hẻm: Ghép lời chỉ đường",
+          "learningOutcome": "Sắp đúng trình tự đi thẳng rồi quẹo.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Các thẻ cụm từ đặt cạnh hình con đường có mũi tên đi thẳng rồi quẹo.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "son",
+                "role": "người bán bánh mì ở trạm xe buýt"
+              }
+            ],
+            "props": [
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Chú nói lại giùm con một lần nữa được không ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ghép các cụm “quẹo phải”, “tới tiệm tạp hóa”, “con đi thẳng”, “rồi” thành lời chỉ đường đúng ý chú Sơn.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Con đi thẳng tới tiệm tạp hóa rồi quẹo phải."
+              },
+              {
+                "id": "o2",
+                "textVi": "Quẹo phải tới tiệm tạp hóa rồi con đi thẳng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Rồi con đi thẳng quẹo phải tới tiệm tạp hóa."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Con đi thẳng tới tiệm tạp hóa rồi quẹo phải.",
+            "feedbackVi": "Việc làm trước nói trước: đi thẳng tới mốc, rồi mới quẹo."
+          },
+          "vocabRefs": [
+            "voc_gium_34cd16dd",
+            "voc_tiem_b4451a01",
+            "voc_tap_hoa_e1f77120",
+            "voc_queo_phai_850d385e",
+            "voc_di_thang_d3d4f635",
+            "voc_chi_duong_ca14f8e6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Hỏi đường vào hẻm: Chỉ đường ra chợ",
+          "learningOutcome": "Dùng cùng một mốc để chỉ hướng khác.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Chú Sơn cười, chờ Minh thử chỉ đường. Hai lối rẽ hiện rõ ở chỗ tiệm tạp hóa.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "son",
+                "role": "người bán bánh mì ở trạm xe buýt"
+              }
+            ],
+            "props": [
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "son",
+              "textVi": "Giờ có người hỏi đường ra chợ, con chỉ được không?"
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Dạ được chú."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Một người khách cũng đi từ trạm xe buýt và muốn ra chợ. Tới chỗ tiệm tạp hóa, khách đi tiếp thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quẹo phải"
+              },
+              {
+                "id": "o2",
+                "textVi": "Quẹo trái"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đi vào tới cuối hẻm"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Quẹo trái",
+            "feedbackVi": "Đi từ trạm xe buýt tới, quẹo phải là vào hẻm 45, còn quẹo trái là ra chợ."
+          },
+          "vocabRefs": [
+            "voc_tiem_b4451a01",
+            "voc_tap_hoa_e1f77120",
+            "voc_queo_phai_850d385e",
+            "voc_queo_trai_a017b44e",
+            "voc_cuoi_hem_f2dc8a4a",
+            "voc_hem_c6d048cb",
+            "voc_cho_7b572357",
+            "voc_tram_xe_buyt_9c2b66f4",
+            "voc_hoi_duong_458cc63c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_sg_l2_street_directions/P002",
+      "theme": "Hỏi đường vào hẻm",
+      "mode": "Tái tạo",
+      "learningOutcome": "Nhận ra mình đi lố, quay lại đúng hướng và nhắc lại lời chỉ đường.",
+      "newVocabIds": [
+        "voc_sat_ben_28656984",
+        "voc_bang_hieu_c5f7dbfb",
+        "voc_goc_duong_cad387b6",
+        "voc_cay_xang_86e1d0ba",
+        "voc_vong_xoay_d15952d9",
+        "voc_di_lo_40f40279",
+        "voc_hem_cut_daac2484",
+        "voc_nhac_lai_e887f605"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi đường vào hẻm: Minh đi lố đầu hẻm",
+          "learningOutcome": "Theo dõi cách hỏi lại khi đi quá chỗ cần tới.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Góc đường có cây xăng. Minh đi từ phía trạm xe buýt tới, ông Phúc chỉ ngược lại phía sau Minh. Vòng xoay ở xa phía trước.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "phuc",
+                "role": "ông cụ đi bộ trong khu phố"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Dạ ông ơi, con tìm hẻm 45 mà đi hoài không thấy."
+            },
+            {
+              "speakerId": "phuc",
+              "textVi": "Con đi lố rồi. Đây là cây xăng ở góc đường, hẻm 45 ở phía sau con."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Vậy con quay lại. Hẻm nằm bên nào hả ông?"
+            },
+            {
+              "speakerId": "phuc",
+              "textVi": "Bên trái con. Thấy bảng hiệu tạp hóa là tới, đầu hẻm ở sát bên."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Trong hẻm có lối ra vòng xoay không ông?"
+            },
+            {
+              "speakerId": "phuc",
+              "textVi": "Không con, hẻm 45 là hẻm cụt. Muốn tới vòng xoay thì từ đây con đi thẳng."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Dạ, con nhắc lại: con quay lại, hẻm nằm bên trái, sát bên tiệm tạp hóa."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tiem_b4451a01",
+            "voc_tap_hoa_e1f77120",
+            "voc_dau_hem_efc5e082",
+            "voc_sat_ben_28656984",
+            "voc_bang_hieu_c5f7dbfb",
+            "voc_goc_duong_cad387b6",
+            "voc_cay_xang_86e1d0ba",
+            "voc_vong_xoay_d15952d9",
+            "voc_di_lo_40f40279",
+            "voc_hem_cut_daac2484",
+            "voc_nhac_lai_e887f605",
+            "voc_hem_c6d048cb",
+            "voc_di_thang_d3d4f635",
+            "voc_quay_lai_012a7943",
+            "voc_ben_trai_b2941357"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi đường vào hẻm: Vì sao không thấy hẻm?",
+          "learningOutcome": "Tìm nguyên nhân đi lạc trong lời thoại.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Ông Phúc chỉ về phía tiệm tạp hóa đã ở sau lưng Minh.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "phuc",
+                "role": "ông cụ đi bộ trong khu phố"
+              }
+            ],
+            "props": [
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "phuc",
+              "textVi": "Nãy giờ con đi thẳng hoài, không để ý nên đi lố đầu hẻm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Vì sao Minh không thấy hẻm 45?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì Minh đã đi quá đầu hẻm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì Minh đã quẹo trái ra chợ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vì Minh chưa đi tới tiệm tạp hóa."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vì Minh đã đi quá đầu hẻm.",
+            "feedbackVi": "“Đi lố” nghĩa là đi quá chỗ cần tới. Minh đã tới cây xăng, nằm xa hơn đầu hẻm."
+          },
+          "vocabRefs": [
+            "voc_tiem_b4451a01",
+            "voc_tap_hoa_e1f77120",
+            "voc_queo_trai_a017b44e",
+            "voc_dau_hem_efc5e082",
+            "voc_cay_xang_86e1d0ba",
+            "voc_di_lo_40f40279",
+            "voc_hem_c6d048cb",
+            "voc_cho_7b572357",
+            "voc_di_thang_d3d4f635"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi đường vào hẻm: Hẻm cụt",
+          "learningOutcome": "Hiểu từ “hẻm cụt” qua việc cần làm.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Hình con hẻm nhìn từ trên cao, chỉ có một đầu nối với đường lớn.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "phuc",
+                "role": "ông cụ đi bộ trong khu phố"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_map"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Hẻm cụt là sao hả ông?"
+            },
+            {
+              "speakerId": "phuc",
+              "textVi": "Là hẻm chỉ có một đầu vô. Tới cuối hẻm thì phải quay lại."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bạn chạy xe máy vào một hẻm cụt. Tới cuối hẻm, bạn làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chạy tiếp ra vòng xoay."
+              },
+              {
+                "id": "o2",
+                "textVi": "Quẹo phải qua con đường khác."
+              },
+              {
+                "id": "o3",
+                "textVi": "Quay đầu, chạy trở ra đầu hẻm."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Quay đầu, chạy trở ra đầu hẻm.",
+            "feedbackVi": "Hẻm cụt không có lối ra ở cuối, nên phải quay đầu và đi ra chỗ đã vào."
+          },
+          "vocabRefs": [
+            "voc_queo_phai_850d385e",
+            "voc_dau_hem_efc5e082",
+            "voc_cuoi_hem_f2dc8a4a",
+            "voc_vong_xoay_d15952d9",
+            "voc_hem_cut_daac2484",
+            "voc_hem_c6d048cb",
+            "voc_quay_lai_012a7943",
+            "voc_quay_dau_6cb36e06",
+            "voc_xe_may_d8d27d27"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hỏi đường vào hẻm: Quay lại thì bên nào?",
+          "learningOutcome": "Xác định trái, phải sau khi đổi hướng đi.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Hai hình nhỏ của cùng một con đường. Một hình Minh đi tới, một hình Minh đi ngược lại.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "phuc",
+                "role": "ông cụ đi bộ trong khu phố"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_map"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Lúc đi từ trạm xe buýt tới, hẻm 45 nằm bên phải con."
+            },
+            {
+              "speakerId": "phuc",
+              "textVi": "Ừ, mà giờ con quay lại thì khác rồi."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Minh từ cây xăng quay lại trạm xe buýt. Trên đường về, hẻm 45 nằm bên nào của Minh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bên phải"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bên trái"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai bên"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bên trái",
+            "feedbackVi": "Khi đi ngược lại, những gì ở bên phải lúc đi sẽ nằm bên trái."
+          },
+          "vocabRefs": [
+            "voc_cay_xang_86e1d0ba",
+            "voc_hem_c6d048cb",
+            "voc_quay_lai_012a7943",
+            "voc_ben_trai_b2941357",
+            "voc_ben_phai_5e8cfba3",
+            "voc_tram_xe_buyt_9c2b66f4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi đường vào hẻm: Nhắc lại cho chắc",
+          "learningOutcome": "Nhắc lại lời chỉ đường đủ ý.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Ông Phúc chờ Minh nói. Các thẻ cụm từ xếp lộn xộn bên dưới.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "phuc",
+                "role": "ông cụ đi bộ trong khu phố"
+              }
+            ],
+            "props": [
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "phuc",
+              "textVi": "Con nhắc lại ông nghe thử coi."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ghép các cụm “nằm bên trái”, “con quay lại”, “hẻm 45” thành lời nhắc lại đúng ý ông Phúc.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, con quay lại nằm bên trái hẻm 45."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạ, nằm bên trái con quay lại, hẻm 45."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, con quay lại, hẻm 45 nằm bên trái."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Dạ, con quay lại, hẻm 45 nằm bên trái.",
+            "feedbackVi": "Người đi là “con” nên “con quay lại”. Chỗ cần tìm là hẻm nên “hẻm 45 nằm bên trái”."
+          },
+          "vocabRefs": [
+            "voc_nhac_lai_e887f605",
+            "voc_hem_c6d048cb",
+            "voc_quay_lai_012a7943",
+            "voc_ben_trai_b2941357"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Hỏi đường vào hẻm: Chỉ đường tới vòng xoay",
+          "learningOutcome": "Chỉ tiếp đường từ mốc đang đứng.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Góc đường có cây xăng, vòng xoay hiện ở xa phía trước, hẻm 45 ở phía sau.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "phuc",
+                "role": "ông cụ đi bộ trong khu phố"
+              }
+            ],
+            "props": [
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Nếu có người hỏi vòng xoay thì con chỉ sao hả ông?"
+            },
+            {
+              "speakerId": "phuc",
+              "textVi": "Con nhớ hồi nãy ông nói gì về vòng xoay không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Một chị cũng từ trạm xe buýt đi tới, dừng ở cây xăng ngay góc đường và hỏi đường tới vòng xoay. Câu nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, chị cứ đi thẳng là tới."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạ, chị quay lại rồi vô hẻm 45."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, chị đi lố vòng xoay rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dạ, chị cứ đi thẳng là tới.",
+            "feedbackVi": "Từ cây xăng, vòng xoay ở phía trước. Hẻm 45 là hẻm cụt, không có lối ra vòng xoay."
+          },
+          "vocabRefs": [
+            "voc_cay_xang_86e1d0ba",
+            "voc_vong_xoay_d15952d9",
+            "voc_di_lo_40f40279",
+            "voc_hem_cut_daac2484",
+            "voc_hem_c6d048cb",
+            "voc_di_thang_d3d4f635",
+            "voc_quay_lai_012a7943",
+            "voc_phia_truoc_48e111cb",
+            "voc_tram_xe_buyt_9c2b66f4",
+            "voc_goc_duong_cad387b6",
+            "voc_hoi_duong_458cc63c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_sg_l2_street_directions/P003",
+      "theme": "Nhận ra nhà và hàng quán",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận ra một căn nhà qua mái, cửa và cây trước nhà.",
+      "newVocabIds": [
+        "voc_mai_nha_00a4abfa",
+        "voc_mai_ngoi_02e2d8b1",
+        "voc_mai_ton_f2ceff92",
+        "voc_mai_hien_79a2d1d8",
+        "voc_cua_sat_72c78655",
+        "voc_cua_cuon_6bb1afc0",
+        "voc_cua_kinh_2860e991",
+        "voc_cay_kieng_c4c1e38e"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhận ra nhà và hàng quán: Nhà số 12 nhìn ra sao?",
+          "learningOutcome": "Theo dõi lời tả nhà để tìm đúng chỗ.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Đầu hẻm 45, trước tiệm tạp hóa. Bà Liên chỉ vào trong hẻm. Gần đó là nhà số 6 mái tôn, cuối hẻm là tiệm may và nhà số 12 mái ngói đỏ.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "lien",
+                "role": "chủ tiệm tạp hóa đầu hẻm"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_plant"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Dạ bà ơi, nhà số 12 trong hẻm này nhìn ra sao ạ?"
+            },
+            {
+              "speakerId": "lien",
+              "textVi": "Nhà mái ngói, cửa sắt màu xanh. Trước nhà có nhiều cây kiểng."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Còn căn nhà mái tôn, có cửa cuốn ở phía trước là số mấy vậy bà?"
+            },
+            {
+              "speakerId": "lien",
+              "textVi": "Đó là số 6. Con đi tới cuối hẻm mới thấy số 12."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Dạ. Tiệm may thì có gì dễ thấy không bà?"
+            },
+            {
+              "speakerId": "lien",
+              "textVi": "Tiệm may có mái hiên với cửa kính. Mái nhà màu đỏ kế bên là số 12 đó con."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tiem_b4451a01",
+            "voc_cuoi_hem_f2dc8a4a",
+            "voc_mai_nha_00a4abfa",
+            "voc_mai_ngoi_02e2d8b1",
+            "voc_mai_ton_f2ceff92",
+            "voc_mai_hien_79a2d1d8",
+            "voc_cua_sat_72c78655",
+            "voc_cua_cuon_6bb1afc0",
+            "voc_cua_kinh_2860e991",
+            "voc_cay_kieng_c4c1e38e",
+            "voc_hem_c6d048cb",
+            "voc_phia_truoc_48e111cb",
+            "voc_ke_ben_d3238811",
+            "voc_tiem_may_033878cb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhận ra nhà và hàng quán: Căn nào là số 12?",
+          "learningOutcome": "Chọn đúng căn nhà theo lời tả.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Ba căn nhà trong hẻm đặt cạnh nhau, khác mái và cửa.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "lien",
+                "role": "chủ tiệm tạp hóa đầu hẻm"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_plant"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "lien",
+              "textVi": "Con nhìn mái nhà với cái cửa là nhận ra liền."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo lời bà Liên, căn nào là nhà số 12?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà mái tôn, có cửa cuốn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà có mái hiên và cửa kính"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhà mái ngói, cửa sắt màu xanh"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nhà mái ngói, cửa sắt màu xanh",
+            "feedbackVi": "Nhà số 12 có mái ngói, cửa sắt xanh và cây kiểng. Nhà mái tôn là số 6, nhà có cửa kính là tiệm may."
+          },
+          "vocabRefs": [
+            "voc_tiem_b4451a01",
+            "voc_mai_nha_00a4abfa",
+            "voc_mai_ngoi_02e2d8b1",
+            "voc_mai_ton_f2ceff92",
+            "voc_mai_hien_79a2d1d8",
+            "voc_cua_sat_72c78655",
+            "voc_cua_cuon_6bb1afc0",
+            "voc_cua_kinh_2860e991",
+            "voc_cay_kieng_c4c1e38e",
+            "voc_tiem_may_033878cb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhận ra nhà và hàng quán: Đứng dưới mái hiên",
+          "learningOutcome": "Hiểu từ “mái hiên” qua tình huống trời mưa.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Mưa rơi trên đầu hẻm. Minh bước vào dưới mái hiên của tiệm tạp hóa.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "lien",
+                "role": "chủ tiệm tạp hóa đầu hẻm"
+              }
+            ],
+            "props": [
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "lien",
+              "textVi": "Trời mưa rồi. Con vô đứng dưới mái hiên cho khỏi ướt."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Dạ, con cảm ơn bà."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Mái hiên nằm ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chỗ cao nhất, trên nóc nhà"
+              },
+              {
+                "id": "o2",
+                "textVi": "Phía trước cửa, nhô ra ngoài"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bên trong nhà, phía sau cánh cửa"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phía trước cửa, nhô ra ngoài",
+            "feedbackVi": "Mái hiên nhô ra phía trước cửa nên đứng ở đó không bị ướt. Mái nhà mới là phần trên cùng."
+          },
+          "vocabRefs": [
+            "voc_mai_nha_00a4abfa",
+            "voc_mai_hien_79a2d1d8",
+            "voc_phia_truoc_48e111cb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Nhận ra nhà và hàng quán: Cửa cuốn còn đóng",
+          "learningOutcome": "Suy ra tình trạng của căn nhà theo giờ.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Nhà số 6 mái tôn. Đồng hồ của bà Liên chỉ sáu giờ rưỡi sáng.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "lien",
+                "role": "chủ tiệm tạp hóa đầu hẻm"
+              }
+            ],
+            "props": [
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Nhà số 6 bán gì mà cửa còn đóng vậy bà?"
+            },
+            {
+              "speakerId": "lien",
+              "textVi": "Nhà đó bán cà phê. Bảy giờ họ mới kéo cửa cuốn lên."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bây giờ là sáu giờ rưỡi sáng. Minh thấy gì ở nhà số 6?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cửa cuốn còn kéo xuống."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cửa cuốn đã kéo lên."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cửa kính đang mở."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cửa cuốn còn kéo xuống.",
+            "feedbackVi": "Bảy giờ nhà số 6 mới kéo cửa lên, nên lúc sáu giờ rưỡi cửa cuốn còn đóng. Cửa kính là của tiệm may."
+          },
+          "vocabRefs": [
+            "voc_tiem_b4451a01",
+            "voc_cua_cuon_6bb1afc0",
+            "voc_cua_kinh_2860e991",
+            "voc_tiem_may_033878cb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận ra nhà và hàng quán: Tả nhà cho tài xế",
+          "learningOutcome": "Ghép từ tả vào đúng bộ phận của nhà.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Minh cầm điện thoại. Các thẻ cụm từ đặt cạnh hình nhà số 12.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "lien",
+                "role": "chủ tiệm tạp hóa đầu hẻm"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_phone"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Con tả nhà số 12 cho tài xế sao cho dễ hiểu hả bà?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ghép các cụm “có mái ngói”, “màu xanh”, “nhà số 12”, “và cửa sắt” thành câu tả đúng căn nhà.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà số 12 có mái ngói màu xanh và cửa sắt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà số 12 có mái ngói và cửa sắt màu xanh."
+              },
+              {
+                "id": "o3",
+                "textVi": "Màu xanh nhà số 12 và cửa sắt có mái ngói."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nhà số 12 có mái ngói và cửa sắt màu xanh.",
+            "feedbackVi": "Cửa sắt màu xanh nên “màu xanh” đứng ngay sau “cửa sắt”. Mái nhà số 12 màu đỏ."
+          },
+          "vocabRefs": [
+            "voc_mai_nha_00a4abfa",
+            "voc_mai_ngoi_02e2d8b1",
+            "voc_cua_sat_72c78655",
+            "voc_tai_xe_aa1c64a5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Nhận ra nhà và hàng quán: Tả một căn nhà khác",
+          "learningOutcome": "Dùng từ về mái và cửa cho căn nhà mới.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Hình nhà của bạn Minh ở một hẻm khác, mái tôn, cửa cuốn, sân trống.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "lien",
+                "role": "chủ tiệm tạp hóa đầu hẻm"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_phone"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Nhà bạn con lợp tôn, cửa kéo từ dưới lên, trước nhà không trồng gì hết."
+            },
+            {
+              "speakerId": "lien",
+              "textVi": "Vậy con nói gọn lại cho tài xế dễ tìm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào tả gọn và đúng nhà bạn của Minh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà mái tôn, cửa kính, có cây kiểng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà mái ngói, cửa cuốn, không có cây kiểng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhà mái tôn, cửa cuốn, không có cây kiểng"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nhà mái tôn, cửa cuốn, không có cây kiểng",
+            "feedbackVi": "Lợp tôn là mái tôn, cửa kéo lên là cửa cuốn, không trồng gì là không có cây kiểng."
+          },
+          "vocabRefs": [
+            "voc_mai_ngoi_02e2d8b1",
+            "voc_mai_ton_f2ceff92",
+            "voc_cua_cuon_6bb1afc0",
+            "voc_cua_kinh_2860e991",
+            "voc_cay_kieng_c4c1e38e",
+            "voc_tai_xe_aa1c64a5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_sg_l2_street_directions/P004",
+      "theme": "Nhận ra nhà và hàng quán",
+      "mode": "Tái tạo",
+      "learningOutcome": "Hỏi chỗ bán đồ ăn thức uống và dùng hàng quán làm mốc đường.",
+      "newVocabIds": [
+        "voc_cay_158f69f8",
+        "voc_cay_du_dcec3f5c",
+        "voc_xe_day_c7b64ad6",
+        "voc_mia_ff4c9111",
+        "voc_nuoc_mia_41b4dc00",
+        "voc_hu_tieu_f2997aaa",
+        "voc_ganh_hang_rong_16f055f4",
+        "voc_banh_keo_7e5ada5a"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhận ra nhà và hàng quán: Tìm chỗ bán hủ tiếu",
+          "learningOutcome": "Theo dõi lời chỉ đường dùng hàng quán làm mốc.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Đầu đường ra chợ, đối diện hẻm 45. Cô Hạnh đứng bên xe nước mía dưới bóng cây. Xa hơn, gần chợ có xe đẩy che cây dù đỏ.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "hanh",
+                "role": "người bán nước mía đầu đường ra chợ"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Cô ơi, bán con một ly nước mía. Gần đây có chỗ nào bán hủ tiếu không cô?"
+            },
+            {
+              "speakerId": "hanh",
+              "textVi": "Có con. Con đi thẳng đường này ra chợ, thấy cây dù đỏ là tới."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Xe đẩy có cây dù đỏ đó bán hủ tiếu hả cô?"
+            },
+            {
+              "speakerId": "hanh",
+              "textVi": "Ừ. Kế bên có gánh hàng rong bán bánh kẹo, con đừng lộn nghen."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Dạ. Con ngồi đây chờ nước mía được không cô?"
+            },
+            {
+              "speakerId": "hanh",
+              "textVi": "Được, con ngồi dưới gốc cây cho mát. Cô ép mía liền."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cay_158f69f8",
+            "voc_cay_du_dcec3f5c",
+            "voc_xe_day_c7b64ad6",
+            "voc_mia_ff4c9111",
+            "voc_nuoc_mia_41b4dc00",
+            "voc_hu_tieu_f2997aaa",
+            "voc_ganh_hang_rong_16f055f4",
+            "voc_banh_keo_7e5ada5a",
+            "voc_cho_7b572357",
+            "voc_di_thang_d3d4f635",
+            "voc_ke_ben_d3238811"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhận ra nhà và hàng quán: Nhìn vào đâu để nhận ra?",
+          "learningOutcome": "Chọn đúng mốc giữa nhiều hàng quán.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Nhiều xe đẩy trước chợ, chỉ một xe có cây dù đỏ.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "hanh",
+                "role": "người bán nước mía đầu đường ra chợ"
+              }
+            ],
+            "props": [
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "hanh",
+              "textVi": "Ngoài chợ nhiều xe đẩy lắm, con đừng nhìn xe, nhìn màu dù nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Minh nhận ra xe hủ tiếu nhờ cái gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cây dù màu đỏ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Gốc cây lớn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bảng hiệu bánh kẹo"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cây dù màu đỏ",
+            "feedbackVi": "Cô Hạnh dặn thấy cây dù đỏ là tới. Gốc cây là chỗ Minh đang ngồi chờ nước mía."
+          },
+          "vocabRefs": [
+            "voc_bang_hieu_c5f7dbfb",
+            "voc_cay_158f69f8",
+            "voc_cay_du_dcec3f5c",
+            "voc_xe_day_c7b64ad6",
+            "voc_mia_ff4c9111",
+            "voc_nuoc_mia_41b4dc00",
+            "voc_hu_tieu_f2997aaa",
+            "voc_banh_keo_7e5ada5a",
+            "voc_cho_7b572357"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhận ra nhà và hàng quán: Gánh hàng rong",
+          "learningOutcome": "Hiểu cách bán của gánh hàng rong.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Một người bán quẩy đòn gánh có hai cái thúng đi ngang qua xe nước mía.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "hanh",
+                "role": "người bán nước mía đầu đường ra chợ"
+              }
+            ],
+            "props": [
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Cô kia gánh hàng đi ngang hoài, cô đó không có tiệm hả cô?"
+            },
+            {
+              "speakerId": "hanh",
+              "textVi": "Không con. Gánh hàng rong đi tới đâu bán tới đó."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Gánh hàng rong khác tiệm tạp hóa ở điểm nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Người bán ngồi trong tiệm có bảng hiệu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người bán kéo cửa cuốn lên rồi mới bán."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người bán đi nhiều nơi để bán."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Người bán đi nhiều nơi để bán.",
+            "feedbackVi": "Người bán hàng rong gánh hàng theo mình, tới đâu bán tới đó. Tiệm tạp hóa thì ở một chỗ."
+          },
+          "vocabRefs": [
+            "voc_tiem_b4451a01",
+            "voc_tap_hoa_e1f77120",
+            "voc_bang_hieu_c5f7dbfb",
+            "voc_cua_cuon_6bb1afc0",
+            "voc_ganh_hang_rong_16f055f4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Nhận ra nhà và hàng quán: Từ chối cho lễ phép",
+          "learningOutcome": "Chọn lời từ chối phù hợp với người lớn tuổi hơn.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Cô Hạnh cầm ly chờ câu trả lời. Ly nước mía của Minh đã cạn.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "hanh",
+                "role": "người bán nước mía đầu đường ra chợ"
+              }
+            ],
+            "props": [
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "hanh",
+              "textVi": "Con uống thêm ly nữa không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Minh uống đủ rồi. Minh trả lời cô Hạnh bằng câu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ thôi, con cảm ơn cô."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thôi, không uống nữa đâu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, cô cho con thêm một ly."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dạ thôi, con cảm ơn cô.",
+            "feedbackVi": "“Dạ thôi” kèm lời cảm ơn vừa từ chối vừa lễ phép. Câu có “thêm một ly” là nhận lời."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận ra nhà và hàng quán: Nhớ đường ra xe hủ tiếu",
+          "learningOutcome": "Sắp đúng trình tự đường đi và mốc.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Các thẻ cụm từ đặt cạnh hình con đường dẫn ra chợ.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "hanh",
+                "role": "người bán nước mía đầu đường ra chợ"
+              }
+            ],
+            "props": [
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Để con nói lại đường ra xe hủ tiếu cho nhớ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ghép các cụm “là tới”, “con đi thẳng ra chợ”, “thấy cây dù đỏ” thành lời chỉ đường đúng ý cô Hạnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thấy cây dù đỏ, con đi thẳng ra chợ là tới."
+              },
+              {
+                "id": "o2",
+                "textVi": "Con đi thẳng ra chợ, thấy cây dù đỏ là tới."
+              },
+              {
+                "id": "o3",
+                "textVi": "Là tới con đi thẳng ra chợ, thấy cây dù đỏ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Con đi thẳng ra chợ, thấy cây dù đỏ là tới.",
+            "feedbackVi": "Đi ra phía chợ trước, rồi mới thấy cây dù. Cụm “là tới” đứng cuối, ngay sau mốc."
+          },
+          "vocabRefs": [
+            "voc_cay_du_dcec3f5c",
+            "voc_hu_tieu_f2997aaa",
+            "voc_cho_7b572357",
+            "voc_di_thang_d3d4f635",
+            "voc_chi_duong_ca14f8e6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Nhận ra nhà và hàng quán: Mua bánh kẹo",
+          "learningOutcome": "Hỏi vị trí của một người bán khác.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Minh hỏi cô Hạnh trước khi đi ra chợ.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "hanh",
+                "role": "người bán nước mía đầu đường ra chợ"
+              }
+            ],
+            "props": [
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "hanh",
+              "textVi": "Con muốn mua bánh kẹo cho mấy đứa nhỏ hả?"
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Dạ, mà con sợ không thấy chỗ bán."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Minh ra tới xe hủ tiếu mà chưa thấy người bán bánh kẹo. Minh hỏi cô bán hủ tiếu câu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô ơi, cho con một tô hủ tiếu nhiều rau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô ơi, xe nước mía ở bên nào vậy ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô ơi, gánh bánh kẹo ở bên nào vậy ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cô ơi, gánh bánh kẹo ở bên nào vậy ạ?",
+            "feedbackVi": "Minh cần tìm chỗ bán bánh kẹo nên hỏi vị trí của gánh bánh kẹo."
+          },
+          "vocabRefs": [
+            "voc_mia_ff4c9111",
+            "voc_nuoc_mia_41b4dc00",
+            "voc_hu_tieu_f2997aaa",
+            "voc_banh_keo_7e5ada5a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_sg_l2_street_directions/P005",
+      "theme": "Xe cộ và giao hàng",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Chọn xe, hiểu lộ trình qua đèn đỏ và vòng xoay, báo tin khi kẹt xe.",
+      "newVocabIds": [
+        "voc_xe_dap_02368010",
+        "voc_xe_dap_dien_9199a389",
+        "voc_xe_tay_ga_8e741cd1",
+        "voc_xe_so_13918fd3",
+        "voc_non_bao_hiem_137f151d",
+        "voc_xich_lo_96a51710",
+        "voc_den_do_cb8a794a",
+        "voc_ket_xe_79ef08e0"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xe cộ và giao hàng: Mượn xe đi ra cầu",
+          "learningOutcome": "Theo dõi lời dặn đường trước khi đi xe.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Trước nhà số 12 cuối hẻm. Vy dắt xe đạp điện ra cho Minh, tay chỉ về phía đầu hẻm.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "vy",
+                "role": "bạn ở nhà số 12"
+              }
+            ],
+            "props": [
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Vy ơi, mình muốn ra cầu chụp hình. Đi xe đạp được không?"
+            },
+            {
+              "speakerId": "vy",
+              "textVi": "Được, mà nắng lắm. Minh lấy xe đạp điện của mình đi cho khỏe."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Ra khỏi hẻm rồi đi bên nào vậy Vy?"
+            },
+            {
+              "speakerId": "vy",
+              "textVi": "Quẹo phải. Tới đèn đỏ thì đi thẳng, tới vòng xoay thì quẹo phải là thấy cầu."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Giờ này có kẹt xe không?"
+            },
+            {
+              "speakerId": "vy",
+              "textVi": "Chỗ đèn đỏ hay kẹt xe lắm. Minh nhớ đội nón bảo hiểm nghen."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_queo_phai_850d385e",
+            "voc_vong_xoay_d15952d9",
+            "voc_xe_dap_02368010",
+            "voc_xe_dap_dien_9199a389",
+            "voc_non_bao_hiem_137f151d",
+            "voc_den_do_cb8a794a",
+            "voc_ket_xe_79ef08e0",
+            "voc_hem_c6d048cb",
+            "voc_di_thang_d3d4f635",
+            "voc_cau_1a33ec2e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xe cộ và giao hàng: Xe ba bánh chở khách",
+          "learningOutcome": "Hiểu chỗ ngồi của khách trên xích lô.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Một chiếc xích lô chở khách chạy ngang đầu hẻm.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "vy",
+                "role": "bạn ở nhà số 12"
+              }
+            ],
+            "props": [
+              "prop_traffic_light",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Xe ba bánh chở khách kia là xe gì vậy Vy?"
+            },
+            {
+              "speakerId": "vy",
+              "textVi": "Xích lô đó. Khách ngồi phía trước, người đạp ngồi phía sau."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Đi xích lô, khách ngồi ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phía sau người đạp"
+              },
+              {
+                "id": "o2",
+                "textVi": "Phía trước người đạp"
+              },
+              {
+                "id": "o3",
+                "textVi": "Kế bên người đạp"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phía trước người đạp",
+            "feedbackVi": "Vy nói khách ngồi phía trước, còn người đạp ngồi phía sau."
+          },
+          "vocabRefs": [
+            "voc_xich_lo_96a51710",
+            "voc_phia_truoc_48e111cb",
+            "voc_ke_ben_d3238811"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xe cộ và giao hàng: Xe số hay xe tay ga?",
+          "learningOutcome": "Phân biệt hai loại xe máy theo cách chạy.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Hai chiếc xe máy dựng cạnh nhau trong hẻm, một xe số và một xe tay ga.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "vy",
+                "role": "bạn ở nhà số 12"
+              }
+            ],
+            "props": [
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Xe số với xe tay ga khác nhau sao Vy?"
+            },
+            {
+              "speakerId": "vy",
+              "textVi": "Chạy xe số phải sang số bằng chân. Xe tay ga thì không cần."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bạn muốn thuê xe máy mà không phải sang số bằng chân. Bạn chọn xe nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Xe tay ga"
+              },
+              {
+                "id": "o2",
+                "textVi": "Xe số"
+              },
+              {
+                "id": "o3",
+                "textVi": "Xe đạp"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Xe tay ga",
+            "feedbackVi": "Xe tay ga không cần sang số bằng chân. Xe đạp không phải xe máy."
+          },
+          "vocabRefs": [
+            "voc_xe_dap_02368010",
+            "voc_xe_tay_ga_8e741cd1",
+            "voc_xe_so_13918fd3",
+            "voc_xe_may_d8d27d27"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Xe cộ và giao hàng: Tới vòng xoay rồi sao nữa?",
+          "learningOutcome": "Dùng lời dặn đã nghe để đi tiếp.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Minh dừng xe sát lề trước vòng xoay, gọi điện cho Vy.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "vy",
+                "role": "bạn ở nhà số 12"
+              }
+            ],
+            "props": [
+              "prop_traffic_light",
+              "prop_phone"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Vy ơi, mình tới vòng xoay rồi. Giờ đi đâu nữa?"
+            },
+            {
+              "speakerId": "vy",
+              "textVi": "Minh nhớ hồi nãy mình dặn gì không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo lời Vy dặn lúc đầu, từ vòng xoay Minh đi thế nào để tới cầu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quay lại đèn đỏ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đi thẳng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Quẹo phải"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Quẹo phải",
+            "feedbackVi": "Vy dặn đi thẳng ở đèn đỏ, còn tới vòng xoay thì quẹo phải là thấy cầu."
+          },
+          "vocabRefs": [
+            "voc_queo_phai_850d385e",
+            "voc_vong_xoay_d15952d9",
+            "voc_den_do_cb8a794a",
+            "voc_di_thang_d3d4f635",
+            "voc_quay_lai_012a7943",
+            "voc_cau_1a33ec2e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xe cộ và giao hàng: Đừng quên nón bảo hiểm",
+          "learningOutcome": "Ghép lời nhắc đội nón.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Vy cầm nón bảo hiểm chạy theo Minh. Các thẻ cụm từ xếp bên dưới.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "vy",
+                "role": "bạn ở nhà số 12"
+              }
+            ],
+            "props": [
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "vy",
+              "textVi": "Khoan, Minh quên đồ rồi kìa!"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ghép các cụm “nón bảo hiểm”, “khi đi”, “xe đạp điện”, “Minh nhớ đội” thành lời nhắc của Vy.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Minh nhớ đội xe đạp điện khi đi nón bảo hiểm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Khi đi Minh nhớ đội xe đạp điện nón bảo hiểm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Minh nhớ đội nón bảo hiểm khi đi xe đạp điện."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Minh nhớ đội nón bảo hiểm khi đi xe đạp điện.",
+            "feedbackVi": "“Đội” dùng với nón, “đi” dùng với xe. Người được nhắc là Minh."
+          },
+          "vocabRefs": [
+            "voc_xe_dap_02368010",
+            "voc_xe_dap_dien_9199a389",
+            "voc_non_bao_hiem_137f151d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Xe cộ và giao hàng: Báo tin kẹt xe",
+          "learningOutcome": "Báo lý do và thời gian tới trễ.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Nhiều xe dừng kín đường ở đèn đỏ. Minh đã tấp xe đạp điện vào sát lề, nghe điện thoại.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "vy",
+                "role": "bạn ở nhà số 12"
+              }
+            ],
+            "props": [
+              "prop_traffic_light",
+              "prop_phone"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "vy",
+              "textVi": "Minh tới đâu rồi? Mình chờ ở cầu nè."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hôm sau, Minh hẹn gặp Vy ở cầu. Xe đông quá, Minh đứng yên ở đèn đỏ. Minh trả lời Vy câu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình bị kẹt xe ở đèn đỏ, chắc trễ mười phút."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình qua cầu rồi, đường vắng lắm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình còn ở nhà, chưa lấy xe đạp điện ra khỏi hẻm."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mình bị kẹt xe ở đèn đỏ, chắc trễ mười phút.",
+            "feedbackVi": "Câu đúng cho biết Minh đang ở đâu, vì sao chậm và trễ bao lâu."
+          },
+          "vocabRefs": [
+            "voc_xe_dap_02368010",
+            "voc_xe_dap_dien_9199a389",
+            "voc_den_do_cb8a794a",
+            "voc_ket_xe_79ef08e0",
+            "voc_hem_c6d048cb",
+            "voc_cau_1a33ec2e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_sg_l2_street_directions/P006",
+      "theme": "Xe cộ và giao hàng",
+      "mode": "Tái tạo",
+      "learningOutcome": "Chỉ đường qua điện thoại cho người giao hàng tìm vào hẻm.",
+      "newVocabIds": [
+        "voc_xe_tai_c5e1e6de",
+        "voc_xe_ba_gac_036c1e36",
+        "voc_giao_hang_2f069498",
+        "voc_dien_thoai_81832d26",
+        "voc_quan_ao_87c7ae14",
+        "voc_ao_8956af5e",
+        "voc_may_may_6ba6ea4b",
+        "voc_cot_dien_48348788"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xe cộ và giao hàng: Khôi gọi hỏi đường",
+          "learningOutcome": "Theo dõi Minh đổi vai thành người chỉ đường.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Hai đầu cuộc gọi. Khôi đứng cạnh xe ba gác ở cây xăng, Minh đứng ở cuối hẻm 45.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "khoi",
+                "role": "người phụ giao hàng"
+              }
+            ],
+            "props": [
+              "prop_phone",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "khoi",
+              "textVi": "Anh Minh ơi, em đi giao hàng cho tiệm may mà lạc đường rồi. Em đi từ trạm xe buýt tới, giờ đang ở cây xăng."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Em đi lố rồi. Em quay lại, hẻm 45 nằm bên trái, ngay cột điện."
+            },
+            {
+              "speakerId": "khoi",
+              "textVi": "Chú em chở máy may bằng xe ba gác. Xe vô hẻm được không anh?"
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Xe ba gác thì được, xe tải thì không. Tiệm may ở cuối hẻm nghen."
+            },
+            {
+              "speakerId": "khoi",
+              "textVi": "Dạ. Ngoài máy may còn một bao quần áo. Mà điện thoại em sắp hết pin rồi."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Vậy anh ra đầu hẻm đứng chờ em."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lac_duong_a0edc796",
+            "voc_tiem_b4451a01",
+            "voc_dau_hem_efc5e082",
+            "voc_cuoi_hem_f2dc8a4a",
+            "voc_cay_xang_86e1d0ba",
+            "voc_di_lo_40f40279",
+            "voc_xe_tai_c5e1e6de",
+            "voc_xe_ba_gac_036c1e36",
+            "voc_giao_hang_2f069498",
+            "voc_dien_thoai_81832d26",
+            "voc_quan_ao_87c7ae14",
+            "voc_may_may_6ba6ea4b",
+            "voc_cot_dien_48348788",
+            "voc_hem_c6d048cb",
+            "voc_quay_lai_012a7943",
+            "voc_ben_trai_b2941357",
+            "voc_tiem_may_033878cb",
+            "voc_tram_xe_buyt_9c2b66f4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xe cộ và giao hàng: Vì sao xe tải không vào?",
+          "learningOutcome": "Tìm lý do trong lời dặn.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Một chiếc xe tải dừng ngoài đường lớn, trước đầu hẻm hẹp.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "khoi",
+                "role": "người phụ giao hàng"
+              }
+            ],
+            "props": [
+              "prop_phone"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "khoi",
+              "textVi": "Sao xe ba gác vô được mà xe tải thì không hả anh?"
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Hẻm nhỏ mà lại là hẻm cụt, xe tải không quay đầu được."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Vì sao xe tải không nên vào hẻm 45?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì đầu hẻm đang kẹt xe, phải chờ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì tiệm may ở cuối hẻm chưa mở cửa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vì hẻm nhỏ, xe không có chỗ quay đầu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vì hẻm nhỏ, xe không có chỗ quay đầu.",
+            "feedbackVi": "Hẻm 45 nhỏ và là hẻm cụt, xe tải vào rồi không quay đầu ra được."
+          },
+          "vocabRefs": [
+            "voc_tiem_b4451a01",
+            "voc_dau_hem_efc5e082",
+            "voc_cuoi_hem_f2dc8a4a",
+            "voc_hem_cut_daac2484",
+            "voc_ket_xe_79ef08e0",
+            "voc_xe_tai_c5e1e6de",
+            "voc_hem_c6d048cb",
+            "voc_quay_dau_6cb36e06",
+            "voc_tiem_may_033878cb",
+            "voc_xe_ba_gac_036c1e36"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xe cộ và giao hàng: Cái áo ghi tên Minh",
+          "learningOutcome": "Phân biệt “áo” với “quần áo” trong tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Khôi mở bao quần áo, cầm lên một cái áo có gắn tờ giấy ghi tên Minh.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "khoi",
+                "role": "người phụ giao hàng"
+              }
+            ],
+            "props": [
+              "prop_phone"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "khoi",
+              "textVi": "Trong bao quần áo có một món ghi tên anh nè."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Chắc là cái áo anh gửi sửa tuần trước."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Minh đoán món đồ ghi tên mình là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một cái áo đã gửi sửa"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả bao quần áo mới"
+              },
+              {
+                "id": "o3",
+                "textVi": "Một cái nón bảo hiểm"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một cái áo đã gửi sửa",
+            "feedbackVi": "Minh chỉ nhắc tới cái áo gửi sửa tuần trước. “Quần áo” là cả bao đồ nói chung."
+          },
+          "vocabRefs": [
+            "voc_non_bao_hiem_137f151d",
+            "voc_quan_ao_87c7ae14",
+            "voc_ao_8956af5e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Xe cộ và giao hàng: Xưng hô qua điện thoại",
+          "learningOutcome": "Chọn cặp xưng hô đúng tuổi khi gọi điện.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Minh cầm điện thoại, số gọi tới chưa lưu tên.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "khoi",
+                "role": "người phụ giao hàng"
+              }
+            ],
+            "props": [
+              "prop_phone"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Alo, Minh nghe đây. Ai gọi vậy?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Lúc Khôi mới gọi, điện thoại của Minh hiện số lạ. Khôi mười sáu tuổi, Minh hai mươi sáu tuổi. Khôi trả lời câu nào cho đúng vai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh là Khôi. Em chỉ đường giùm anh với."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạ, em là Khôi. Anh chỉ đường giùm em với."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, con là Khôi. Chú chỉ đường giùm con với."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Dạ, em là Khôi. Anh chỉ đường giùm em với.",
+            "feedbackVi": "Minh lớn hơn Khôi mười tuổi, như anh với em. Khôi xưng em và gọi Minh là anh."
+          },
+          "vocabRefs": [
+            "voc_gium_34cd16dd",
+            "voc_chi_duong_ca14f8e6",
+            "voc_dien_thoai_81832d26"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xe cộ và giao hàng: Tả đầu hẻm cho dễ thấy",
+          "learningOutcome": "Ghép câu tả mốc ở đầu hẻm.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Đầu hẻm 45 có cột điện và tiệm tạp hóa. Các thẻ cụm từ xếp bên dưới.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "khoi",
+                "role": "người phụ giao hàng"
+              }
+            ],
+            "props": [
+              "prop_phone"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "khoi",
+              "textVi": "Đầu hẻm có gì để em dễ thấy vậy anh?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ghép các cụm “sát bên là tiệm tạp hóa”, “có”, “cột điện”, “đầu hẻm” thành câu trả lời của Minh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cột điện có đầu hẻm, sát bên là tiệm tạp hóa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đầu hẻm có cột điện, sát bên là tiệm tạp hóa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Có đầu hẻm, sát bên là tiệm tạp hóa cột điện."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đầu hẻm có cột điện, sát bên là tiệm tạp hóa.",
+            "feedbackVi": "Nêu nơi chốn trước, rồi tới vật có ở đó: đầu hẻm có cột điện."
+          },
+          "vocabRefs": [
+            "voc_tiem_b4451a01",
+            "voc_tap_hoa_e1f77120",
+            "voc_dau_hem_efc5e082",
+            "voc_sat_ben_28656984",
+            "voc_cot_dien_48348788",
+            "voc_hem_c6d048cb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Xe cộ và giao hàng: Dặn tài xế xe tải",
+          "learningOutcome": "Chuyển lời dặn sang tình huống xe lớn hơn.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Minh và Khôi đứng ở đầu hẻm, nhìn ra đường lớn.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "khoi",
+                "role": "người phụ giao hàng"
+              }
+            ],
+            "props": [
+              "prop_phone"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "khoi",
+              "textVi": "Mai có xe tải giao hàng cho tiệm may đó anh."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Để mai anh dặn tài xế cho."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hôm sau, tài xế xe tải gọi hỏi Minh chỗ dừng xe. Minh dặn câu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh dừng xe ở đầu hẻm, tụi em ra lấy hàng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Anh chạy xe tới cuối hẻm, tụi em chờ ở đó."
+              },
+              {
+                "id": "o3",
+                "textVi": "Anh vô hẻm rồi chạy thẳng ra vòng xoay."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Anh dừng xe ở đầu hẻm, tụi em ra lấy hàng.",
+            "feedbackVi": "Xe tải không quay đầu được trong hẻm cụt, nên phải dừng ngoài đầu hẻm."
+          },
+          "vocabRefs": [
+            "voc_tiem_b4451a01",
+            "voc_dau_hem_efc5e082",
+            "voc_cuoi_hem_f2dc8a4a",
+            "voc_vong_xoay_d15952d9",
+            "voc_hem_cut_daac2484",
+            "voc_xe_tai_c5e1e6de",
+            "voc_hem_c6d048cb",
+            "voc_quay_dau_6cb36e06",
+            "voc_tiem_may_033878cb",
+            "voc_tai_xe_aa1c64a5",
+            "voc_giao_hang_2f069498"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_sg_l2_street_directions/P007",
+      "theme": "Đến nơi và phụ việc nhà",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Tìm đồ trong bếp theo lời chỉ vị trí và tự nhớ lại đường đi.",
+      "newVocabIds": [
+        "voc_bep_98d01cc1",
+        "voc_noi_99ff7c1e",
+        "voc_thot_cb3f7077",
+        "voc_thau_baae72e9",
+        "voc_chen_d1697676",
+        "voc_binh_tra_5df4328c",
+        "voc_thuoc_a0aca7b3",
+        "voc_tu_thuoc_21036aa0"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đến nơi và phụ việc nhà: Phụ Vy nấu ăn",
+          "learningOutcome": "Theo dõi lời nhờ và lời chỉ chỗ để đồ.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Trong bếp nhà số 12. Vy đứng cắt thịt, nồi canh trên bếp, chén sát bên bếp, bình trà trên bàn, tủ thuốc kế bên cửa.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "vy",
+                "role": "bạn ở nhà số 12"
+              }
+            ],
+            "props": [
+              "prop_kettle",
+              "prop_table"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Mình về rồi nè. Vy để mình phụ nấu ăn nghen."
+            },
+            {
+              "speakerId": "vy",
+              "textVi": "Minh rửa rau trong thau giùm mình. Coi chừng nồi canh trên bếp sắp sôi."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Chén với bình trà để ở đâu vậy Vy?"
+            },
+            {
+              "speakerId": "vy",
+              "textVi": "Chén ở sát bên bếp. Bình trà ở trên bàn, phía trước Minh đó."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Ủa, Vy đứt tay hả? Thuốc để ở đâu?"
+            },
+            {
+              "speakerId": "vy",
+              "textVi": "Ừ, mình cắt thịt trên thớt mà không để ý. Tủ thuốc ở kế bên cửa."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gium_34cd16dd",
+            "voc_sat_ben_28656984",
+            "voc_bep_98d01cc1",
+            "voc_noi_99ff7c1e",
+            "voc_thot_cb3f7077",
+            "voc_thau_baae72e9",
+            "voc_chen_d1697676",
+            "voc_binh_tra_5df4328c",
+            "voc_thuoc_a0aca7b3",
+            "voc_tu_thuoc_21036aa0",
+            "voc_phia_truoc_48e111cb",
+            "voc_ke_ben_d3238811"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đến nơi và phụ việc nhà: Lấy chén ở đâu?",
+          "learningOutcome": "Xác định vị trí đồ vật trong bếp.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Minh nhìn quanh bếp để tìm chén.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "vy",
+                "role": "bạn ở nhà số 12"
+              }
+            ],
+            "props": [
+              "prop_kettle",
+              "prop_table"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "vy",
+              "textVi": "Nồi canh chín rồi, Minh dọn chén ra giùm mình nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo lời Vy, Minh lấy chén ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trên bàn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Sát bên bếp"
+              },
+              {
+                "id": "o3",
+                "textVi": "Trong thau"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Sát bên bếp",
+            "feedbackVi": "Vy nói chén ở sát bên bếp. Trên bàn là bình trà, trong thau là rau."
+          },
+          "vocabRefs": [
+            "voc_sat_ben_28656984",
+            "voc_bep_98d01cc1",
+            "voc_thau_baae72e9",
+            "voc_chen_d1697676",
+            "voc_binh_tra_5df4328c",
+            "voc_gium_34cd16dd",
+            "voc_noi_99ff7c1e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đến nơi và phụ việc nhà: Thau hay thớt?",
+          "learningOutcome": "Ghép đồ dùng với việc làm.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Thớt nhỏ và thau rau đặt cạnh nhau trên bàn bếp.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "vy",
+                "role": "bạn ở nhà số 12"
+              }
+            ],
+            "props": [
+              "prop_kettle",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Mình cắt chanh ở đâu được Vy?"
+            },
+            {
+              "speakerId": "vy",
+              "textVi": "Minh lấy cái thớt nhỏ nghen. Thau đang ngâm rau rồi."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Thau và thớt dùng để làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thau để cắt, thớt để rửa"
+              },
+              {
+                "id": "o2",
+                "textVi": "Thau để nấu, thớt để rót trà"
+              },
+              {
+                "id": "o3",
+                "textVi": "Thau để rửa, thớt để cắt"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Thau để rửa, thớt để cắt",
+            "feedbackVi": "Rau ngâm và rửa trong thau. Thịt, chanh thì cắt trên thớt."
+          },
+          "vocabRefs": [
+            "voc_thot_cb3f7077",
+            "voc_thau_baae72e9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Đến nơi và phụ việc nhà: Đi mua băng dán",
+          "learningOutcome": "Tự suy ra hướng đi ngược lại.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Minh đứng ở cửa nhà số 12, nhớ lại con đường từ trạm xe buýt vào hẻm.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "vy",
+                "role": "bạn ở nhà số 12"
+              }
+            ],
+            "props": [
+              "prop_kettle",
+              "prop_street_sign"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "vy",
+              "textVi": "Tủ thuốc hết băng dán rồi. Minh ra nhà thuốc kế bên trạm xe buýt giùm mình nghen."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Để mình nhớ coi. Từ trạm xe buýt đi tới thì quẹo phải vô hẻm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ra khỏi hẻm 45, Minh đi thế nào để tới nhà thuốc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quẹo phải, đi về phía cây xăng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Quẹo trái, đi về phía trạm xe buýt"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đi thẳng, đi về phía chợ"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Quẹo trái, đi về phía trạm xe buýt",
+            "feedbackVi": "Từ trạm xe buýt đi tới, quẹo phải là vào hẻm. Vậy ra khỏi hẻm, muốn về trạm xe buýt thì quẹo trái."
+          },
+          "vocabRefs": [
+            "voc_gium_34cd16dd",
+            "voc_queo_phai_850d385e",
+            "voc_queo_trai_a017b44e",
+            "voc_cay_xang_86e1d0ba",
+            "voc_thuoc_a0aca7b3",
+            "voc_tu_thuoc_21036aa0",
+            "voc_hem_c6d048cb",
+            "voc_cho_7b572357",
+            "voc_di_thang_d3d4f635",
+            "voc_ke_ben_d3238811",
+            "voc_tram_xe_buyt_9c2b66f4",
+            "voc_nha_thuoc_e3902fc2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đến nơi và phụ việc nhà: Lời nhờ trong bếp",
+          "learningOutcome": "Ghép lời nhờ có “giùm” và chỉ chỗ.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Vy bận tay bên bếp. Các thẻ cụm từ xếp bên dưới.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "vy",
+                "role": "bạn ở nhà số 12"
+              }
+            ],
+            "props": [
+              "prop_kettle"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "minh",
+              "textVi": "Giờ mình lấy gì nữa Vy?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ghép các cụm “sát bên bếp”, “giùm mình”, “Minh lấy”, “mấy cái chén” thành lời nhờ tự nhiên của Vy.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Minh lấy giùm mình mấy cái chén sát bên bếp."
+              },
+              {
+                "id": "o2",
+                "textVi": "Sát bên bếp giùm mình Minh lấy mấy cái chén."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giùm mình Minh lấy sát bên bếp mấy cái chén."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Minh lấy giùm mình mấy cái chén sát bên bếp.",
+            "feedbackVi": "“Giùm mình” đứng sau động từ “lấy”, không đứng trước. “Sát bên bếp” đứng sau món đồ cần lấy để chỉ chỗ."
+          },
+          "vocabRefs": [
+            "voc_gium_34cd16dd",
+            "voc_sat_ben_28656984",
+            "voc_bep_98d01cc1",
+            "voc_chen_d1697676"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết node: Sài Gòn: Hỏi đường trong khu phố",
+          "learningOutcome": "Ghi nhận cuối node; kết quả cần tính từ dữ liệu runtime đã xác minh.",
+          "visual": {
+            "sceneAssetId": "scene_sg_neighbourhood",
+            "description": "Minh và Vy ngồi ở bàn trong nhà số 12, bữa cơm đã dọn xong. Bản đồ con hẻm treo phía sau để nhìn lại các mốc đã đi qua.",
+            "characters": [
+              {
+                "id": "minh",
+                "role": "khách tới khu phố"
+              },
+              {
+                "id": "vy",
+                "role": "bạn ở nhà số 12"
+              }
+            ],
+            "props": [
+              "prop_kettle",
+              "prop_table",
+              "prop_map"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "scorePct": null,
+          "actualScore": null,
+          "passed": null,
+          "messageVi": "Chưa có kết quả chấm runtime; không kết luận đạt hay chưa đạt."
+        }
+      ]
+    }
+  ]
+}

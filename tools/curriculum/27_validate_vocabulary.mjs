@@ -62,8 +62,8 @@ function validate(catalog,master,matrix,syllabus,opts={}) {
     let h=line.match(/^- \*\*ID:\*\* `(node_[^`]+)`/);if(h)node=h[1];
     let p=line.match(/^\| (P\d{3}) \|.*\| (\d+) \|$/);if(p){let k=node+"/"+p[1];if(plans.has(k))fail("duplicate plan "+k);plans.set(k,Number(p[2]))}
   }
-  if(master.length!==50||nodes.size!==50||matrix.length!==50||mat.size!==50)fail("Initial curriculum must contain exactly 50 master and matrix rows");
-  if(master.reduce((s,r)=>s+Number(r.vocab_target_count),0)!==4535)fail("Approved curriculum vocabulary target mismatch");
+  if(master.length!==51||nodes.size!==51||matrix.length!==51||mat.size!==51)fail("Approved curriculum must contain exactly 51 master and matrix rows");
+  if(master.reduce((s,r)=>s+Number(r.vocab_target_count),0)!==4591)fail("Approved curriculum vocabulary target mismatch");
   for(const n of master){let m=mat.get(n.node_id);if(!m||Number(m.vocab_count)!==Number(n.vocab_target_count))fail("Master/matrix mismatch "+n.node_id);const ps=[...plans.entries()].filter(([k])=>k.startsWith(n.node_id+"/"));if(ps.length!==Number(m?.session_count)||ps.reduce((s,[,v])=>s+v,0)!==Number(n.vocab_target_count))fail("Syllabus plan mismatch "+n.node_id)}
   const required=["vocab_id","introduced_in_node_id","cefr_level","session_plan_id","word_vi","sense_key","tone_pattern","ipa_segmental","ipa_tonal_draft","ipa_southern_segmental","ipa_southern_tonal_draft","ipa_southern_status","ipa_status","audio_status","review_status","reference_dialect"];
   for(const r of catalog){

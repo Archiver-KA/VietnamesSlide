@@ -35,8 +35,8 @@
   "roof_tin_4": {"name": "Mái tôn 4 m", "group": "Mái nhà", "width": 4, "color": "7FA7AE", "components": ["sheet", "gable", "eaves"], "interactions": ["shelter"], "props": [], "words": ["mái nhà", "mái tôn"]},
   "water_tank": {"name": "Bồn nước inox", "group": "Mái nhà", "components": ["tank", "stand", "pipe"], "interactions": ["fill"], "props": [], "words": ["nước"]},
   "sign_cafe": {"name": "Biển quán cà phê", "group": "Biển hiệu", "text": "CÀ PHÊ NẮNG", "color": "136361", "ink": "FFF4CC", "size": [3.5, 0.56], "components": ["board", "frame", "letters", "lights"], "interactions": ["read", "point"], "props": [], "words": ["quán cà phê", "cà phê"]},
-  "sign_banh_mi": {"name": "Biển tiệm bánh mì", "group": "Biển hiệu", "text": "BÁNH MÌ", "color": "DC4836", "ink": "FFF4CC", "size": [2.5, 0.56], "components": ["board", "frame", "letters", "lights"], "interactions": ["read", "point"], "props": [], "words": ["tiệm bánh mì", "bánh mì"]},
-  "sign_pho": {"name": "Biển quán phở", "group": "Biển hiệu", "text": "PHỞ BÒ", "color": "FFF4CC", "ink": "DC4836", "size": [3.3, 0.56], "components": ["board", "frame", "letters", "lights"], "interactions": ["read", "point"], "props": [], "words": ["quán phở", "phở"]},
+  "sign_banh_mi": {"name": "Biển tiệm bánh mì", "group": "Biển hiệu", "text": "BÁNH MÌ", "color": "DC4836", "ink": "FFF4CC", "size": [2.5, 0.56], "components": ["board", "frame", "letters", "lights"], "interactions": ["read", "point"], "props": [], "words": ["tiệm", "bánh mì"]},
+  "sign_pho": {"name": "Biển quán phở", "group": "Biển hiệu", "text": "PHỞ BÒ", "color": "FFF4CC", "ink": "DC4836", "size": [3.3, 0.56], "components": ["board", "frame", "letters", "lights"], "interactions": ["read", "point"], "props": [], "words": ["phở"]},
   "sign_tap_hoa": {"name": "Biển tạp hóa", "group": "Biển hiệu", "text": "TẠP HÓA", "color": "3C7FB8", "ink": "FFF4CC", "size": [3.4, 0.56], "components": ["board", "frame", "letters", "lights"], "interactions": ["read", "point"], "props": [], "words": ["tạp hóa"]},
   "sign_may": {"name": "Biển tiệm may", "group": "Biển hiệu", "text": "TIỆM MAY", "color": "8C6A9E", "ink": "FFF4CC", "size": [2.5, 0.56], "components": ["board", "frame", "letters", "lights"], "interactions": ["read", "point"], "props": [], "words": ["tiệm may"]},
   "sign_thuoc": {"name": "Biển nhà thuốc", "group": "Biển hiệu", "text": "NHÀ THUỐC", "color": "2F9A7E", "ink": "FFFFFF", "size": [2.6, 0.56], "components": ["board", "frame", "letters", "lights"], "interactions": ["read", "point"], "props": [], "words": ["nhà thuốc"]},
@@ -46,6 +46,6 @@
   "laundry": {"name": "Sào phơi quần áo", "group": "Trang trí", "components": ["pole", "shirts", "trousers", "towel"], "interactions": ["hang", "take"], "props": [], "words": ["quần áo"]},
   "lantern": {"name": "Đèn lồng treo", "group": "Trang trí", "color": "DC4836", "components": ["lantern", "cord", "tassel"], "interactions": ["turn_on"], "props": [], "words": ["đèn lồng", "đèn"]},
   "meter": {"name": "Đồng hồ điện", "group": "Trang trí", "components": ["box", "dial", "pipe"], "interactions": ["read"], "props": [], "words": ["điện"]},
-  "plant_shelf": {"name": "Kệ cây cảnh", "group": "Trang trí", "components": ["shelf", "pots", "plants"], "interactions": ["water", "move"], "props": [], "words": ["cây cảnh", "cây"]},
+  "plant_shelf": {"name": "Kệ cây cảnh", "group": "Trang trí", "components": ["shelf", "pots", "plants"], "interactions": ["water", "move"], "props": [], "words": ["cây kiểng", "cây"]},
   "wall_lamp": {"name": "Đèn tường", "group": "Trang trí", "color": "2D414C", "components": ["bracket", "shade", "bulb"], "interactions": ["turn_on", "turn_off"], "props": [], "words": ["đèn"]}
 }

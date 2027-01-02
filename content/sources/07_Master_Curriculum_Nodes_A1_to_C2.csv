@@ -49,3 +49,4 @@ node_life_family_feelings,arc_urban_living,node_life_time_schedule,2,A2,v1.1,PRO
 node_boss_a1_checkpoint,arc_milestone,,1,A1,v1.0,FREE,80,Tổng kiểm tra Bậc A1 (Milestone Boss),"Tổng hợp xưng hô, gọi món, thời gian",Nghe phân biệt 6 thanh & gõ Telex,0,opus_direct_svg
 node_boss_a2_checkpoint,arc_milestone,node_boss_a1_checkpoint,2,A2,v1.1,PRO,80,Tổng kiểm tra Bậc A2 (Milestone Boss),"Tổng hợp hỏi đường, mua sắm, phó từ",Nguyên âm đôi & đọc hiểu tin nhắn,0,opus_direct_svg
 node_boss_b1_b2_checkpoint,arc_milestone,node_boss_a2_checkpoint,4,B2,v1.1,PRO,80,Tổng kiểm tra Trung cấp B1-B2,"Tổng hợp quy trình, điều kiện, từ láy",Nghe hiểu đa giọng Bắc-Trung-Nam,0,opus_direct_svg
+node_sg_l2_street_directions,arc_urban_living,node_life_grab_qr,2,A2,v1.1,PRO,75,Sài Gòn: Hỏi đường trong khu phố,Câu chỉ đường theo mốc (tới... thì quẹo...); lời nhờ với giùm,Nhận diện âm cuối n/ng và d/v/gi trong giọng Nam,56,custom_pipeline

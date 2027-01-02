@@ -31,12 +31,12 @@
   "kettle": {"name":"Ấm nước inox","group":"Dụng cụ","components":["body","lid","spout","handle"],"interactions":["hold","pour"],"props":["prop_kettle"],"words":["ấm nước","ấm"],"mount":"surface"},
   "cutting_board": {"name":"Thớt và dao","group":"Dụng cụ","components":["board","knife"],"interactions":["cut","hold"],"props":[],"words":["thớt","dao"],"mount":"surface"},
   "basin": {"name":"Thau rửa chén","group":"Dụng cụ","components":["basin","water","bowls"],"interactions":["wash","carry"],"props":[],"words":["thau","chén"]},
-  "parasol": {"name":"Ô che nắng","group":"Trưng bày","components":["canopy","pole","base"],"interactions":["open","close"],"props":[],"words":["ô","dù"]},
+  "parasol": {"name":"Ô che nắng","group":"Trưng bày","components":["canopy","pole","base"],"interactions":["open","close"],"props":[],"words":["cây dù", "dù"]},
   "menu_board": {"name":"Bảng thực đơn","group":"Trưng bày","components":["board","frame","easel"],"interactions":["read","point"],"props":["prop_menu"],"words":["thực đơn"]},
   "price_board": {"name":"Bảng giá","group":"Trưng bày","components":["board","chain"],"interactions":["read","point"],"props":["prop_price_board"],"words":["bảng giá","giá"],"mount":"wall"},
   "string_lights": {"name":"Dây đèn 3 m","group":"Trưng bày","components":["cable","bulbs"],"interactions":["turn_on","turn_off"],"props":[],"words":["đèn"],"mount":"hang"},
   "non_la": {"name":"Nón lá","group":"Trưng bày","components":["cone","strap"],"interactions":["wear","take"],"props":[],"words":["nón lá"],"mount":"surface"},
   "bamboo_basket": {"name":"Thúng tre","group":"Trưng bày","components":["basket","rim"],"interactions":["carry","place"],"props":["prop_basket"],"words":["thúng","rổ"],"mount":"surface"},
   "phone": {"name":"Điện thoại có bản đồ","group":"Dụng cụ","components":["case","screen","route","pin"],"interactions":["hold","tap","show"],"props":["prop_phone"],"words":["điện thoại"],"mount":"surface"},
-  "umbrella": {"name":"Ô cầm tay","group":"Dụng cụ","components":["canopy","shaft","handle"],"interactions":["open","close","hold"],"props":["prop_weather_card"],"words":["ô","dù"]}
+  "umbrella": {"name":"Ô cầm tay","group":"Dụng cụ","components":["canopy","shaft","handle"],"interactions":["open","close","hold"],"props":["prop_weather_card"],"words":["cây dù", "dù"]}
 }

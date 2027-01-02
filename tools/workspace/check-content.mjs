@@ -14,7 +14,7 @@ const coverage = report('30_curriculum_coverage.mjs');
 const exposure = report('32_audit_vocab_exposure.mjs');
 const { totals, nodes, validators } = coverage;
 const failures = [];
-if (totals.nodes !== 50 || totals.authored.nodes !== totals.nodes) failures.push('authored node count');
+if (totals.nodes !== 51 || totals.authored.nodes !== totals.nodes) failures.push('authored node count');
 for (const key of ['sessions', 'slides', 'new_vocabulary']) {
   if (totals.authored[key] !== totals.planned[key]) failures.push(`${key} coverage`);
 }

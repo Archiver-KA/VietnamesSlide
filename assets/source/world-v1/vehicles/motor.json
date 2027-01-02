@@ -6,7 +6,7 @@
   "bicycle": {"name":"Xe đạp","group":"Xe đạp","color":"2F8F7B","components":["frame","wheel_front","wheel_rear","handlebar","saddle","pedals","basket","rack","stand"],"interactions":["ride","park","push"],"props":[],"words":["xe đạp"]},
   "ebike": {"name":"Xe đạp điện","group":"Xe đạp","color":"EE7B62","components":["frame","battery","wheel_front","wheel_rear","handlebar","seat","basket","stand"],"interactions":["ride","park","charge"],"props":[],"words":["xe đạp điện","xe đạp"]},
   "cyclo": {"name":"Xích lô","group":"Xe đạp","color":"DC4836","components":["passenger_seat","canopy","wheel_left","wheel_right","wheel_rear","saddle","pedals"],"interactions":["ride","sit","pick_up"],"props":[],"words":["xích lô"]},
-  "taxi": {"name":"Taxi","group":"Ô tô","color":"2F9A7E","components":["body","cabin","roof_sign","wheels","lights","doors"],"interactions":["book","stop","ride"],"props":[],"words":["taxi","xe taxi"]},
+  "taxi": {"name":"Taxi","group":"Ô tô","color":"2F9A7E","components":["body","cabin","roof_sign","wheels","lights","doors"],"interactions":["book","stop","ride"],"props":[],"words":["tắc-xi"]},
   "bus": {"name":"Xe buýt","group":"Ô tô","color":"5FA55A","components":["body","windows","doors","route_sign","wheels","lights"],"interactions":["wait","board","get_off"],"props":[],"words":["xe buýt"]},
   "truck": {"name":"Xe tải nhỏ","group":"Ô tô","color":"3C7FB8","components":["cab","cargo_bed","wheels","lights","crates"],"interactions":["load","deliver","park"],"props":[],"words":["xe tải"]},
   "ba_gac": {"name":"Xe ba gác","group":"Xe máy","color":"5D7F8C","components":["front_body","cargo_bed","wheel_front","wheel_left","wheel_right","handlebar","seat"],"interactions":["load","deliver","park"],"props":[],"words":["xe ba gác"]},

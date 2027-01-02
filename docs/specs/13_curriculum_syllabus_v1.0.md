@@ -24,4 +24,4 @@ Bản chỉ mục dẫn xuất từ CSV 07 và syllabus đầy đủ 13b, không
 | `node_life_time_schedule` | Thời gian, Thứ ngày & Hẹn gặp | A1 | 9 | 76 | 54 |
 | `node_boss_a1_checkpoint` | Tổng kiểm tra Bậc A1 (Milestone Boss) | A1 | 1 | 0 | 6 |
 
-Đọc [giáo án chi tiết 50 node](../../content/sources/13b_curriculum_syllabus_full.md) theo ID. Ngưỡng từ CSV 07; lịch ôn từ FSRS; không tự tạo node/đường mở khóa.
+Đọc [giáo án chi tiết 51 node](../../content/sources/13b_curriculum_syllabus_full.md) theo ID. Ngưỡng từ CSV 07; lịch ôn từ FSRS; không tự tạo node/đường mở khóa.

@@ -15,9 +15,9 @@ class ScenePlanTest(unittest.TestCase):
     def test_sync(self):
         for path, text in self.files.items():
             self.assertEqual(path.read_text(), text, path.name)
-        self.assertEqual(len(self.docs), 50)
-        self.assertEqual(len(self.reports["sessions.csv"]), 576)
-        self.assertEqual(len(self.reports["dialogue.csv"]), 3241)
+        self.assertEqual(len(self.docs), 51)
+        self.assertEqual(len(self.reports["sessions.csv"]), 583)
+        self.assertEqual(len(self.reports["dialogue.csv"]), 3337)
         self.assertEqual(
             len(self.reports["props.csv"]), len(load(SOURCE / "13d_prop_briefs.json"))
         )
@@ -56,7 +56,7 @@ class ScenePlanTest(unittest.TestCase):
                     self.assertTrue(
                         set(b["visual"]["props"]) <= set(doc["node"]["propAssetIds"])
                     )
-        self.assertEqual(seen, 3456)
+        self.assertEqual(seen, 3498)
 
     def test_speakers_and_names(self):
         lines = self.reports["dialogue.csv"]

@@ -2,7 +2,7 @@
 
 ## Phạm vi và nguồn dữ liệu
 
-Chương trình có 50 node, 576 phiên, 3.456 slide kế hoạch và 4.535 mục từ mới. `content/sources/07_Master_Curriculum_Nodes_A1_to_C2.csv` là nguồn ID, cấp, release và chỉ tiêu từ; `content/sources/04_MVP_Content_and_Asset_Matrix.csv` là nguồn số phiên/slide và nhu cầu asset; `content/sources/13b_curriculum_syllabus_full.md` là nguồn mục tiêu, khối nội dung và phân bổ từ từng phiên; `content/sources/27_vocabulary_catalog.csv` là nguồn ID và phiên giới thiệu mục từ. Các con số là chỉ tiêu biên soạn, không chứng minh nội dung đã nghiệm thu hoặc có thể publish.
+Chương trình có 51 node, 583 phiên, 3.498 slide kế hoạch và 4.591 mục từ mới, tính cả `node_sg_l2_street_directions` thêm theo ADR-027 ngày 02/01/2027. `content/sources/07_Master_Curriculum_Nodes_A1_to_C2.csv` là nguồn ID, cấp, release và chỉ tiêu từ; `content/sources/04_MVP_Content_and_Asset_Matrix.csv` là nguồn số phiên/slide và nhu cầu asset; `content/sources/13b_curriculum_syllabus_full.md` là nguồn mục tiêu, khối nội dung và phân bổ từ từng phiên; `content/sources/27_vocabulary_catalog.csv` là nguồn ID và phiên giới thiệu mục từ. Các con số là chỉ tiêu biên soạn, không chứng minh nội dung đã nghiệm thu hoặc có thể publish.
 
 Chạy `node tools/curriculum/30_curriculum_coverage.mjs --markdown` từ gốc repository để xem số node/phiên/slide thực sự đã biên soạn, trạng thái kiểm tra và SHA review còn khớp file hay không. Báo cáo được tính từ dữ liệu hiện có; không điền số hoàn thành theo quota kế hoạch.
 

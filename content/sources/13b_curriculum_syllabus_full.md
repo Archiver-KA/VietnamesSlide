@@ -1,4 +1,4 @@
-# Easy Viet — Giáo án 50 bài và phân vai 3D
+# Easy Viet — Giáo án 51 bài và phân vai 3D
 
 **Bản dựng 3D đang biên tập.** Giữ mục tiêu, vốn từ, thứ tự học và cách tính điểm của giáo trình đã duyệt. Câu mồi là ví dụ dàn cảnh, không thêm vào bài kiểm tra. Tên trong cột phân vai là người diễn. Tên riêng trong tình huống đóng vai có thể khác tên người diễn. Lời dẫn nằm ngoài hình.
 
@@ -8,20 +8,20 @@
 |---|---:|---:|---:|---:|
 | PRE_A1 | 2 | 6 | 35 | 36 |
 | A1 | 8 | 60 | 500 | 360 |
-| A2 | 11 | 80 | 650 | 480 |
+| A2 | 12 | 87 | 706 | 522 |
 | B1 | 8 | 100 | 800 | 600 |
 | B2 | 8 | 110 | 850 | 660 |
 | C1 | 9 | 110 | 875 | 660 |
 | C2 | 4 | 110 | 825 | 660 |
-| **Tổng** | **50** | **576** | **4.535** | **3.456** |
+| **Tổng** | **51** | **583** | **4.591** | **3.498** |
 
 | Cấp / phiên bản | Node | Phiên học | Mục từ mới | Slide kế hoạch |
 |---|---:|---:|---:|---:|
 | v1.0 | 19 | 170 | 1360 | 1020 |
-| v1.1 | 16 | 156 | 1241 | 936 |
+| v1.1 | 17 | 163 | 1297 | 978 |
 | v2.0 | 15 | 250 | 1934 | 1500 |
 
-**Kho từ/IPA nháp Bắc và Nam đủ 4.535 mục, audio hoãn:** [27_vocabulary_catalog.csv](27_vocabulary_catalog.csv) · [quy tắc, tiến độ và kiểm định](../../docs/specs/27_vocabulary_catalog_spec.md). Chỉ mục đã được soạn không đồng nghĩa với item đã nghiệm thu; không seed bản nháp.
+**Kho từ/IPA nháp Bắc và Nam đủ 4.591 mục, audio hoãn:** [27_vocabulary_catalog.csv](27_vocabulary_catalog.csv) · [quy tắc, tiến độ và kiểm định](../../docs/specs/27_vocabulary_catalog_spec.md). Chỉ mục đã được soạn không đồng nghĩa với item đã nghiệm thu; không seed bản nháp.
 
 ## Quy trình và chuẩn biên soạn
 
@@ -31,7 +31,7 @@
 - Kết quả đầu ra node quan sát được qua nhiệm vụ; điểm qua node lấy từ CSV/MapNode, không thay thế chuẩn CEFR. Đánh giá nói/viết tách riêng theo task completion, comprehensibility, accuracy, range/flexibility; B1+ thêm liên kết, lập luận, register. Không xuất bản tuyên bố CEFR khi chưa có bằng chứng bốn kỹ năng và hiệu chuẩn.
 - 4 ngôn ngữ hỗ trợ: JA (đối chiếu trật tự SOV/SVO, âm tiết, kính ngữ, Hán–Nhật); KO (SOV/SVO, thanh điệu, xưng hô, Hán–Hàn); ZH (Quan thoại: thanh điệu không tương đương trực tiếp, chữ Quốc ngữ, Hán–Việt/cặp dễ nhầm); EN (thanh điệu khác trọng âm, âm đầu/cuối, từ chỉ loại, xưng hô, thời điểm/thể). Gợi ý là giả thuyết biên soạn, không quy kết quốc tịch. Biên dịch JA/KO/ZH/EN toàn bộ chuỗi nội dung trước khi phát hành; không thay đổi nguồn tiếng Việt. Lưu bằng chứng đối chiếu và duyệt bản dịch.
 - Mỗi node chia thành bốn khối chủ đề; phiên lặp trong một khối chuyển từ tiếp nhận đến tự truy xuất, biến đổi và chuyển giao; không lặp cùng câu hỏi. Nếu chỉ có 1–3 phiên (nhập môn/checkpoint), kết hợp nhiều khối trong một phiên. ID phiên trong tài liệu là mã kế hoạch `node_id/Pnnn`, không phải ID DB, không có quyền mở khóa riêng. Mỗi phiên có thể được chia thành nhiều lần học thực tế nhưng không tạo node/quota mới.
-- Từ mẫu dưới đây là ví dụ định hướng, bao gồm cả từ tái sử dụng; không phải catalog hay cấp độ cứng. Trước sản xuất, phân bổ mục từ theo nghĩa và dạng sử dụng, so trùng với VocabItem đã có, giữ ID đã xuất bản, xác định duy nhất introducedInNodeId; chưa có catalog 4.535 mục từ hoàn chỉnh. Mỗi phiên xác định số lượng mục mới theo quota còn lại của node; ưu tiên từ hữu dụng và đối chiếu ngữ cảnh.
+- Từ mẫu dưới đây là ví dụ định hướng, bao gồm cả từ tái sử dụng; không phải catalog hay cấp độ cứng. Trước sản xuất, phân bổ mục từ theo nghĩa và dạng sử dụng, so trùng với VocabItem đã có, giữ ID đã xuất bản, xác định duy nhất introducedInNodeId; chưa có catalog 4.591 mục từ hoàn chỉnh. Mỗi phiên xác định số lượng mục mới theo quota còn lại của node; ưu tiên từ hữu dụng và đối chiếu ngữ cảnh.
 - Cấp độ gắn với nhiệm vụ chứ không gắn cứng với tầng bản đồ. 3 checkpoint hiện có được giữ nguyên, không thêm checkpoint/graph path. C1/C2 cần đánh giá độc lập ngoài checkpoint khi đủ dữ liệu. Các chủ đề chuyên ngành/pháp lý/sức khỏe chỉ là bài học ngôn ngữ dựa trên nguồn kiểm chứng hoặc tư liệu hư cấu được ghi nhãn, không là tư vấn.
 
 ### Mở rộng chủ đề
@@ -39,7 +39,7 @@
 2. Tạo danh mục node/phiên ở bản quy hoạch; đối chiếu graph, quyền, phase và điều kiện tiên quyết trước duyệt. Thêm node sau khi có quyết định phiên bản; không sửa ID/cha/arc đã phát hành. Bổ sung ma trận content/assets từ cùng ID.
 3. Mỗi mục từ có từ/cụm, nghĩa, loại, biến thể, IPA/thanh điệu đã kiểm, audio và ngữ cảnh; liên kết tái sử dụng theo ID hiện có. Cấu trúc có chức năng và ví dụ; quan hệ từ chỉ khai báo loại khi có căn cứ. Các trường này là yêu cầu biên soạn, không tạo kho DB hay API mới trong đợt này.
 4. Tạo slide trên các type đã có; mỗi bài có outcome, dữ liệu câu hỏi, đáp án, phản hồi, bản dịch bốn locale, nguồn audio/asset và bài chuyển giao. Tạo ma trận truy vết từ outcome đến minh chứng, QA và duyệt trước publish.
-5. Giữ chỉ tiêu toàn chương trình 180 chủ điểm ngữ pháp, 1.000 mẫu câu, 600 hội thoại, 6.000–9.000 bài tập; 3.456 slide là kế hoạch nằm trong khoảng 3.000–4.000. Đây là chỉ tiêu sản xuất chưa phải số lượng nội dung hoàn tất. Mọi mở rộng bổ sung phải tính lại chỉ tiêu toàn cục, không đếm trùng.
+5. Giữ chỉ tiêu toàn chương trình 180 chủ điểm ngữ pháp, 1.000 mẫu câu, 600 hội thoại, 6.000–9.000 bài tập; 3.498 slide là kế hoạch nằm trong khoảng 3.000–4.000. Đây là chỉ tiêu sản xuất chưa phải số lượng nội dung hoàn tất. Mọi mở rộng bổ sung phải tính lại chỉ tiêu toàn cục, không đếm trùng.
 
 ## Danh mục chi tiết
 
@@ -1329,7 +1329,7 @@
 - **Câu hoặc hội thoại mồi:** Minh — “Anh đón em ở cổng chính nhé. Xe anh màu gì ạ?” · Sơn — “Xe anh màu xanh. Em kiểm tra cả biển số nhé.”
 - **Kiểm tra:** Khớp biển số và số tiền với màn hình giả lập. Đánh giá theo mục tiêu qua câu hỏi có đáp án và thực hành có phản hồi; nói/viết tự do chỉ đánh giá bằng minh chứng phù hợp.
 - **Tái sử dụng/chuyển giao:** Đọc lại thông tin trước khi xác nhận; không giao dịch thật.
-- **Node con hiện có:** Không có node con trong CSV.
+- **Node con hiện có:** `node_sg_l2_street_directions`.
 - **Dàn cảnh 3D:** `scene_pickup` · Điểm đón trước cổng. Khách và tài xế xác nhận biển số, chỉ dùng màn hình thanh toán giả lập. Đạo cụ dự kiến gồm Điện thoại, Biển số xe mẫu, Thẻ thanh toán giả lập, Bản đồ.
 
 | Phiên | Khối nội dung | Hoạt động trọng tâm | Phân vai · xưng hô | Đạo cụ chính | Mục từ mới (kế hoạch) |
@@ -1418,3 +1418,26 @@
 | Phiên | Khối nội dung | Hoạt động trọng tâm | Phân vai · xưng hô | Đạo cụ chính | Mục từ mới (kế hoạch) |
 |---|---|---|---|---|---:|
 | P001 | Nghe và tóm tắt; Đọc, xác định luận điểm; Sắp xếp lập luận; Trình bày và viết theo rubric | Kiểm tra tích hợp — Nghe–đọc, ghép câu và rubric nói/viết; không giới thiệu kiến thức mới. | Hạnh · Minh · người điều phối – người báo cáo | Biểu đồ | 0 |
+
+### 51. Sài Gòn: Hỏi đường trong khu phố
+
+- **ID:** `node_sg_l2_street_directions` · **Arc:** `arc_urban_living` · **Parent:** `node_life_grab_qr` · **Layer:** 2 · **Cấp:** A2 · **Release:** v1.1 · **Tier:** PRO · **Ngưỡng node:** 75%.
+- **Quy mô:** 7 phiên, 42 slide, 56 mục từ mới. Giáo trình chính.
+- **Outcome:** Hỏi, hiểu, nhắc lại và chỉ lại đường vào một con hẻm Sài Gòn bằng các mốc trong khu phố.
+- **Ngữ pháp/đích chức năng:** Câu chỉ đường theo mốc (tới... thì quẹo...); lời nhờ với giùm. **Ngữ âm:** Nhận diện âm cuối n/ng và d/v/gi trong giọng Nam.
+- **Từ/cụm mẫu:** lạc đường; đầu hẻm; cuối hẻm; quẹo phải; quẹo trái; vòng xoay; hẻm cụt; giùm.
+- **Câu hoặc hội thoại mồi:** Minh — “Dạ chú ơi, hẻm 45 đi đường nào ạ?” · Sơn — “Con đi thẳng, tới tiệm tạp hóa thì quẹo phải nghen.”
+- **Kiểm tra:** Chọn đúng hướng khi đổi chiều đi và tả căn nhà cho người khác tìm. Đánh giá theo mục tiêu qua câu hỏi có đáp án và thực hành có phản hồi; nói/viết tự do chỉ đánh giá bằng minh chứng phù hợp.
+- **Tái sử dụng/chuyển giao:** Đối chiếu quẹo với rẽ trong bài Hỏi đường quanh Hồ Gươm; đổi vai từ người hỏi thành người chỉ đường.
+- **Node con hiện có:** Không có node con trong CSV.
+- **Dàn cảnh 3D:** `scene_sg_neighbourhood` · Khu phố Sài Gòn quanh hẻm 45, cùng một sơ đồ đường cho cả bài. Đạo cụ dự kiến gồm Biển địa điểm, Bản đồ, Đèn giao thông, Cây xanh, Điện thoại, Ghế, Xích lô, Ấm nước, Bàn, Chanh.
+
+| Phiên | Khối nội dung | Hoạt động trọng tâm | Phân vai · xưng hô | Đạo cụ chính | Mục từ mới (kế hoạch) |
+|---|---|---|---|---|---:|
+| P001 | Hỏi đường vào hẻm | Tiếp nhận — Nhận diện nghĩa qua ngữ cảnh và nghe/đọc; đối chiếu hình thức. | Minh · Sơn · chú – con | Biển địa điểm | 8 |
+| P002 | Hỏi đường vào hẻm | Tái tạo — Nhớ lại không nhìn đáp án; ghép cụm từ và câu theo mẫu. | Minh · Phúc · ông – con | Biển địa điểm | 8 |
+| P003 | Nhận ra nhà và hàng quán | Tiếp nhận — Nhận diện nghĩa qua ngữ cảnh và nghe/đọc; đối chiếu hình thức. | Minh · Liên · bà – con | Biển địa điểm | 8 |
+| P004 | Nhận ra nhà và hàng quán | Tái tạo — Nhớ lại không nhìn đáp án; ghép cụm từ và câu theo mẫu. | Minh · Hạnh · cô – con | Ghế | 8 |
+| P005 | Xe cộ và giao hàng | Tiếp nhận — Nhận diện nghĩa qua ngữ cảnh và nghe/đọc; đối chiếu hình thức. | Minh · Vy · gọi tên, xưng mình | Đèn giao thông | 8 |
+| P006 | Xe cộ và giao hàng | Tái tạo — Nhớ lại không nhìn đáp án; ghép cụm từ và câu theo mẫu. | Minh · Khôi · anh – em | Điện thoại | 8 |
+| P007 | Đến nơi và phụ việc nhà | Tiếp nhận — Nhận diện nghĩa qua ngữ cảnh và nghe/đọc; đối chiếu hình thức. | Minh · Vy · gọi tên, xưng mình | Ấm nước | 8 |

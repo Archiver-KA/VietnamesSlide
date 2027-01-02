@@ -18,4 +18,4 @@ This repository uses one pnpm workspace for the web backend, mobile shell, share
 
 Run `pnpm check:content` after changing lesson data or its source catalogs. `pnpm report:coverage` and `pnpm report:tts` provide human-readable coverage and the planned speech inventory. See [workspace layout](docs/workspace-layout.md) for ownership and migration details.
 
-The 50 authored nodes have current pedagogy review hashes. All vocabulary entries have drafts. Specialist review, both IPA reviews and audio remain open under [spec 27](docs/specs/27_vocabulary_catalog_spec.md). Keep drafts out of the runtime database.
+There are 51 authored nodes. All have current AI pedagogy review hashes. All vocabulary entries have drafts. Specialist review, both IPA reviews and audio remain open under [spec 27](docs/specs/27_vocabulary_catalog_spec.md). Keep drafts out of the runtime database.

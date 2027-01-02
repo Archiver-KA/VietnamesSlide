@@ -1898,5 +1898,66 @@
       "prop_coffee_beans",
       "prop_clock"
     ]
+  },
+  "node_sg_l2_street_directions": {
+    "scene": "scene_sg_neighbourhood",
+    "setting": "Khu phố Sài Gòn quanh hẻm 45, cùng một sơ đồ đường cho cả bài.",
+    "cast": {
+      "minh": "minh",
+      "son": "son",
+      "phuc": "phuc",
+      "lien": "lien",
+      "hanh": "hanh",
+      "vy": "vy",
+      "khoi": "khoi"
+    },
+    "address": "chú – con",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Dạ chú ơi, hẻm 45 đi đường nào ạ?"
+      },
+      {
+        "speakerId": "son",
+        "textVi": "Con đi thẳng, tới tiệm tạp hóa thì quẹo phải nghen."
+      }
+    ],
+    "focus": {
+      "Hỏi đường vào hẻm": "prop_street_sign",
+      "Nhận ra nhà và hàng quán": "prop_street_sign",
+      "Xe cộ và giao hàng": "prop_traffic_light",
+      "Đến nơi và phụ việc nhà": "prop_kettle"
+    },
+    "sessions": {
+      "P001": {
+        "setting": "Trạm xe buýt trên đường lớn. Nhìn theo hướng đi, tiệm tạp hóa và hẻm 45 ở bên phải, đường ra chợ ở bên trái."
+      },
+      "P002": {
+        "address": "ông – con",
+        "setting": "Góc đường có cây xăng, qua khỏi đầu hẻm 45. Vòng xoay ở phía trước, hẻm ở phía sau Minh."
+      },
+      "P003": {
+        "address": "bà – con",
+        "setting": "Đầu hẻm 45 trước tiệm tạp hóa. Nhà số 6 ở gần, tiệm may và nhà số 12 ở cuối hẻm."
+      },
+      "P004": {
+        "address": "cô – con",
+        "focus": "prop_chair",
+        "setting": "Đầu đường ra chợ, đối diện hẻm 45. Xe nước mía nằm dưới bóng cây."
+      },
+      "P005": {
+        "address": "gọi tên, xưng mình",
+        "setting": "Từ nhà số 12 ra đường lớn. Ra khỏi hẻm quẹo phải, qua chỗ đèn đỏ, tới vòng xoay quẹo phải là cầu."
+      },
+      "P006": {
+        "address": "anh – em",
+        "focus": "prop_phone",
+        "setting": "Hai đầu cuộc gọi. Khôi ở cây xăng với xe ba gác, Minh ở hẻm 45."
+      },
+      "P007": {
+        "address": "gọi tên, xưng mình",
+        "setting": "Bếp nhà số 12. Chén sát bên bếp, bình trà trên bàn, tủ thuốc kế bên cửa."
+      }
+    }
   }
 }

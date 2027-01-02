@@ -94,7 +94,7 @@ class StudioTest(unittest.TestCase):
             target = Path(tmp) / "export"
             export(target, self.docs, self.files, self.reports)
             self.assertEqual(read(target / "studio.json"), self.plan)
-            self.assertEqual(len((target / "changes.csv").read_text().splitlines()), 51)
+            self.assertEqual(len((target / "changes.csv").read_text().splitlines()), 52)
             html = (target / "index.html").read_text()
             for content in (html, (REF / "seated-v1/index.html").read_text()):
                 self.assertIn((ROOT / "packages/ui/src/theme.css").read_text(), content)
