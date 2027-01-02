@@ -2,7 +2,7 @@
 <html lang="vi">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Easy Viet Studio · Góc phố Sài Gòn</title>
+<title>Easy Viet Studio · @title@</title>
 <style>
 /*STYLE*/
 main{max-width:1280px;padding:var(--ev-pad);margin:auto}
@@ -15,13 +15,13 @@ p{color:var(--ev-muted);margin:0 0 20px}
 img{width:100%;display:block;border-radius:var(--ev-inset);object-fit:contain}
 #street img{max-height:72vh;background:var(--ev-paper);cursor:zoom-in}
 #street img.large{max-height:none;cursor:zoom-out}
-.bar{margin:20px 0}
+.bar{margin:20px 0}#compare{margin-bottom:12px}
 #parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:var(--ev-gap)}
 article{padding:12px;display:grid;gap:5px;align-content:start}
 article img{background:var(--ev-blue);margin-bottom:8px}
 article:nth-child(3n+1) img{background:var(--ev-purple)}
 article:nth-child(3n+2) img{background:var(--ev-green)}
-article:nth-child(n+13):nth-child(-n+16) img{background:#536374}
+#parts.street article:nth-child(n+13):nth-child(-n+16) img{background:#536374}
 @media(max-width:580px){#parts{grid-template-columns:repeat(2,minmax(0,1fr))}nav{gap:2px}nav button{padding:0 10px;font-size:14px}header{padding:10px}article{padding:9px}article small{font-size:12px}}
 </style>
 <body class="ev">
@@ -30,17 +30,18 @@ article:nth-child(n+13):nth-child(-n+16) img{background:#536374}
 <button value="saigon">Toàn cảnh</button><button value="cafe">Trước quán</button><button value="library">Thư viện</button>
 </nav></header>
 <section id="street">
-<h1>Góc phố Sài Gòn</h1>
+<h1>@title@</h1>
 <p id="note"></p>
-<img id="saigon" src="@saigon@" alt="Ngã ba Hẻm 18 với ba mặt tiền thay được" role="button" tabindex="0">
-<img id="cafe" src="@cafe@" alt="Vy và Minh trước cửa quán cà phê" role="button" tabindex="0" hidden>
+<!--COMPARE-->
+<img id="saigon" src="@saigon@" @saigon-before@ alt="Ngã ba Hẻm 18 với ba mặt tiền thay được" role="button" tabindex="0">
+<img id="cafe" src="@cafe@" @cafe-before@ alt="Vy và Minh trước cửa quán cà phê" role="button" tabindex="0" hidden>
 </section>
 <section id="library" hidden>
-<h1>Hạ tầng đường phố</h1><div class="bar"><input id="search" type="search" placeholder="Tên hoặc mã Blender" aria-label="Tìm module"><b id="total" role="status"></b></div>
-<p>Kích thước bao theo trục X × Y × Z. Ảnh thu nhỏ được căn riêng từng mẫu.</p>
-<div id="parts"><!--CARDS--></div>
+<h1>@library@</h1><div class="bar"><input id="search" type="search" placeholder="Tên hoặc mã Blender" aria-label="Tìm mẫu"><!--FILTER--><b id="total" role="status"></b></div>
+<p>@dimensions@ Ảnh thu nhỏ được căn riêng từng mẫu.</p>
+<div id="parts" class="@family@"><!--CARDS--></div>
 </section>
-<footer>Giai đoạn 17 · Các mặt tiền là phông tạm. Dùng cùng thư mục cho saigon.blend và street-library.blend.</footer>
+<footer>@footer@</footer>
 </main>
 <script>
 const byId=id=>document.getElementById(id);
@@ -51,17 +52,34 @@ for(const button of buttons)button.onclick=()=>{
   for(const b of buttons)b.setAttribute('aria-pressed',String(b===button));
   byId('street').hidden=key==='library';
   for(const id of ['saigon','cafe','library'])byId(id).hidden=id!==key;
-  byId('note').textContent=key==='cafe'?'Vy và Minh · Đối chiếu tỉ lệ trên vỉa hè cao 15 cm.':'Đường dài 20 m · Ba ô mặt tiền · Sáu vị trí trồng cây.';
+  byId('note').textContent=key==='cafe'?'@near@':'@far@';
 }
 for(const img of document.querySelectorAll('#street img')){
   img.onclick=()=>img.setAttribute('aria-pressed',String(img.classList.toggle('large')));
   img.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();img.click()}};
 }
+const compare=byId('compare');
+if(compare)compare.onclick=()=>{
+  const before=compare.getAttribute('aria-pressed')!=='true';
+  compare.setAttribute('aria-pressed',String(before));
+  compare.textContent=before?'Xem sau khi trồng':'Xem trước khi trồng';
+  for(const img of document.querySelectorAll('#street img')){
+    const old=img.src;
+    img.src=img.dataset.other;
+    img.dataset.other=old;
+  }
+}
+const filter=byId('filter');
+if(filter)filter.onclick=()=>{
+  filter.setAttribute('aria-pressed',String(filter.getAttribute('aria-pressed')!=='true'));
+  byId('search').oninput();
+}
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('đ','d').trim();
 byId('search').oninput=()=>{
  const query=norm(byId('search').value);
- for(const a of document.querySelectorAll('article'))a.hidden=!norm(a.textContent).includes(query);
- byId('total').textContent=document.querySelectorAll('article:not([hidden])').length+' module';
+ for(const a of document.querySelectorAll('article'))a.hidden=!norm(a.textContent).includes(query)||
+   (filter?.getAttribute('aria-pressed')==='true'&&!a.hasAttribute('data-planted'));
+ byId('total').textContent=document.querySelectorAll('article:not([hidden])').length+' @unit@';
 }
 byId('search').oninput();buttons[0].click();
 </script>

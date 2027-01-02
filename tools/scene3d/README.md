@@ -1,5 +1,7 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Giai đoạn 18 · Cây Việt Nam](FLORA.md) có 33 mẫu và hai góc máy so sánh trước và sau khi trồng.
+
 [Giai đoạn 17 · Góc phố Sài Gòn](STREET.md) có 35 module, ba ô mặt tiền thay được và sáu mốc gắn cây.
 
 [Easy Viet Studio · Bàn giao phim trường](../curriculum/STUDIO.md) chỉ cách tra một phiên, tái sử dụng vật phẩm và xuất lô thử Blender.
