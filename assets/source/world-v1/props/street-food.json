@@ -1,5 +1,5 @@
 {
-  "coffee_glass": {"name":"Ly cà phê sữa đá","group":"Đồ uống","components":["glass","milk_layer","coffee_layer","ice","straw"],"interactions":["hold","stir","drink"],"props":["prop_caphe_suada","prop_ice"],"words":["cà phê sữa đá","cà phê"],"mount":"surface"},
+  "coffee_glass": {"name":"Ly cà phê sữa đá","group":"Đồ uống","components":["glass","milk_layer","coffee_layer","ice","straw"],"interactions":["hold","stir","drink"],"props":["prop_caphe_suada", "prop_ice"],"words":["cà phê sữa đá","cà phê"],"mount":"surface"},
   "phin": {"name":"Phin cà phê trên ly","group":"Đồ uống","components":["lid","chamber","plate","glass","milk_layer"],"interactions":["open","pour","wait"],"props":["prop_phin_filter"],"words":["phin"],"mount":"surface"},
   "tea_glass": {"name":"Ly trà đá","group":"Đồ uống","components":["glass","tea","ice"],"interactions":["hold","drink"],"props":["prop_ice"],"words":["trà đá","trà"],"mount":"surface"},
   "teapot": {"name":"Bình trà","group":"Đồ uống","components":["body","lid","spout","handle"],"interactions":["hold","pour","open"],"props":["prop_kettle"],"words":["trà","bình trà"],"mount":"surface"},
@@ -36,5 +36,7 @@
   "price_board": {"name":"Bảng giá","group":"Trưng bày","components":["board","chain"],"interactions":["read","point"],"props":["prop_price_board"],"words":["bảng giá","giá"],"mount":"wall"},
   "string_lights": {"name":"Dây đèn 3 m","group":"Trưng bày","components":["cable","bulbs"],"interactions":["turn_on","turn_off"],"props":[],"words":["đèn"],"mount":"hang"},
   "non_la": {"name":"Nón lá","group":"Trưng bày","components":["cone","strap"],"interactions":["wear","take"],"props":[],"words":["nón lá"],"mount":"surface"},
-  "bamboo_basket": {"name":"Thúng tre","group":"Trưng bày","components":["basket","rim"],"interactions":["carry","place"],"props":["prop_basket"],"words":["thúng","rổ"],"mount":"surface"}
+  "bamboo_basket": {"name":"Thúng tre","group":"Trưng bày","components":["basket","rim"],"interactions":["carry","place"],"props":["prop_basket"],"words":["thúng","rổ"],"mount":"surface"},
+  "phone": {"name":"Điện thoại có bản đồ","group":"Dụng cụ","components":["case","screen","route","pin"],"interactions":["hold","tap","show"],"props":["prop_phone"],"words":["điện thoại"],"mount":"surface"},
+  "umbrella": {"name":"Ô cầm tay","group":"Dụng cụ","components":["canopy","shaft","handle"],"interactions":["open","close","hold"],"props":["prop_weather_card"],"words":["ô","dù"]}
 }

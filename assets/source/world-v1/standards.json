@@ -1,0 +1,17 @@
+{
+  "blender": "4.4.0",
+  "unit": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "scale": 1,
+  "country": "VN",
+  "pavementM": 0.15,
+  "groundStoreyM": 0.12,
+  "upperStoreysM": [3.22,6.12,9.02],
+  "lotWidthsM": [3,4],
+  "lotDepthM": 4,
+  "walkwayM": 0.8,
+  "seatM": {"stool":[0.25,0.37],"chair":[0.25,0.48]},
+  "projection": "orthographic",
+  "paint": "Instance property `paint`, three linear floats, outermost instance only"
+}

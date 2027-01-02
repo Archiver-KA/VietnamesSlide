@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easy Viet Studio · Phim trường Sài Gòn</title>
+<style>
+/*STYLE*/
+main{max-width:1280px;padding:var(--ev-pad);margin:auto}
+header,.bar,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{background:var(--ev-paper);border-radius:var(--ev-inset);padding:10px 18px;font-size:1.25rem}
+header span,p{color:var(--ev-muted)}
+nav{font-size:var(--ev-body)}
+h1{margin:22px 0 6px}
+p{margin:0 0 20px}
+img{width:100%;display:block;border-radius:var(--ev-inset)}
+.bar{margin:20px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:var(--ev-gap)}
+#parts{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+article{padding:12px;display:grid;gap:5px;align-content:start;min-width:0;overflow-wrap:anywhere}
+article img{margin-bottom:8px}
+#sheets{margin-bottom:var(--ev-gap)}
+@media(max-width:580px){nav button{padding:0 10px;font-size:14px}header{padding:10px}article{padding:9px}}
+</style>
+<body class="ev">
+<main>
+<header><div><b>Easy Viet</b> <span>Studio</span></div><nav>
+<button value="set">Toàn cảnh</button><button value="shots">Góc quay</button><button value="library">Thư viện</button>
+</nav></header>
+<section id="set"><h1>Phim trường Sài Gòn</h1>
+<p>Nhà dân, tiệm tạp hóa, quán cà phê và Hẻm 18.</p>
+<img src="../saigon-set/overview.webp" alt="Toàn cảnh phim trường Sài Gòn"></section>
+<section id="shots" hidden><h1>10 góc quay</h1>
+<p>Chờ duyệt nghĩa là bài chưa dùng bối cảnh này trong giáo án.</p><div class="grid"><!--SHOTS--></div></section>
+<section id="library" hidden><h1>Thư viện Easy Viet World</h1>
+<div class="bar"><input id="search" type="search" placeholder="Tên, mã hoặc nhóm" aria-label="Tìm mẫu"><b id="total" role="status"></b></div>
+<div id="sheets" class="grid"><!--SHEETS--></div><div id="parts" class="grid"><!--PARTS--></div></section>
+<footer>Giai đoạn 19 đến 22 · Giữ nguyên các thư mục cạnh nhau khi chuyển máy.</footer>
+</main>
+<script>
+const byId=id=>document.getElementById(id);
+document.body.dataset.theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+const buttons=document.querySelectorAll('nav button');
+for(const button of buttons)button.onclick=()=>{
+  for(const b of buttons){
+    b.setAttribute('aria-pressed',String(b===button));
+    byId(b.value).hidden=b!==button;
+  }
+}
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('đ','d').trim();
+byId('search').oninput=()=>{
+  const query=norm(byId('search').value);
+  let count=0;
+  for(const a of byId('parts').children)count+=!(a.hidden=!norm(a.textContent).includes(query));
+  byId('sheets').hidden=!!query;
+  byId('total').textContent=count+' mẫu';
+}
+byId('search').oninput();buttons[0].click();
+</script>
+</body></html>

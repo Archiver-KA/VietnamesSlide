@@ -1,0 +1,3023 @@
+[
+  {
+    "asset": "street.road",
+    "object": "street.road",
+    "at": [
+      -10,
+      -6,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.road",
+    "object": "street.road.001",
+    "at": [
+      -10,
+      -3,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.road",
+    "object": "street.road.002",
+    "at": [
+      -5,
+      -6,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.road",
+    "object": "street.road.003",
+    "at": [
+      -5,
+      -3,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.road",
+    "object": "street.road.004",
+    "at": [
+      0,
+      -6,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.road",
+    "object": "street.road.005",
+    "at": [
+      0,
+      -3,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.road",
+    "object": "street.road.006",
+    "at": [
+      5,
+      -6,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.road",
+    "object": "street.road.007",
+    "at": [
+      5,
+      -3,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.alley",
+    "object": "street.alley",
+    "at": [
+      3,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile",
+    "at": [
+      -10,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand",
+    "at": [
+      -10,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.001",
+    "at": [
+      -10,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver",
+    "at": [
+      -10,
+      1,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.001",
+    "at": [
+      -10,
+      2,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb",
+    "at": [
+      -9,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.001",
+    "at": [
+      -10,
+      -0.162,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge",
+    "at": [
+      -9.5,
+      -0.73,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.001",
+    "at": [
+      -9.5,
+      -5.46,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.001",
+    "at": [
+      -9,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.002",
+    "at": [
+      -9,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.003",
+    "at": [
+      -9,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.002",
+    "at": [
+      -9,
+      1,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.003",
+    "at": [
+      -9,
+      2,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.002",
+    "at": [
+      -8,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.003",
+    "at": [
+      -9,
+      -0.162,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.002",
+    "at": [
+      -8.5,
+      -0.73,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.003",
+    "at": [
+      -8.5,
+      -5.46,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.002",
+    "at": [
+      -8,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.004",
+    "at": [
+      -8,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.005",
+    "at": [
+      -8,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.004",
+    "at": [
+      -8,
+      1,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.005",
+    "at": [
+      -8,
+      2,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.004",
+    "at": [
+      -7,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.005",
+    "at": [
+      -8,
+      -0.162,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.004",
+    "at": [
+      -7.5,
+      -0.73,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.005",
+    "at": [
+      -7.5,
+      -5.46,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.003",
+    "at": [
+      -7,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.006",
+    "at": [
+      -7,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.007",
+    "at": [
+      -7,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.006",
+    "at": [
+      -7,
+      1,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.007",
+    "at": [
+      -7,
+      2,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.006",
+    "at": [
+      -6,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.007",
+    "at": [
+      -7,
+      -0.162,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.006",
+    "at": [
+      -6.5,
+      -0.73,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.007",
+    "at": [
+      -6.5,
+      -5.46,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.004",
+    "at": [
+      -6,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.008",
+    "at": [
+      -6,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.009",
+    "at": [
+      -6,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.008",
+    "at": [
+      -6,
+      1,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.009",
+    "at": [
+      -6,
+      2,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.008",
+    "at": [
+      -5,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.009",
+    "at": [
+      -6,
+      -0.162,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.008",
+    "at": [
+      -5.5,
+      -0.73,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.009",
+    "at": [
+      -5.5,
+      -5.46,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.005",
+    "at": [
+      -5,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.010",
+    "at": [
+      -5,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.011",
+    "at": [
+      -5,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.010",
+    "at": [
+      -5,
+      1,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.011",
+    "at": [
+      -5,
+      2,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.010",
+    "at": [
+      -4,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.011",
+    "at": [
+      -5,
+      -0.162,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.010",
+    "at": [
+      -4.5,
+      -0.73,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.011",
+    "at": [
+      -4.5,
+      -5.46,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.006",
+    "at": [
+      -4,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.012",
+    "at": [
+      -4,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.013",
+    "at": [
+      -4,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.012",
+    "at": [
+      -4,
+      1,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.013",
+    "at": [
+      -4,
+      2,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.012",
+    "at": [
+      -3,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.013",
+    "at": [
+      -4,
+      -0.162,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.012",
+    "at": [
+      -3.5,
+      -0.73,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.013",
+    "at": [
+      -3.5,
+      -5.46,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.007",
+    "at": [
+      -3,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.014",
+    "at": [
+      -3,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.015",
+    "at": [
+      -3,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.014",
+    "at": [
+      -3,
+      1,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.015",
+    "at": [
+      -3,
+      2,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.014",
+    "at": [
+      -2,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.015",
+    "at": [
+      -3,
+      -0.162,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.014",
+    "at": [
+      -2.5,
+      -0.73,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.015",
+    "at": [
+      -2.5,
+      -5.46,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.008",
+    "at": [
+      -2,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.016",
+    "at": [
+      -2,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.017",
+    "at": [
+      -2,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.016",
+    "at": [
+      -2,
+      1,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.017",
+    "at": [
+      -2,
+      2,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.016",
+    "at": [
+      -1,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.017",
+    "at": [
+      -2,
+      -0.162,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.016",
+    "at": [
+      -1.5,
+      -0.73,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.017",
+    "at": [
+      -1.5,
+      -5.46,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.009",
+    "at": [
+      -1,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.018",
+    "at": [
+      -1,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.019",
+    "at": [
+      -1,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.018",
+    "at": [
+      -1,
+      1,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.019",
+    "at": [
+      -1,
+      2,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.018",
+    "at": [
+      0,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.019",
+    "at": [
+      -1,
+      -0.162,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.018",
+    "at": [
+      -0.5,
+      -0.73,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.019",
+    "at": [
+      -0.5,
+      -5.46,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.010",
+    "at": [
+      0,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.020",
+    "at": [
+      0,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.021",
+    "at": [
+      0,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.020",
+    "at": [
+      0,
+      1,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.021",
+    "at": [
+      0,
+      2,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.020",
+    "at": [
+      1,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.021",
+    "at": [
+      0,
+      -0.162,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.dots",
+    "object": "street.dots",
+    "at": [
+      1,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.ramp",
+    "object": "street.ramp",
+    "at": [
+      2,
+      -6,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.ramp",
+    "object": "street.ramp.001",
+    "at": [
+      1,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.022",
+    "at": [
+      1,
+      1,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.023",
+    "at": [
+      1,
+      2,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.024",
+    "at": [
+      1,
+      3,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.025",
+    "at": [
+      1,
+      4,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.026",
+    "at": [
+      1,
+      5,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.027",
+    "at": [
+      1,
+      6,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.011",
+    "at": [
+      2,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.022",
+    "at": [
+      2,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.corner_l",
+    "object": "street.corner_l",
+    "at": [
+      2,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.023",
+    "at": [
+      2,
+      1,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.024",
+    "at": [
+      2,
+      2,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.025",
+    "at": [
+      2,
+      3,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.026",
+    "at": [
+      2,
+      4,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.027",
+    "at": [
+      2,
+      5,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.028",
+    "at": [
+      2,
+      6,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.022",
+    "at": [
+      3,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.012",
+    "at": [
+      3,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.029",
+    "at": [
+      3,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.023",
+    "at": [
+      4,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.013",
+    "at": [
+      4,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.030",
+    "at": [
+      4,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.024",
+    "at": [
+      5,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.014",
+    "at": [
+      5,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.031",
+    "at": [
+      5,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.025",
+    "at": [
+      6,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.dots",
+    "object": "street.dots.001",
+    "at": [
+      6,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.032",
+    "at": [
+      6,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.026",
+    "at": [
+      7,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.015",
+    "at": [
+      7,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.033",
+    "at": [
+      7,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.027",
+    "at": [
+      8,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.016",
+    "at": [
+      8,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.034",
+    "at": [
+      8,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.corner_r",
+    "object": "street.corner_r",
+    "at": [
+      8,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.035",
+    "at": [
+      8,
+      1,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.036",
+    "at": [
+      8,
+      2,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.037",
+    "at": [
+      8,
+      3,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.038",
+    "at": [
+      8,
+      4,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.039",
+    "at": [
+      8,
+      5,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.040",
+    "at": [
+      8,
+      6,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.028",
+    "at": [
+      9,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.020",
+    "at": [
+      8.5,
+      -0.73,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.021",
+    "at": [
+      8.5,
+      -5.46,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.tactile",
+    "object": "street.tactile.017",
+    "at": [
+      9,
+      -8,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.041",
+    "at": [
+      9,
+      -7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.sand",
+    "object": "street.sand.042",
+    "at": [
+      9,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.028",
+    "at": [
+      9,
+      1,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.029",
+    "at": [
+      9,
+      2,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.030",
+    "at": [
+      9,
+      3,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.031",
+    "at": [
+      9,
+      4,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.032",
+    "at": [
+      9,
+      5,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.paver",
+    "object": "street.paver.033",
+    "at": [
+      9,
+      6,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.029",
+    "at": [
+      10,
+      -5.838,
+      0
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.030",
+    "at": [
+      9,
+      -0.162,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.022",
+    "at": [
+      9.5,
+      -0.73,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.edge",
+    "object": "street.edge.023",
+    "at": [
+      9.5,
+      -5.46,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.031",
+    "at": [
+      3.162,
+      1,
+      0
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.032",
+    "at": [
+      7.838,
+      2,
+      0
+    ],
+    "yaw": -90
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.033",
+    "at": [
+      3.162,
+      2,
+      0
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.034",
+    "at": [
+      7.838,
+      3,
+      0
+    ],
+    "yaw": -90
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.035",
+    "at": [
+      3.162,
+      3,
+      0
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.036",
+    "at": [
+      7.838,
+      4,
+      0
+    ],
+    "yaw": -90
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.037",
+    "at": [
+      3.162,
+      4,
+      0
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.038",
+    "at": [
+      7.838,
+      5,
+      0
+    ],
+    "yaw": -90
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.039",
+    "at": [
+      3.162,
+      5,
+      0
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.040",
+    "at": [
+      7.838,
+      6,
+      0
+    ],
+    "yaw": -90
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.041",
+    "at": [
+      3.162,
+      6,
+      0
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "street.kerb",
+    "object": "street.kerb.042",
+    "at": [
+      7.838,
+      7,
+      0
+    ],
+    "yaw": -90
+  },
+  {
+    "asset": "street.divider",
+    "object": "street.divider",
+    "at": [
+      -8.77,
+      -3,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.divider",
+    "object": "street.divider.001",
+    "at": [
+      -5.88,
+      -3,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.divider",
+    "object": "street.divider.002",
+    "at": [
+      -2.99,
+      -3,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.divider",
+    "object": "street.divider.003",
+    "at": [
+      9.03,
+      -3,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.crossing",
+    "object": "street.crossing",
+    "at": [
+      1.5,
+      -3,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.stop",
+    "object": "street.stop",
+    "at": [
+      -0.15,
+      -4.55,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.stop",
+    "object": "street.stop.001",
+    "at": [
+      4.34,
+      1,
+      0
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "street.cover",
+    "object": "street.cover",
+    "at": [
+      -4.48,
+      -1.7,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.cover",
+    "object": "street.cover.001",
+    "at": [
+      6.4,
+      4.39,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.cone",
+    "object": "street.cone",
+    "at": [
+      7.46,
+      4.95,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.cone",
+    "object": "street.cone.001",
+    "at": [
+      7.46,
+      5.82,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.drain",
+    "object": "street.drain",
+    "at": [
+      -8.5,
+      -0.385,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.drain",
+    "object": "street.drain.001",
+    "at": [
+      -2.15,
+      -0.385,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.drain",
+    "object": "street.drain.002",
+    "at": [
+      9.42,
+      -0.385,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.drain",
+    "object": "street.drain.003",
+    "at": [
+      -7.42,
+      -5.62,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.drain",
+    "object": "street.drain.004",
+    "at": [
+      5.48,
+      -5.62,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.base_3",
+    "object": "nha_dan.house.base_3",
+    "at": [
+      -8.5,
+      3.0,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.ground_3",
+    "object": "nha_dan.house.ground_3",
+    "at": [
+      -8.5,
+      3.0,
+      0.27
+    ],
+    "yaw": 0,
+    "paint": "EDB98E"
+  },
+  {
+    "asset": "house.upper_3",
+    "object": "nha_dan.house.upper_3",
+    "at": [
+      -8.5,
+      3.0,
+      3.37
+    ],
+    "yaw": 0,
+    "paint": "EDB98E"
+  },
+  {
+    "asset": "house.upper_3",
+    "object": "nha_dan.house.upper_3.001",
+    "at": [
+      -8.5,
+      3.0,
+      6.27
+    ],
+    "yaw": 0,
+    "paint": "EDB98E"
+  },
+  {
+    "asset": "house.window_louver",
+    "object": "nha_dan.house.window_louver",
+    "at": [
+      -8.85,
+      3.0,
+      5.1
+    ],
+    "yaw": 0,
+    "paint": "3C7FB8"
+  },
+  {
+    "asset": "house.window_cage",
+    "object": "nha_dan.house.window_cage",
+    "at": [
+      -8.45,
+      3.0,
+      7.75
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.balcony_iron_3",
+    "object": "nha_dan.house.balcony_iron_3",
+    "at": [
+      -8.5,
+      3.0,
+      3.55
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.laundry",
+    "object": "nha_dan.house.laundry",
+    "at": [
+      -8.4,
+      2.7,
+      5.9
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.air_con",
+    "object": "nha_dan.house.air_con",
+    "at": [
+      -7.52,
+      3.0,
+      6.4
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.roof_tile_3",
+    "object": "nha_dan.house.roof_tile_3",
+    "at": [
+      -8.5,
+      3.0,
+      9.17
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.lounger",
+    "object": "nha_dan.sidewalk.lounger",
+    "at": [
+      -9.2,
+      5.6,
+      0.276
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.table_round",
+    "object": "nha_dan.sidewalk.table_round",
+    "at": [
+      -8.1,
+      5.2,
+      0.276
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.teapot",
+    "object": "nha_dan.sidewalk.teapot",
+    "at": [
+      -8.1,
+      5.2,
+      0.896
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.chair_wood",
+    "object": "nha_dan.sidewalk.chair_wood",
+    "at": [
+      -8.1,
+      5.85,
+      0.276
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "vehicle.bicycle",
+    "object": "nha_dan.vehicle.bicycle",
+    "at": [
+      -7.5,
+      4.6,
+      0.276
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.roll_half_3",
+    "object": "nha_dan.house.roll_half_3",
+    "at": [
+      -8.5,
+      3.02,
+      0.27
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.awning_tin_3",
+    "object": "nha_dan.house.awning_tin_3",
+    "at": [
+      -8.5,
+      2.98,
+      2.85
+    ],
+    "yaw": 0,
+    "paint": "6F98A3"
+  },
+  {
+    "asset": "house.meter",
+    "object": "nha_dan.house.meter",
+    "at": [
+      -7.13,
+      2.92,
+      1.9
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.lantern",
+    "object": "nha_dan.house.lantern",
+    "at": [
+      -9.7,
+      2.5,
+      2.65
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.lantern",
+    "object": "nha_dan.house.lantern.001",
+    "at": [
+      -7.3,
+      2.5,
+      2.65
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.base_4",
+    "object": "tap_hoa.house.base_4",
+    "at": [
+      -5.0,
+      3.0,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.ground_4",
+    "object": "tap_hoa.house.ground_4",
+    "at": [
+      -5.0,
+      3.0,
+      0.27
+    ],
+    "yaw": 0,
+    "paint": "A9CFCE"
+  },
+  {
+    "asset": "house.upper_4",
+    "object": "tap_hoa.house.upper_4",
+    "at": [
+      -5.0,
+      3.0,
+      3.37
+    ],
+    "yaw": 0,
+    "paint": "A9CFCE"
+  },
+  {
+    "asset": "house.window_cage",
+    "object": "tap_hoa.house.window_cage",
+    "at": [
+      -5.95,
+      3.0,
+      5.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.window_cage",
+    "object": "tap_hoa.house.window_cage.001",
+    "at": [
+      -4.05,
+      3.0,
+      5.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.terrace_4",
+    "object": "tap_hoa.house.terrace_4",
+    "at": [
+      -5.0,
+      3.0,
+      6.27
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.water_tank",
+    "object": "tap_hoa.house.water_tank",
+    "at": [
+      -4.3,
+      5.4,
+      6.35
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.shelf_grocery",
+    "object": "tap_hoa.house.shelf_grocery",
+    "at": [
+      -6.0,
+      6.55,
+      0.276
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.shelf_grocery",
+    "object": "tap_hoa.house.shelf_grocery.001",
+    "at": [
+      -4.5,
+      6.55,
+      0.276
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.shelf_grocery",
+    "object": "tap_hoa.house.shelf_grocery.002",
+    "at": [
+      -6.58,
+      4.75,
+      0.276
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "house.fridge",
+    "object": "tap_hoa.house.fridge",
+    "at": [
+      -3.62,
+      5.9,
+      0.276
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.cashier",
+    "object": "tap_hoa.house.cashier",
+    "at": [
+      -4.15,
+      4.35,
+      0.276
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.roll_up_4",
+    "object": "tap_hoa.house.roll_up_4",
+    "at": [
+      -5.0,
+      3.0,
+      0.27
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.sign_tap_hoa",
+    "object": "tap_hoa.house.sign_tap_hoa",
+    "at": [
+      -5.0,
+      2.88,
+      3.42
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.awning_roll_4",
+    "object": "tap_hoa.house.awning_roll_4",
+    "at": [
+      -5.0,
+      2.98,
+      2.81
+    ],
+    "yaw": 0,
+    "paint": "E99C43"
+  },
+  {
+    "asset": "sidewalk.ice_box",
+    "object": "tap_hoa.sidewalk.ice_box",
+    "at": [
+      -3.7,
+      2.58,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.sugarcane",
+    "object": "tap_hoa.sidewalk.sugarcane",
+    "at": [
+      -3.22,
+      2.7,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.base_4",
+    "object": "cafe.house.base_4",
+    "at": [
+      -1.0,
+      3.0,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.ground_4",
+    "object": "cafe.house.ground_4",
+    "at": [
+      -1.0,
+      3.0,
+      0.27
+    ],
+    "yaw": 0,
+    "paint": "F0C987"
+  },
+  {
+    "asset": "house.upper_4",
+    "object": "cafe.house.upper_4",
+    "at": [
+      -1.0,
+      3.0,
+      3.37
+    ],
+    "yaw": 0,
+    "paint": "F0C987"
+  },
+  {
+    "asset": "house.window_louver",
+    "object": "cafe.house.window_louver",
+    "at": [
+      -1.95,
+      3.0,
+      5.1
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.window_louver",
+    "object": "cafe.house.window_louver.001",
+    "at": [
+      -0.05,
+      3.0,
+      5.1
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.balcony_iron_4",
+    "object": "cafe.house.balcony_iron_4",
+    "at": [
+      -1.0,
+      3.0,
+      3.55
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.terrace_4",
+    "object": "cafe.house.terrace_4",
+    "at": [
+      -1.0,
+      3.0,
+      6.27
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.shelf_cafe",
+    "object": "cafe.house.shelf_cafe",
+    "at": [
+      -1.1,
+      6.82,
+      1.45
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.counter_cafe",
+    "object": "cafe.house.counter_cafe",
+    "at": [
+      -1.72,
+      5.62,
+      0.276
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.cashier",
+    "object": "cafe.house.cashier",
+    "at": [
+      0.02,
+      5.62,
+      0.276
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.table_coc",
+    "object": "cafe.sidewalk.table_coc",
+    "at": [
+      -2.15,
+      4.15,
+      0.276
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.chair_wood",
+    "object": "cafe.sidewalk.chair_wood",
+    "at": [
+      -2.15,
+      4.75,
+      0.276
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.chair_wood",
+    "object": "cafe.sidewalk.chair_wood.001",
+    "at": [
+      -2.15,
+      3.58,
+      0.276
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "house.lantern",
+    "object": "cafe.house.lantern",
+    "at": [
+      -2.1,
+      4.15,
+      3.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.lantern",
+    "object": "cafe.house.lantern.001",
+    "at": [
+      0.1,
+      4.15,
+      3.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.roll_up_4",
+    "object": "cafe.house.roll_up_4",
+    "at": [
+      -1.0,
+      3.0,
+      0.27
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.sign_cafe",
+    "object": "cafe.house.sign_cafe",
+    "at": [
+      -1.0,
+      2.14,
+      3.99
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.awning_stripe_4",
+    "object": "cafe.house.awning_stripe_4",
+    "at": [
+      -1.0,
+      2.93,
+      2.81
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.sign_blade",
+    "object": "cafe.house.sign_blade",
+    "at": [
+      0.86,
+      2.98,
+      5.5
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.plant_shelf",
+    "object": "cafe.house.plant_shelf",
+    "at": [
+      0.45,
+      2.68,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.string_lights",
+    "object": "cafe.sidewalk.string_lights",
+    "at": [
+      -1.0,
+      1.98,
+      2.31
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.pole",
+    "object": "pole_a",
+    "at": [
+      -9.6,
+      0.25,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.span",
+    "object": "wires",
+    "at": [
+      -9.6,
+      0.25,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.pole",
+    "object": "pole_b",
+    "at": [
+      0.4,
+      0.25,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.bed",
+    "object": "bed_me",
+    "at": [
+      -8.34,
+      0.62,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "flora.me_1",
+    "object": "cay_me",
+    "at": [
+      -8.34,
+      0.62,
+      0.527
+    ],
+    "yaw": 40
+  },
+  {
+    "asset": "house.plant_shelf",
+    "object": "plants_home",
+    "at": [
+      -9.3,
+      2.62,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.cart_banh_mi",
+    "object": "cart_banh_mi",
+    "at": [
+      -6.03,
+      1.9,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "vehicle.scooter",
+    "object": "scooter",
+    "at": [
+      -4.9,
+      -0.6,
+      0.0
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "sidewalk.table_red",
+    "object": "table_a",
+    "at": [
+      -3.13,
+      0.5,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.chair_red",
+    "object": "chair_a1",
+    "at": [
+      -4.03,
+      0.68,
+      0.15
+    ],
+    "yaw": 54
+  },
+  {
+    "asset": "sidewalk.chair_red",
+    "object": "chair_a2",
+    "at": [
+      -2.23,
+      0.68,
+      0.15
+    ],
+    "yaw": -54
+  },
+  {
+    "asset": "sidewalk.coffee_glass",
+    "object": "glass_a1",
+    "at": [
+      -3.27,
+      0.46,
+      0.711
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.tea_glass",
+    "object": "glass_a2",
+    "at": [
+      -2.97,
+      0.5,
+      0.711
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.table_blue",
+    "object": "table_b",
+    "at": [
+      -0.7,
+      0.5,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.stool_blue",
+    "object": "stool_b1",
+    "at": [
+      -1.6,
+      0.68,
+      0.15
+    ],
+    "yaw": 54
+  },
+  {
+    "asset": "sidewalk.stool_blue",
+    "object": "stool_b2",
+    "at": [
+      0.2,
+      0.68,
+      0.15
+    ],
+    "yaw": -54
+  },
+  {
+    "asset": "sidewalk.teapot",
+    "object": "teapot_b",
+    "at": [
+      -0.7,
+      0.66,
+      0.711
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.tea_glass",
+    "object": "glass_b",
+    "at": [
+      -0.53,
+      0.4,
+      0.711
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.menu_board",
+    "object": "menu",
+    "at": [
+      -2.62,
+      2.45,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.alley_sign",
+    "object": "alley_sign",
+    "at": [
+      2.45,
+      1.25,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.post",
+    "object": "post_a",
+    "at": [
+      2.75,
+      2.4,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.post",
+    "object": "post_b",
+    "at": [
+      2.75,
+      3.4,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "vehicle.cub",
+    "object": "cub",
+    "at": [
+      1.55,
+      3.3,
+      0.15
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "sidewalk.ganh",
+    "object": "ganh",
+    "at": [
+      1.75,
+      5.05,
+      0.15
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "street.bed",
+    "object": "bed_alley",
+    "at": [
+      2.2,
+      6.4,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "flora.sua_1",
+    "object": "tree_alley",
+    "at": [
+      2.2,
+      6.4,
+      0.527
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.lamp",
+    "object": "lamp_b",
+    "at": [
+      8.77,
+      1.38,
+      0.15
+    ],
+    "yaw": -90
+  },
+  {
+    "asset": "street.hydrant",
+    "object": "hydrant",
+    "at": [
+      9.45,
+      0.63,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.cart_nuoc_mia",
+    "object": "cart_nuoc_mia",
+    "at": [
+      9.15,
+      3.75,
+      0.15
+    ],
+    "yaw": -90
+  },
+  {
+    "asset": "street.bed",
+    "object": "bed_corner",
+    "at": [
+      9.27,
+      6.3,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "flora.me_3",
+    "object": "tree_corner",
+    "at": [
+      9.27,
+      6.3,
+      0.527
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.bed",
+    "object": "bed_left",
+    "at": [
+      -8.9,
+      -6.57,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "flora.sua_1",
+    "object": "tree_left",
+    "at": [
+      -8.9,
+      -6.57,
+      0.527
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.street_sign",
+    "object": "street_sign",
+    "at": [
+      -7.35,
+      -6.46,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.fence",
+    "object": "fence_a",
+    "at": [
+      -5.7,
+      -6.28,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.fence",
+    "object": "fence_b",
+    "at": [
+      -4.17,
+      -6.28,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.bed",
+    "object": "bed_mid",
+    "at": [
+      -0.8,
+      -6.57,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "flora.giay_1",
+    "object": "tree_mid",
+    "at": [
+      -0.8,
+      -6.57,
+      0.527
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.pedestrian",
+    "object": "pedestrian",
+    "at": [
+      2.92,
+      -6.45,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.bed",
+    "object": "bed_right",
+    "at": [
+      4.6,
+      -6.57,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "flora.giay_2",
+    "object": "tree_right",
+    "at": [
+      4.6,
+      -6.57,
+      0.527
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "street.bench",
+    "object": "bus_bench",
+    "at": [
+      6.7,
+      -6.45,
+      0.15
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "street.bus",
+    "object": "bus_stop",
+    "at": [
+      8.7,
+      -6.55,
+      0.15
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "vehicle.ride_hail",
+    "object": "ride_hail",
+    "at": [
+      -6.9,
+      -0.62,
+      0.0
+    ],
+    "yaw": -90
+  },
+  {
+    "asset": "vehicle.taxi",
+    "object": "taxi",
+    "at": [
+      4.7,
+      4.4,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "vehicle.cub_delivery",
+    "object": "delivery",
+    "at": [
+      -5.5,
+      -4.4,
+      0.0
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "vehicle.cyclo",
+    "object": "cyclo",
+    "at": [
+      -2.4,
+      -4.5,
+      0.0
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "vehicle.bus",
+    "object": "bus",
+    "at": [
+      6.1,
+      -4.4,
+      0.0
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "sidewalk.banh_mi",
+    "object": "overview.sidewalk.banh_mi",
+    "at": [
+      0,
+      0,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "vehicle.helmet",
+    "object": "overview.helmet",
+    "at": [
+      0,
+      0,
+      0
+    ],
+    "yaw": 0,
+    "paint": "DC4836"
+  }
+]

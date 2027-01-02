@@ -4,6 +4,7 @@ The facade lies on Y = 0 and faces -Y. Storeys are 3.1 and 2.9 m high, depth is
 4 m and lots are 3 or 4 m wide, so any storey, door or awning can be exchanged.
 """
 
+from itertools import pairwise
 from math import cos, pi, sin
 
 from kit import BRASS, DARK, INK, METAL, MILK, PAINT, PALE, STEEL, WOOD
@@ -25,28 +26,88 @@ def base(m, s):
     for i in range(n):
         for j in range(8):
             c = ("EBD7B0", "D9B98C")[(i + j) % 2]
-            m.box("Floor tile", ((i + 0.5) / n * w - w / 2, 0.25 + j * 0.5, FLOOR), (w / n - 0.012, 0.488, 0.012), c, 0.004)
+            m.box(
+                "Floor tile",
+                ((i + 0.5) / n * w - w / 2, 0.25 + j * 0.5, FLOOR),
+                (w / n - 0.012, 0.488, 0.012),
+                c,
+                0.004,
+            )
 
 
 def ground(m, s):
     w, c = s["width"], PAINT + s["color"]
     t = 0.14
     for i in (-1, 1):
-        m.box("Side wall", (i * (w / 2 - t / 2), DEPTH / 2, GROUND / 2), (t, DEPTH, GROUND), c, 0.018)
-        m.box("Lining", (i * (w / 2 - t - 0.01), DEPTH / 2, GROUND / 2), (0.02, DEPTH - 0.12, GROUND - 0.1), LINING, 0.002)
-        m.box("Skirting", (i * (w / 2 - t - 0.026), DEPTH / 2, 0.07), (0.014, DEPTH - 0.14, 0.14), WOOD, 0.003)
-        m.box("Pillar", (i * (w / 2 - 0.14), 0.02, GROUND / 2), (0.28, 0.2, GROUND), c, 0.03)
-        m.box("Pillar foot", (i * (w / 2 - 0.14), 0.0, 0.17), (0.31, 0.24, 0.34), "B9A98A", 0.02)
-    m.box("Back wall", (0, DEPTH - t / 2 - 0.004, GROUND / 2), (w - 0.2, t, GROUND - 0.01), c, 0.018)
-    m.box("Back lining", (0, DEPTH - t - 0.01, GROUND / 2), (w - 0.3, 0.02, GROUND - 0.1), LINING, 0.002)
-    m.box("Ceiling", (0, DEPTH / 2, GROUND - 0.066), (w - 0.2, DEPTH - 0.02, 0.12), c, 0.018)
+        m.box(
+            "Side wall",
+            (i * (w / 2 - t / 2), DEPTH / 2, GROUND / 2),
+            (t, DEPTH, GROUND),
+            c,
+            0.018,
+        )
+        m.box(
+            "Lining",
+            (i * (w / 2 - t - 0.01), DEPTH / 2, GROUND / 2),
+            (0.02, DEPTH - 0.12, GROUND - 0.1),
+            LINING,
+            0.002,
+        )
+        m.box(
+            "Skirting",
+            (i * (w / 2 - t - 0.026), DEPTH / 2, 0.07),
+            (0.014, DEPTH - 0.14, 0.14),
+            WOOD,
+            0.003,
+        )
+        m.box(
+            "Pillar",
+            (i * (w / 2 - 0.14), 0.02, GROUND / 2),
+            (0.28, 0.2, GROUND),
+            c,
+            0.03,
+        )
+        m.box(
+            "Pillar foot",
+            (i * (w / 2 - 0.14), 0.0, 0.17),
+            (0.31, 0.24, 0.34),
+            "B9A98A",
+            0.02,
+        )
+    m.box(
+        "Back wall",
+        (0, DEPTH - t / 2 - 0.004, GROUND / 2),
+        (w - 0.2, t, GROUND - 0.01),
+        c,
+        0.018,
+    )
+    m.box(
+        "Back lining",
+        (0, DEPTH - t - 0.01, GROUND / 2),
+        (w - 0.3, 0.02, GROUND - 0.1),
+        LINING,
+        0.002,
+    )
+    m.box(
+        "Ceiling",
+        (0, DEPTH / 2, GROUND - 0.066),
+        (w - 0.2, DEPTH - 0.02, 0.12),
+        c,
+        0.018,
+    )
     m.box("Header", (0, 0.03, GROUND - 0.25), (w - 0.01, 0.21, 0.49), c, 0.025)
     m.box("Header band", (0, -0.05, GROUND - 0.035), (w, 0.14, 0.1), MILK, 0.022)
     m.ball("Ceiling lamp", (0, 1.9, GROUND - 0.15), (0.17, 0.17, 0.06), "FFF0C4", 24)
     if s.get("tiled"):
         for i in (-1, 1):
             for k in range(7):
-                m.box("Wall tile", (i * (w / 2 - 0.14), -0.085, 0.5 + k * 0.33), (0.24, 0.016, 0.3), ("BFDCD2", "FFFFFF")[k % 2], 0.006)
+                m.box(
+                    "Wall tile",
+                    (i * (w / 2 - 0.14), -0.085, 0.5 + k * 0.33),
+                    (0.24, 0.016, 0.3),
+                    ("BFDCD2", "FFFFFF")[k % 2],
+                    0.006,
+                )
     m.anchor("sign", (0, -0.1, GROUND - 0.25))
     m.anchor("counter", (0, 2.1, 0))
     m.anchor("upper", (0, 0, GROUND))
@@ -59,15 +120,32 @@ def upper(m, s):
     m.box("Cornice", (0, -0.015, UPPER - 0.15), (w - 0.03, 0.11, 0.07), MILK, 0.02)
     m.box("Foot band", (0, -0.008, 0.05), (w - 0.01, 0.07, 0.1), MILK, 0.016)
     for i in (-1, 1):
-        m.box("Pilaster", (i * (w / 2 - 0.1), -0.01, UPPER / 2), (0.17, 0.06, UPPER - 0.3), MILK if s.get("bay") else c, 0.016)
+        m.box(
+            "Pilaster",
+            (i * (w / 2 - 0.1), -0.01, UPPER / 2),
+            (0.17, 0.06, UPPER - 0.3),
+            MILK if s.get("bay") else c,
+            0.016,
+        )
     if s.get("tiled"):
         nx, nz = round((w - 0.44) / 0.32), 7
         dx, dz = (w - 0.44) / nx, (UPPER - 0.34) / nz
         for i in range(nx):
             for k in range(nz):
-                m.box("Wall tile", ((i + 0.5) * dx - (w - 0.44) / 2, -0.006, 0.12 + (k + 0.5) * dz), (dx - 0.02, 0.022, dz - 0.02), c, 0.01)
+                m.box(
+                    "Wall tile",
+                    ((i + 0.5) * dx - (w - 0.44) / 2, -0.006, 0.12 + (k + 0.5) * dz),
+                    (dx - 0.02, 0.022, dz - 0.02),
+                    c,
+                    0.01,
+                )
     if s.get("bay"):
-        for x, z, sx, sz in ((0, UPPER - 0.42, 2.9, 0.13), (0, 0.42, 2.9, 0.13), (-1.4, UPPER / 2, 0.13, 2.0), (1.4, UPPER / 2, 0.13, 2.0)):
+        for x, z, sx, sz in (
+            (0, UPPER - 0.42, 2.9, 0.13),
+            (0, 0.42, 2.9, 0.13),
+            (-1.4, UPPER / 2, 0.13, 2.0),
+            (1.4, UPPER / 2, 0.13, 2.0),
+        ):
             m.box("Bay frame", (x, -0.14, z), (sx, 0.32, sz), MILK, 0.024)
     m.anchor("window_left", (-w / 4, 0, 1.35))
     m.anchor("window", (0, 0, 1.35))
@@ -85,7 +163,13 @@ def roll(m, s):
     bottom = h * (1 - s["drop"])
     n = max(1, round((h - bottom) / 0.1))
     for i in range(n):
-        m.box("Slat", (0, 0.11 + 0.008 * (i % 2), bottom + (i + 0.5) * (h - bottom) / n), (w, 0.034, (h - bottom) / n + 0.008), PAINT + s["color"], 0.014)
+        m.box(
+            "Slat",
+            (0, 0.11 + 0.008 * (i % 2), bottom + (i + 0.5) * (h - bottom) / n),
+            (w, 0.034, (h - bottom) / n + 0.008),
+            PAINT + s["color"],
+            0.014,
+        )
     m.box("Bottom bar", (0, 0.1, bottom + 0.03), (w, 0.06, 0.07), METAL, 0.012)
     m.box("Handle", (0, 0.06, bottom + 0.1), (0.16, 0.025, 0.035), INK, 0.008)
     m.anchor("handle", (0, 0.06, bottom + 0.1))
@@ -104,7 +188,13 @@ def gate(m, s):
         x = -w / 2 + w * (i + 0.5) / n
         for z in (0.45, 1.25, 2.05):
             for d in (-1, 1):
-                m.rod("Lattice", (x - w / n / 2, 0.1, z - d * 0.16), (x + w / n / 2, 0.1, z + d * 0.16), 0.009, c)
+                m.rod(
+                    "Lattice",
+                    (x - w / n / 2, 0.1, z - d * 0.16),
+                    (x + w / n / 2, 0.1, z + d * 0.16),
+                    0.009,
+                    c,
+                )
     m.box("Lock plate", (0, 0.075, 1.05), (0.14, 0.03, 0.2), BRASS, 0.01)
     m.anchor("handle", (0, 0.06, 1.05))
 
@@ -114,7 +204,13 @@ def door_wood(m, s):
     m.box("Frame", (0, 0.03, 1.16), (1.5, 0.12, 2.32), MILK, 0.02)
     m.box("Transom", (0, -0.02, 2.12), (1.26, 0.05, 0.24), GLASS, 0.01)
     for i in range(5):
-        m.box("Transom bar", (-0.5 + i * 0.25, -0.045, 2.12), (0.025, 0.02, 0.24), MILK, 0.004)
+        m.box(
+            "Transom bar",
+            (-0.5 + i * 0.25, -0.045, 2.12),
+            (0.025, 0.02, 0.24),
+            MILK,
+            0.004,
+        )
     for i in (-1, 1):
         m.box("Leaf", (i * 0.315, -0.02, 0.98), (0.61, 0.06, 1.92), c, 0.014)
         for z, h in ((0.42, 0.62), (1.38, 0.92)):
@@ -131,11 +227,31 @@ def shopfront(m, s):
         m.box("Mullion", (x, 0.1, h / 2), (0.075, 0.1, h), c, 0.014)
     for z in (0.05, h - 0.5, h - 0.03):
         m.box("Rail", (0, 0.1, z), (w, 0.09, 0.075), c, 0.014)
-    m.box("Kick panel", ((edges[0] + edges[1]) / 2, 0.1, 0.3), (1.0, 0.07, 0.48), c, 0.012)
-    m.box("Kick panel", ((edges[2] + edges[3]) / 2, 0.1, 0.3), (edges[3] - edges[2] - 0.07, 0.07, 0.48), c, 0.012)
-    for a, b in zip(edges, edges[1:]):
-        m.box("Pane", ((a + b) / 2, 0.1, h / 2), (b - a - 0.07, 0.012, h - 0.1), "glass", 0.002)
-    m.rod("Pull", (edges[2] - 0.13, 0.03, 0.85), (edges[2] - 0.13, 0.03, 1.35), 0.018, BRASS)
+    m.box(
+        "Kick panel", ((edges[0] + edges[1]) / 2, 0.1, 0.3), (1.0, 0.07, 0.48), c, 0.012
+    )
+    m.box(
+        "Kick panel",
+        ((edges[2] + edges[3]) / 2, 0.1, 0.3),
+        (edges[3] - edges[2] - 0.07, 0.07, 0.48),
+        c,
+        0.012,
+    )
+    for a, b in pairwise(edges):
+        m.box(
+            "Pane",
+            ((a + b) / 2, 0.1, h / 2),
+            (b - a - 0.07, 0.012, h - 0.1),
+            "glass",
+            0.002,
+        )
+    m.rod(
+        "Pull",
+        (edges[2] - 0.13, 0.03, 0.85),
+        (edges[2] - 0.13, 0.03, 1.35),
+        0.018,
+        BRASS,
+    )
     m.anchor("handle", (edges[2] - 0.13, 0.03, 1.1))
 
 
@@ -151,7 +267,13 @@ def louver(m, s):
         with m.sub((i * 0.5, -0.06, 0), i * 0.5):
             m.box("Shutter", (-i * 0.235, 0, 0), (0.48, 0.035, 1.34), c, 0.012)
             for k in range(9):
-                o = m.box("Louver", (-i * 0.235, -0.022, -0.54 + k * 0.135), (0.37, 0.022, 0.085), c, 0.008)
+                o = m.box(
+                    "Louver",
+                    (-i * 0.235, -0.022, -0.54 + k * 0.135),
+                    (0.37, 0.022, 0.085),
+                    c,
+                    0.008,
+                )
                 o.rotation_euler.x = 0.35
     sill(m, 1.3, -0.79)
 
@@ -162,21 +284,49 @@ def window_glass(m, s):
     for i in (-1, 1):
         m.box("Glass", (i * 0.345, -0.05, 0), (0.63, 0.03, 1.08), GLASS, 0.01)
         m.box("Curtain", (i * 0.53, -0.07, 0.05), (0.2, 0.012, 0.94), "F4E2BF", 0.005)
-        o = m.box("Glint", (i * 0.345 - 0.08, -0.068, 0.12), (0.035, 0.006, 0.6), "B9D5D8", 0.002)
+        o = m.box(
+            "Glint",
+            (i * 0.345 - 0.08, -0.068, 0.12),
+            (0.035, 0.006, 0.6),
+            "B9D5D8",
+            0.002,
+        )
         o.rotation_euler.y = 0.5
     m.box("Meeting rail", (0, -0.065, 0), (0.05, 0.03, 1.14), c, 0.01)
     sill(m, 1.66, -0.67)
 
 
 def pot(m, x, y, z, k=0, r=0.07):
-    m.lathe("Pot", (x, y, z), [(0, r * 0.68), (r * 1.5, r), (r * 1.65, r * 1.08), (r * 1.65, r * 0.9)], ("C96F4A", MILK, "4C8FC4")[k % 3], 20)
+    m.lathe(
+        "Pot",
+        (x, y, z),
+        [(0, r * 0.68), (r * 1.5, r), (r * 1.65, r * 1.08), (r * 1.65, r * 0.9)],
+        ("C96F4A", MILK, "4C8FC4")[k % 3],
+        20,
+    )
     for i in range(7):
         a = i * 2.4 + k
-        o = m.ball("Leaf", (x + r * 0.75 * cos(a), y + r * 0.75 * sin(a), z + r * (2.2 + 0.28 * (i % 3))), (r * 0.72, r * 0.42, r * 0.28), LEAVES[(i + k) % 3], 12)
+        o = m.ball(
+            "Leaf",
+            (
+                x + r * 0.75 * cos(a),
+                y + r * 0.75 * sin(a),
+                z + r * (2.2 + 0.28 * (i % 3)),
+            ),
+            (r * 0.72, r * 0.42, r * 0.28),
+            LEAVES[(i + k) % 3],
+            12,
+        )
         o.rotation_euler = (0, -0.6, a)
     if k % 3 == 1:
         for i in range(3):
-            m.ball("Flower", (x + r * cos(i * 2.1), y + r * sin(i * 2.1), z + r * 3), (r * 0.27,) * 3, ("E98AA0", BRASS)[k % 2], 12)
+            m.ball(
+                "Flower",
+                (x + r * cos(i * 2.1), y + r * sin(i * 2.1), z + r * 3),
+                (r * 0.27,) * 3,
+                ("E98AA0", BRASS)[k % 2],
+                12,
+            )
 
 
 def cage(m, s):
@@ -185,10 +335,20 @@ def cage(m, s):
     for i in (-1, 1):
         m.box("Glass", (i * 0.33, -0.045, 0), (0.6, 0.03, 1.14), GLASS, 0.01)
     for z in (-0.68, 0.0, 0.7):
-        for y0, y1, x0, x1 in ((-0.46, -0.46, -0.76, 0.76), (-0.46, 0, -0.76, -0.76), (-0.46, 0, 0.76, 0.76)):
+        for y0, y1, x0, x1 in (
+            (-0.46, -0.46, -0.76, 0.76),
+            (-0.46, 0, -0.76, -0.76),
+            (-0.46, 0, 0.76, 0.76),
+        ):
             m.rod("Cage rail", (x0, y0, z), (x1, y1, z), 0.013, c)
     for i in range(11):
-        m.rod("Cage bar", (-0.76 + i * 0.152, -0.46, -0.68), (-0.76 + i * 0.152, -0.46, 0.7), 0.009, c)
+        m.rod(
+            "Cage bar",
+            (-0.76 + i * 0.152, -0.46, -0.68),
+            (-0.76 + i * 0.152, -0.46, 0.7),
+            0.009,
+            c,
+        )
     for s_ in (-1, 1):
         for y in (-0.16, -0.31):
             m.rod("Cage bar", (s_ * 0.76, y, -0.68), (s_ * 0.76, y, 0.7), 0.009, c)
@@ -199,7 +359,9 @@ def cage(m, s):
 
 def arch(m, s):
     c = PAINT + s["color"]
-    pts = [(-0.5, -0.72), (0.5, -0.72)] + [(0.5 * cos(a), 0.32 + 0.5 * sin(a)) for a in (pi * i / 16 for i in range(17))]
+    pts = [(-0.5, -0.72), (0.5, -0.72)] + [
+        (0.5 * cos(a), 0.32 + 0.5 * sin(a)) for a in (pi * i / 16 for i in range(17))
+    ]
 
     def panel(name, k, y, t, color):
         o = m.prism(name, [(x * k, z * k) for x, z in pts], t, color, 0.012, y)
@@ -212,23 +374,45 @@ def arch(m, s):
     for i in (-1, 1):
         m.box("Shutter", (i * 0.245, -0.07, -0.2), (0.47, 0.035, 1.0), c, 0.012)
         for k in range(7):
-            o = m.box("Louver", (i * 0.245, -0.092, -0.6 + k * 0.133), (0.36, 0.02, 0.085), c, 0.008)
+            o = m.box(
+                "Louver",
+                (i * 0.245, -0.092, -0.6 + k * 0.133),
+                (0.36, 0.02, 0.085),
+                c,
+                0.008,
+            )
             o.rotation_euler.x = 0.35
     for a in (pi / 4, pi / 2, 3 * pi / 4):
-        m.rod("Fan bar", (0, -0.07, 0.33), (0.48 * cos(a), -0.07, 0.33 + 0.48 * sin(a)), 0.013, MILK)
+        m.rod(
+            "Fan bar",
+            (0, -0.07, 0.33),
+            (0.48 * cos(a), -0.07, 0.33 + 0.48 * sin(a)),
+            0.013,
+            MILK,
+        )
     sill(m, 1.34, -0.88)
 
 
 def vents(m, s):
     c = PAINT + s["color"]
     m.box("Shadow", (0, 0.0, 0), (1.3, 0.04, 1.3), DARK, 0.004)
-    for x, z, sx, sz, sy in ((0, 0.66, 1.4, 0.08, 0.13), (0, -0.66, 1.4, 0.08, 0.13), (0.66, 0, 0.08, 1.38, 0.12), (-0.66, 0, 0.08, 1.38, 0.12)):
+    for x, z, sx, sz, sy in (
+        (0, 0.66, 1.4, 0.08, 0.13),
+        (0, -0.66, 1.4, 0.08, 0.13),
+        (0.66, 0, 0.08, 1.38, 0.12),
+        (-0.66, 0, 0.08, 1.38, 0.12),
+    ):
         m.box("Frame", (x, -0.02, z), (sx, sy, sz), MILK, 0.016)
     for i in range(4):
         for k in range(4):
             x, z = (i - 1.5) * 0.31, (k - 1.5) * 0.31
             m.hoop("Block ring", (x, -0.045, z), 0.095, 0.022, c, "Y")
-            for dx, dz, sx, sz in ((0, 0.145, 0.31, 0.03), (0, -0.145, 0.31, 0.03), (0.145, 0, 0.03, 0.31), (-0.145, 0, 0.03, 0.31)):
+            for dx, dz, sx, sz in (
+                (0, 0.145, 0.31, 0.03),
+                (0, -0.145, 0.31, 0.03),
+                (0.145, 0, 0.03, 0.31),
+                (-0.145, 0, 0.03, 0.31),
+            ):
                 m.box("Block", (x + dx, -0.035, z + dz), (sx, 0.07, sz), c, 0.006)
 
 
@@ -238,7 +422,14 @@ OUT = 0.78
 def balcony_slab(m, w):
     m.box("Slab", (0, -OUT / 2, 0), (w - 0.08, OUT, 0.13), MILK, 0.03)
     for i in (-1, 1):
-        m.prism("Bracket", [(0, -0.06), (-0.55, -0.06), (-0.1, -0.3), (0, -0.33)], 0.09, MILK, 0.015, i * (w / 2 - 0.4))
+        m.prism(
+            "Bracket",
+            [(0, -0.06), (-0.55, -0.06), (-0.1, -0.3), (0, -0.33)],
+            0.09,
+            MILK,
+            0.015,
+            i * (w / 2 - 0.4),
+        )
     m.anchor("stand", (0, -0.4, 0.065))
 
 
@@ -258,7 +449,13 @@ def iron(m, s):
             m.hoop("Scroll", (u, y - 0.004, 0.54), 0.075, 0.009, c, "Y")
     for i in (-1, 1):
         for k in range(1, 5):
-            m.rod("Baluster", (i * x, y + k * 0.14, 0.06), (i * x, y + k * 0.14, 0.95), 0.008, c)
+            m.rod(
+                "Baluster",
+                (i * x, y + k * 0.14, 0.06),
+                (i * x, y + k * 0.14, 0.95),
+                0.008,
+                c,
+            )
 
 
 def parapet(m, s):
@@ -267,9 +464,21 @@ def parapet(m, s):
     y = -OUT + 0.07
     m.box("Parapet", (0, y, 0.43), (w - 0.1, 0.12, 0.76), c, 0.025)
     for i in (-1, 1):
-        m.box("Parapet side", (i * (w / 2 - 0.11), -OUT / 2 + 0.02, 0.425), (0.116, OUT - 0.07, 0.75), c, 0.025)
+        m.box(
+            "Parapet side",
+            (i * (w / 2 - 0.11), -OUT / 2 + 0.02, 0.425),
+            (0.116, OUT - 0.07, 0.75),
+            c,
+            0.025,
+        )
     for i in range(3):
-        m.box("Inset", ((i - 1) * (w - 0.5) / 3, y - 0.064, 0.43), ((w - 0.5) / 3 - 0.16, 0.016, 0.4), BRASS, 0.01)
+        m.box(
+            "Inset",
+            ((i - 1) * (w - 0.5) / 3, y - 0.064, 0.43),
+            ((w - 0.5) / 3 - 0.16, 0.016, 0.4),
+            BRASS,
+            0.01,
+        )
     m.box("Cap", (0, y, 0.84), (w - 0.06, 0.18, 0.07), MILK, 0.02)
 
 
@@ -279,15 +488,42 @@ def green(m, s):
     m.box("Planter", (0, -OUT - 0.06, 0.28), (w - 0.5, 0.2, 0.22), "C96F4A", 0.03)
     for i in range(15):
         x = (i / 14 - 0.5) * (w - 0.75)
-        o = m.ball("Leaves", (x, -OUT - 0.07 - 0.04 * (i % 2), 0.43 + 0.05 * (i % 3)), (0.13, 0.1, 0.1), LEAVES[i % 3], 14)
+        o = m.ball(
+            "Leaves",
+            (x, -OUT - 0.07 - 0.04 * (i % 2), 0.43 + 0.05 * (i % 3)),
+            (0.13, 0.1, 0.1),
+            LEAVES[i % 3],
+            14,
+        )
         o.rotation_euler.y = 0.4 * (-1) ** i
         if i % 3 == 0:
-            m.ball("Flower", (x + 0.05, -OUT - 0.17, 0.49), (0.038,) * 3, ("E98AA0", "F7C745")[i % 2], 12)
+            m.ball(
+                "Flower",
+                (x + 0.05, -OUT - 0.17, 0.49),
+                (0.038,) * 3,
+                ("E98AA0", "F7C745")[i % 2],
+                12,
+            )
     for i in range(7):
         x = (i / 6 - 0.5) * (w - 0.85)
-        m.curve("Vine", [(x, -OUT - 0.15, 0.37), (x + 0.03, -OUT - 0.19, 0.18), (x - 0.02, -OUT - 0.18, -0.08 - 0.1 * (i % 3))], 0.011, LEAVES[1])
+        m.curve(
+            "Vine",
+            [
+                (x, -OUT - 0.15, 0.37),
+                (x + 0.03, -OUT - 0.19, 0.18),
+                (x - 0.02, -OUT - 0.18, -0.08 - 0.1 * (i % 3)),
+            ],
+            0.011,
+            LEAVES[1],
+        )
         for k in range(4):
-            m.ball("Vine leaf", (x + 0.03 * (-1) ** k, -OUT - 0.19, 0.22 - k * (0.09 + 0.02 * (i % 3))), (0.038, 0.016, 0.03), LEAVES[(i + k) % 3], 10)
+            m.ball(
+                "Vine leaf",
+                (x + 0.03 * (-1) ** k, -OUT - 0.19, 0.22 - k * (0.09 + 0.02 * (i % 3))),
+                (0.038, 0.016, 0.03),
+                LEAVES[(i + k) % 3],
+                10,
+            )
 
 
 def awning_stripe(m, s):
@@ -302,7 +538,13 @@ def awning_stripe(m, s):
         m.box("Valance", (x, -1.1, -0.51), (w / n - 0.004, 0.02, 0.17), c, 0.009)
     m.box("Wall bar", (0, -0.03, 0.01), (w, 0.07, 0.07), MILK, 0.014)
     for i in (-1, 1):
-        m.rod("Arm", (i * (w / 2 - 0.05), -0.02, -0.66), (i * (w / 2 - 0.05), -1.06, -0.43), 0.014, METAL)
+        m.rod(
+            "Arm",
+            (i * (w / 2 - 0.05), -0.02, -0.66),
+            (i * (w / 2 - 0.05), -1.06, -0.43),
+            0.014,
+            METAL,
+        )
 
 
 def awning_tin(m, s):
@@ -321,11 +563,33 @@ def awning_tin(m, s):
 def awning_roll(m, s):
     w, c = s["width"] - 0.2, PAINT + s["color"]
     m.rod("Roller", (-w / 2, -0.1, 0), (w / 2, -0.1, 0), 0.07, METAL)
-    top = [(-0.08, 0.06), (-1.25, -0.3), (-1.27, -0.55), (-1.25, -0.55), (-1.23, -0.33), (-0.08, 0.025)]
+    top = [
+        (-0.08, 0.06),
+        (-1.25, -0.3),
+        (-1.27, -0.55),
+        (-1.25, -0.55),
+        (-1.23, -0.33),
+        (-0.08, 0.025),
+    ]
     m.prism("Cloth", top, w - 0.06, c, 0.006)
-    m.rod("Front bar", (-w / 2 + 0.03, -1.24, -0.32), (w / 2 - 0.03, -1.24, -0.32), 0.02, METAL)
+    m.rod(
+        "Front bar",
+        (-w / 2 + 0.03, -1.24, -0.32),
+        (w / 2 - 0.03, -1.24, -0.32),
+        0.02,
+        METAL,
+    )
     for i in (-1, 1):
-        m.curve("Folding arm", [(i * (w / 2 - 0.1), -0.05, -0.1), (i * (w / 2 - 0.45), -0.62, -0.28), (i * (w / 2 - 0.15), -1.22, -0.34)], 0.018, METAL)
+        m.curve(
+            "Folding arm",
+            [
+                (i * (w / 2 - 0.1), -0.05, -0.1),
+                (i * (w / 2 - 0.45), -0.62, -0.28),
+                (i * (w / 2 - 0.15), -1.22, -0.34),
+            ],
+            0.018,
+            METAL,
+        )
 
 
 def terrace(m, s):
@@ -334,15 +598,31 @@ def terrace(m, s):
     m.box("Parapet", (0, 0.07, 0.42), (w - 0.006, 0.14, 0.76), c, 0.02)
     m.box("Parapet", (0, DEPTH - 0.07, 0.42), (w - 0.006, 0.14, 0.76), c, 0.02)
     for i in (-1, 1):
-        m.box("Parapet", (i * (w / 2 - 0.075), DEPTH / 2, 0.418), (0.14, DEPTH - 0.02, 0.75), c, 0.02)
-        m.box("Cap", (i * (w / 2 - 0.075), DEPTH / 2, 0.815), (0.15, DEPTH - 0.02, 0.07), MILK, 0.018)
+        m.box(
+            "Parapet",
+            (i * (w / 2 - 0.075), DEPTH / 2, 0.418),
+            (0.14, DEPTH - 0.02, 0.75),
+            c,
+            0.02,
+        )
+        m.box(
+            "Cap",
+            (i * (w / 2 - 0.075), DEPTH / 2, 0.815),
+            (0.15, DEPTH - 0.02, 0.07),
+            MILK,
+            0.018,
+        )
         m.box("Post", (i * (w / 2 - 0.14), 0.06, 0.5), (0.26, 0.24, 1.0), c, 0.026)
-        m.box("Post cap", (i * (w / 2 - 0.14), 0.06, 1.02), (0.28, 0.3, 0.07), MILK, 0.02)
+        m.box(
+            "Post cap", (i * (w / 2 - 0.14), 0.06, 1.02), (0.28, 0.3, 0.07), MILK, 0.02
+        )
     for y in (0.07, DEPTH - 0.07):
         m.box("Cap", (0, y, 0.82), (w - 0.006, 0.2, 0.07), MILK, 0.018)
     n = 5 if w == 4 else 4
     for i in range(n):
-        m.hoop("Opening", ((i - (n - 1) / 2) * 0.6, -0.008, 0.45), 0.15, 0.03, MILK, "Y")
+        m.hoop(
+            "Opening", ((i - (n - 1) / 2) * 0.6, -0.008, 0.45), 0.15, 0.03, MILK, "Y"
+        )
     m.anchor("deck", (0, 2, 0.08))
 
 
@@ -350,7 +630,14 @@ def gable(m, w, rise, c):
     y0, y1 = -0.02, DEPTH
     mid = (y0 + y1) / 2
     for i in (-1, 1):
-        m.prism("Gable", [(0, 0), (DEPTH, 0), (mid, rise - 0.03)], 0.12, c, 0.012, i * (w / 2 - 0.07))
+        m.prism(
+            "Gable",
+            [(0, 0), (DEPTH, 0), (mid, rise - 0.03)],
+            0.12,
+            c,
+            0.012,
+            i * (w / 2 - 0.07),
+        )
     m.box("Attic floor", (0, DEPTH / 2, 0.03), (w - 0.01, DEPTH, 0.06), MILK, 0.01)
     return mid
 
@@ -368,11 +655,20 @@ def roof_tile(m, s):
             f0, f1 = k / rows, (k + 1) / rows + 0.035
             # Every course overlaps the one below and steps up by a tile.
             y0, y1 = mid + d * run * f0, mid + d * run * min(1.01, f1)
-            z0, z1 = rise + 0.07 - rise * 1.14 * f0, rise + 0.07 - rise * 1.14 * min(1.01, f1)
+            z0, z1 = (
+                rise + 0.07 - rise * 1.14 * f0,
+                rise + 0.07 - rise * 1.14 * min(1.01, f1),
+            )
             for i in range(n):
                 x = -w / 2 + w * (i + 0.5) / n
                 m.rod("Tile", (x, y0, z0 - 0.02), (x, y1, z1 + 0.018), w / n * 0.5, c)
-    m.rod("Ridge", (-w / 2 + 0.02, mid, rise + 0.13), (w / 2 - 0.02, mid, rise + 0.13), 0.105, c)
+    m.rod(
+        "Ridge",
+        (-w / 2 + 0.02, mid, rise + 0.13),
+        (w / 2 - 0.02, mid, rise + 0.13),
+        0.105,
+        c,
+    )
     m.box("Fascia", (0, -over - 0.01, -0.16), (w, 0.06, 0.13), WOOD, 0.014)
 
 
@@ -384,7 +680,13 @@ def roof_tin(m, s):
     for d in (-1, 1):
         for i in range(n):
             x = -w / 2 + w * (i + 0.5) / n
-            m.rod("Corrugation", (x, mid, rise + 0.04), (x, mid + d * (mid + 0.38), -0.12), w / n * 0.56, c)
+            m.rod(
+                "Corrugation",
+                (x, mid, rise + 0.04),
+                (x, mid + d * (mid + 0.38), -0.12),
+                w / n * 0.56,
+                c,
+            )
     m.box("Ridge cap", (0, mid, rise + 0.1), (w, 0.34, 0.06), c, 0.022)
     m.box("Gutter", (0, -0.42, -0.14), (w, 0.1, 0.1), METAL, 0.025)
 
@@ -392,10 +694,27 @@ def roof_tin(m, s):
 def tank(m, s):
     for i in (-1, 1):
         for j in (-1, 1):
-            m.rod("Leg", (i * 0.34, j * 0.3, 0), (i * 0.34, j * 0.3, 0.62), 0.025, METAL)
+            m.rod(
+                "Leg", (i * 0.34, j * 0.3, 0), (i * 0.34, j * 0.3, 0.62), 0.025, METAL
+            )
         m.rod("Brace", (i * 0.34, -0.3, 0.08), (i * 0.34, 0.3, 0.55), 0.014, METAL)
         m.rod("Saddle", (i * 0.34, -0.33, 0.62), (i * 0.34, 0.33, 0.62), 0.03, METAL)
-    o = m.lathe("Tank", (0, 0, 1.0), [(-0.78, 0.06), (-0.74, 0.24), (-0.66, 0.36), (-0.6, 0.38), (0.6, 0.38), (0.66, 0.36), (0.74, 0.24), (0.78, 0.06)], STEEL, 36)
+    o = m.lathe(
+        "Tank",
+        (0, 0, 1.0),
+        [
+            (-0.78, 0.06),
+            (-0.74, 0.24),
+            (-0.66, 0.36),
+            (-0.6, 0.38),
+            (0.6, 0.38),
+            (0.66, 0.36),
+            (0.74, 0.24),
+            (0.78, 0.06),
+        ],
+        STEEL,
+        36,
+    )
     o.rotation_euler.y = pi / 2
     for x in (-0.5, -0.17, 0.17, 0.5):
         m.hoop("Rib", (x, 0, 1.0), 0.383, 0.012, PALE, "X")
@@ -411,8 +730,19 @@ def board(m, s):
     m.label(s["text"], (0, -0.056, 0), min(0.36, w / len(s["text"]) * 1.3), s["ink"])
     for i in (-1, 1):
         x = i * (w / 2 - 0.35)
-        m.curve("Lamp arm", [(x, 0, h / 2 + 0.02), (x, -0.12, h / 2 + 0.17), (x, -0.3, h / 2 + 0.13)], 0.012, INK)
-        m.lathe("Shade", (x, -0.31, h / 2 + 0.05), [(0, 0.075), (0.04, 0.055), (0.075, 0.022)], INK, 18)
+        m.curve(
+            "Lamp arm",
+            [(x, 0, h / 2 + 0.02), (x, -0.12, h / 2 + 0.17), (x, -0.3, h / 2 + 0.13)],
+            0.012,
+            INK,
+        )
+        m.lathe(
+            "Shade",
+            (x, -0.31, h / 2 + 0.05),
+            [(0, 0.075), (0.04, 0.055), (0.075, 0.022)],
+            INK,
+            18,
+        )
         m.ball("Bulb", (x, -0.31, h / 2 + 0.045), (0.042, 0.042, 0.028), "FFE9B8", 14)
 
 
@@ -431,7 +761,12 @@ def blade(m, s):
 def cross(m, s):
     c = PAINT + s["color"]
     with m.sub((0, -0.44, 0), pi / 2):
-        for w, h, t, color in ((0.62, 0.24, 0.13, MILK), (0.24, 0.62, 0.126, MILK), (0.55, 0.17, 0.15, c), (0.17, 0.55, 0.146, c)):
+        for w, h, t, color in (
+            (0.62, 0.24, 0.13, MILK),
+            (0.24, 0.62, 0.126, MILK),
+            (0.55, 0.17, 0.15, c),
+            (0.17, 0.55, 0.146, c),
+        ):
             m.box("Cross", (0, 0, 0), (w, t, h), color, 0.022)
     m.rod("Bracket", (0, 0.03, 0), (0, -0.16, 0), 0.022, INK)
 
@@ -441,13 +776,35 @@ def air_con(m, s):
     m.hoop("Guard", (-0.12, -0.395, 0.3), 0.215, 0.012, METAL, "Y")
     for i in range(6):
         a = i * pi / 6
-        m.rod("Guard bar", (-0.12 - 0.21 * cos(a), -0.398, 0.3 - 0.21 * sin(a)), (-0.12 + 0.21 * cos(a), -0.398, 0.3 + 0.21 * sin(a)), 0.005, METAL)
-    m.cyl("Fan well", (0, 0, 0), 0.205, 0.012, INK, 0.003, 36).matrix_basis = _face(-0.12, -0.389, 0.3)
+        m.rod(
+            "Guard bar",
+            (-0.12 - 0.21 * cos(a), -0.398, 0.3 - 0.21 * sin(a)),
+            (-0.12 + 0.21 * cos(a), -0.398, 0.3 + 0.21 * sin(a)),
+            0.005,
+            METAL,
+        )
+    m.cyl("Fan well", (0, 0, 0), 0.205, 0.012, INK, 0.003, 36).matrix_basis = _face(
+        -0.12, -0.389, 0.3
+    )
     for k in range(5):
-        m.box("Vent", (0.27, -0.392, 0.16 + 0.07 * k), (0.18, 0.012, 0.022), METAL, 0.004)
+        m.box(
+            "Vent", (0.27, -0.392, 0.16 + 0.07 * k), (0.18, 0.012, 0.022), METAL, 0.004
+        )
     for i in (-1, 1):
-        m.prism("Bracket", [(0, 0.02), (-0.42, 0.02), (-0.42, -0.02), (-0.04, -0.2), (0, -0.2)], 0.035, INK, 0.006, i * 0.3)
-    m.curve("Pipe", [(0.4, -0.2, 0.15), (0.5, -0.12, 0.1), (0.5, -0.03, -0.1), (0.5, 0.02, -0.25)], 0.018, MILK)
+        m.prism(
+            "Bracket",
+            [(0, 0.02), (-0.42, 0.02), (-0.42, -0.02), (-0.04, -0.2), (0, -0.2)],
+            0.035,
+            INK,
+            0.006,
+            i * 0.3,
+        )
+    m.curve(
+        "Pipe",
+        [(0.4, -0.2, 0.15), (0.5, -0.12, 0.1), (0.5, -0.03, -0.1), (0.5, 0.02, -0.25)],
+        0.018,
+        MILK,
+    )
 
 
 def _face(x, y, z):
@@ -460,15 +817,25 @@ def garment(m, x, y, z, color, kind):
     if kind == "shirt":
         m.box("Shirt", (x, y, z - 0.27), (0.34, 0.03, 0.44), color, 0.014)
         for i in (-1, 1):
-            o = m.box("Sleeve", (x + i * 0.21, y, z - 0.14), (0.17, 0.028, 0.15), color, 0.013)
+            o = m.box(
+                "Sleeve", (x + i * 0.21, y, z - 0.14), (0.17, 0.028, 0.15), color, 0.013
+            )
             o.rotation_euler.y = i * 0.5
     elif kind == "trousers":
         for i in (-1, 1):
-            m.box("Trouser leg", (x + i * 0.075, y, z - 0.38), (0.14, 0.03, 0.66), color, 0.013)
+            m.box(
+                "Trouser leg",
+                (x + i * 0.075, y, z - 0.38),
+                (0.14, 0.03, 0.66),
+                color,
+                0.013,
+            )
         m.box("Waist", (x, y, z - 0.08), (0.29, 0.034, 0.12), color, 0.013)
     else:
         m.box("Towel", (x, y, z - 0.25), (0.3, 0.035, 0.48), color, 0.013)
-        m.box("Towel stripe", (x, y - 0.002, z - 0.42), (0.302, 0.037, 0.035), MILK, 0.004)
+        m.box(
+            "Towel stripe", (x, y - 0.002, z - 0.42), (0.302, 0.037, 0.035), MILK, 0.004
+        )
 
 
 def laundry(m, s):
@@ -476,7 +843,12 @@ def laundry(m, s):
     m.rod("Pole", (-1.05, y, 0), (1.05, y, 0), 0.016, "C2A04A")
     for i in (-1, 1):
         m.rod("Bracket", (i * 0.95, 0.02, -0.05), (i * 0.95, y, 0), 0.013, INK)
-    for x, c, k in ((-0.74, "FFFFFF", "shirt"), (-0.25, "4C8FC4", "trousers"), (0.22, "E98AA0", "shirt"), (0.68, "F7C745", "towel")):
+    for x, c, k in (
+        (-0.74, "FFFFFF", "shirt"),
+        (-0.25, "4C8FC4", "trousers"),
+        (0.22, "E98AA0", "shirt"),
+        (0.68, "F7C745", "towel"),
+    ):
         garment(m, x, y, 0.02, c, k)
 
 
@@ -486,7 +858,18 @@ def lantern(m, s):
     m.ball("Lantern", (0, 0, -0.41), (0.18, 0.18, 0.155), PAINT + s["color"], 32)
     for i in range(8):
         a = i * pi / 4
-        m.curve("Rib", [(0.05 * cos(a), 0.05 * sin(a), -0.26), (0.155 * cos(a), 0.155 * sin(a), -0.33), (0.183 * cos(a), 0.183 * sin(a), -0.41), (0.155 * cos(a), 0.155 * sin(a), -0.49), (0.05 * cos(a), 0.05 * sin(a), -0.56)], 0.0045, BRASS)
+        m.curve(
+            "Rib",
+            [
+                (0.05 * cos(a), 0.05 * sin(a), -0.26),
+                (0.155 * cos(a), 0.155 * sin(a), -0.33),
+                (0.183 * cos(a), 0.183 * sin(a), -0.41),
+                (0.155 * cos(a), 0.155 * sin(a), -0.49),
+                (0.05 * cos(a), 0.05 * sin(a), -0.56),
+            ],
+            0.0045,
+            BRASS,
+        )
     m.cyl("Cap", (0, 0, -0.57), 0.06, 0.028, BRASS, 0.008)
     m.cyl("Tassel", (0, 0, -0.68), 0.017, 0.2, BRASS, 0.006, 14)
 
@@ -515,8 +898,19 @@ def plant_shelf(m, s):
 def wall_lamp(m, s):
     c = PAINT + s["color"]
     m.cyl("Mount", (0, 0, 0), 0.06, 0.03, c, 0.008).matrix_basis = _face(0, -0.012, 0)
-    m.curve("Arm", [(0, -0.02, 0), (0, -0.14, 0.14), (0, -0.27, 0.12), (0, -0.28, 0.04)], 0.014, c)
-    m.lathe("Shade", (0, -0.28, -0.1), [(0, 0.15), (0.03, 0.13), (0.1, 0.055), (0.15, 0.028)], c, 28)
+    m.curve(
+        "Arm",
+        [(0, -0.02, 0), (0, -0.14, 0.14), (0, -0.27, 0.12), (0, -0.28, 0.04)],
+        0.014,
+        c,
+    )
+    m.lathe(
+        "Shade",
+        (0, -0.28, -0.1),
+        [(0, 0.15), (0.03, 0.13), (0.1, 0.055), (0.15, 0.028)],
+        c,
+        28,
+    )
     m.ball("Bulb", (0, -0.28, -0.11), (0.06, 0.06, 0.05), "FFE9B8", 18)
 
 

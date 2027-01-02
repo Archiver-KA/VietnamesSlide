@@ -176,6 +176,16 @@ def layout(put):
         put("drain", x, -5.62)
 
 
+def foundation(surface):
+    """The solid diorama base under paving, lots and the alley corners."""
+    surface.box("Studio", (0, 0, -0.51), (110, 110, 0.12), "CADBD7", 0)
+    surface.box("Base", (0, -0.5, -0.263), (20, 15, 0.374), "CE9364", 0.094)
+    surface.box("Edge", (0, -0.5, -0.073), (20, 15, 0.12), "F5CF8F", 0.042)
+    surface.box("Lot slab", (-4.5, 5, 0.052), (11, 4, 0.196), "C6BAA2", 0.008)
+    for x in (2.5, 8.5):
+        surface.box("Corner asphalt", (x, 0.5, -0.04), (1, 1, 0.08), "495665", 0)
+
+
 def build(folder, plan, inventory):
     scene = setup()
     scene.name = "Easy Viet • Sài Gòn"
@@ -219,12 +229,7 @@ def build(folder, plan, inventory):
     markers = group("Sockets")
     blocks = group("Temporary facades")
     figures = group("Scale • Vy & Minh")
-    surface.box("Studio", (0, 0, -0.51), (110, 110, 0.12), "CADBD7", 0)
-    surface.box("Base", (0, -0.5, -0.263), (20, 15, 0.374), "CE9364", 0.094)
-    surface.box("Edge", (0, -0.5, -0.073), (20, 15, 0.12), "F5CF8F", 0.042)
-    surface.box("Lot slab", (-4.5, 5, 0.052), (11, 4, 0.196), "C6BAA2", 0.008)
-    for x in (2.5, 8.5):
-        surface.box("Corner asphalt", (x, 0.5, -0.04), (1, 1, 0.08), "495665", 0)
+    foundation(surface)
     records = []
 
     def put(key, x, y, yaw=0, z=None):

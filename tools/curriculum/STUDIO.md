@@ -15,6 +15,7 @@ python tools/curriculum/scene_plan.py --brief vy
 python tools/curriculum/scene_plan.py --brief cafe
 python tools/curriculum/scene_plan.py --brief EV.Street.bed
 python tools/curriculum/scene_plan.py --brief EV.Flora.me_1
+python tools/curriculum/scene_plan.py --brief EV.Sidewalk.cart_banh_mi
 ```
 
 Phiếu phiên cho biết diễn viên, vai, xưng hô, chiều cao tính bằng cm và vật trọng tâm. Danh sách giữ, cất, thêm so sánh **toàn bài** với bài trước trong lịch dựng. Cần lời thoại thì lọc `dialogue.csv` theo mã bài và phiên. Tránh đưa HTML nhúng ảnh, các tệp Blender hoặc toàn bộ giáo án vào ngữ cảnh.

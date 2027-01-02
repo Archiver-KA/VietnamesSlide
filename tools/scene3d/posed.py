@@ -58,7 +58,13 @@ def pointing(b, s):
 
 
 def carry(b, s, height=-0.5, width=0.05, depth=-0.52):
-    return Grip(arm(b, s, -width, depth, height), rz(-s * 0.5) @ ry(s * pi / 2) @ down(0.1), 0.35, 30, 0.35)
+    return Grip(
+        arm(b, s, -width, depth, height),
+        rz(-s * 0.5) @ ry(s * pi / 2) @ down(0.1),
+        0.35,
+        30,
+        0.35,
+    )
 
 
 def lap(b, s):
@@ -67,7 +73,16 @@ def lap(b, s):
 
 def hold_up(b, s):
     """One hand around a small upright object at chest height."""
-    return Grip(arm(b, s, 0.05, -0.62, -0.28), ry(s * pi / 2) @ down(-0.1), 0.95, 70, 0.95)
+    return Grip(
+        arm(b, s, 0.05, -0.62, -0.28), ry(s * pi / 2) @ down(-0.1), 0.95, 70, 0.95
+    )
+
+
+def pouring(b, s):
+    """Lift a kettle by its handle above a counter-top brewer."""
+    return Grip(
+        arm(b, s, 0.12, -0.6, 0.02), ry(s * pi / 2) @ down(-0.1), 0.95, 70, 0.95
+    )
 
 
 def lean(b, s):
@@ -90,6 +105,7 @@ POSES = {
     "carry": (carry, carry, 0.45, 0),
     "counter": (lean, lean, 0.45, 0),
     "serve": (hold_up, lean, 0.45, 0),
+    "pour": (pouring, lean, 0.7, -4),
     "lap": (lap, lap, 0.2, 0),
     "lap_talk": (open_palm, lap, 0.2, 2),
     "lap_wave": (raised, lap, 0.1, 0),
@@ -111,11 +127,14 @@ class Posed:
     seat: float = 0
     lift: float = 0
     drop: float = 0
+    head: float = 0
     sockets: dict = field(default_factory=dict)
 
     def world(self, at, yaw):
         """The instance transform and both wrist sockets in scene metres."""
-        place = Matrix.Translation(V(at) + V((0, 0, self.lift))) @ Matrix.Rotation(yaw, 4, "Z")
+        place = Matrix.Translation(V(at) + V((0, 0, self.lift))) @ Matrix.Rotation(
+            yaw, 4, "Z"
+        )
         return place, {s: place @ m for s, m in self.sockets.items()}
 
 
@@ -133,7 +152,19 @@ def settle(scene, group, rig, b, seat):
     return max(0, seat[2] - natural), natural
 
 
-def posed(scene, key, pose="stand", *, seat=None, grips=None, table=None, outfit=None, look=None, turn=None, name=None):
+def posed(
+    scene,
+    key,
+    pose="stand",
+    *,
+    seat=None,
+    grips=None,
+    table=None,
+    outfit=None,
+    look=None,
+    turn=None,
+    name=None,
+):
     """Build one baked person. `seat` is (width, depth, height) in metres."""
     b = catalog(outfit)[key]
     result = Posed(None, b)
@@ -141,7 +172,11 @@ def posed(scene, key, pose="stand", *, seat=None, grips=None, table=None, outfit
     def bake(group, rig, body):
         if seat:
             lift, natural = settle(scene, group, rig, body, seat)
-            result.lift, result.seat, result.drop = lift, natural + lift, body.drop * body.height
+            result.lift, result.seat, result.drop = (
+                lift,
+                natural + lift,
+                body.drop * body.height,
+            )
         offset = sit_offset(body) if seat else V()
         if pose == "tea":
             require(seat and table, "tea needs a chair and a table")
@@ -176,9 +211,22 @@ def posed(scene, key, pose="stand", *, seat=None, grips=None, table=None, outfit
                 o.data.shape_keys.key_blocks["Lap"].value = 1
                 o.data.shape_keys.key_blocks["Stride"].value = 0
         poles = {s: V((s * 1.3, 0.55, -1.1)) for s in SIDES}
-        perform(group, rig, body, "tea" if pose == "tea" else "rest", [p], 0, poles=poles, start=SMILE)
+        perform(
+            group,
+            rig,
+            body,
+            "tea" if pose == "tea" else "rest",
+            [p],
+            0,
+            poles=poles,
+            start=SMILE,
+        )
+        result.head = (1 - body.r + offset.z) * body.height
         for s, g in p.hands.items():
-            m = Matrix.Translation((g.wrist + offset) * body.height) @ g.rot.to_matrix().to_4x4()
+            m = (
+                Matrix.Translation((g.wrist + offset) * body.height)
+                @ g.rot.to_matrix().to_4x4()
+            )
             result.sockets[s] = m
         if p.props:
             result.sockets["cup"] = Matrix.Translation(p.props["Cup"][0] * body.height)
@@ -213,5 +261,3 @@ def place(scene, person, at, yaw=0):
     o.empty_display_size = 0.15
     scene.collection.objects.link(o)
     return o, sockets
-
-

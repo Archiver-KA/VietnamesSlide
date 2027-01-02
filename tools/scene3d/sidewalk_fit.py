@@ -27,7 +27,7 @@ def measure(only=None):
             continue
         rows = {}
 
-        def bake(group, rig, body):
+        def bake(group, rig, body, rows=rows):
             fabric_and_hair(group, body, walking=False)
             for chair, seat in seats().items():
                 body.drop = 0.0

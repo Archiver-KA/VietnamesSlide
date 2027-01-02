@@ -121,3 +121,7 @@ frontages and two scale views. Keep the lesson, app and release gates intact.
 Phase 18 uses ADR-025 to link a metric vegetation library at the six
 street sockets. Review both static shots before dressing the pavement.
 The offline catalogue leaves lesson content and application gates unchanged.
+
+Phases 19 to 22 use ADR-026 for sidewalk, vehicle and house libraries and the
+linked Saigon film set. Start from `tools/scene3d/WORLD.md`. The learning index
+only points at existing words, props and lessons; unmatched words stay pending.

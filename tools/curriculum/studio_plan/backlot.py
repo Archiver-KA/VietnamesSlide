@@ -6,6 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 SOURCE = ROOT / "assets/source/studio-v1"
+WORLD = ROOT / "assets/source/world-v1"
 REF = ROOT / "assets/reference"
 
 
@@ -108,16 +109,21 @@ def brief(plan, reports, query):
     """Return just one production task for a person, asset, set or lesson session."""
     uid, sep, sid = query.partition("/")
     if not sep:
-        if uid.startswith(("EV.Street.", "EV.Flora.")):
-            _, family, key = uid.split(".", 2)
-            family = family.lower()
-            inventory = read(REF / f"{family}-v1/inventory.json")
+        for family, rule in read(WORLD / "manifest.json").items():
+            if not uid.startswith(rule["namespace"]):
+                continue
+            key = uid.removeprefix(rule["namespace"])
+            library = REF / rule["library"]
+            inventory = read(library.with_name("inventory.json"))
             if key not in inventory:
                 raise ValueError(f"Unknown {family} asset: {uid}")
             return {
                 **inventory[key],
-                "library": f"assets/reference/{family}-v1/{family}-library.blend",
+                "library": library.relative_to(ROOT).as_posix(),
                 "unit": "m",
+                "learning": read(REF / "world-v1/index.json")[f"{family}.{key}"][
+                    "learning"
+                ],
             }
         if uid in plan["parts"]:
             return plan["parts"][uid]

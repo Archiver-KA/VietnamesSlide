@@ -14,11 +14,8 @@ from studio import link, rgb
 
 REFERENCE = SOURCE.parent / "reference"
 FAMILIES = {
-    "street": ("street-v1", "street-library.blend"),
-    "flora": ("flora-v1", "flora-library.blend"),
-    "sidewalk": ("sidewalk-v1", "sidewalk-library.blend"),
-    "vehicle": ("vehicle-v1", "vehicle-library.blend"),
-    "house": ("house-v1", "house-library.blend"),
+    family: tuple(rule["library"].split("/"))
+    for family, rule in read(WORLD / "manifest.json").items()
 }
 LAYERS = ("shell", "inside", "front")
 

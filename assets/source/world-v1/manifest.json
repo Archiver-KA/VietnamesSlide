@@ -1,0 +1,7 @@
+{
+  "street": {"name":"Hạ tầng đường phố","category":"environment","namespace":"EV.Street.","library":"street-v1/street-library.blend","sources":["saigon.json"]},
+  "flora": {"name":"Cây Việt Nam","category":"vegetation","namespace":"EV.Flora.","library":"flora-v1/flora-library.blend","sources":["flora.json"]},
+  "sidewalk": {"name":"Đời sống vỉa hè","category":"sidewalk","namespace":"EV.Sidewalk.","library":"sidewalk-v1/sidewalk-library.blend","sources":["furniture/chairs.json","furniture/tables.json","vehicles/carts.json","props/street-food.json"]},
+  "vehicle": {"name":"Phương tiện","category":"vehicle","namespace":"EV.Vehicle.","library":"vehicle-v1/vehicle-library.blend","sources":["vehicles/motor.json"]},
+  "house": {"name":"Nhà phố","category":"architecture","namespace":"EV.House.","library":"house-v1/house-library.blend","sources":["architecture/townhouse.json","architecture/interiors.json"]}
+}

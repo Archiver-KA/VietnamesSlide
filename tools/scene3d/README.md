@@ -1,5 +1,7 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Giai đoạn 19 đến 22 · Easy Viet World](WORLD.md) có vỉa hè, nhà phố, phương tiện và phim trường Sài Gòn với 10 góc quay.
+
 [Giai đoạn 18 · Cây Việt Nam](FLORA.md) có 33 mẫu và hai góc máy so sánh trước và sau khi trồng.
 
 [Giai đoạn 17 · Góc phố Sài Gòn](STREET.md) có 35 module, ba ô mặt tiền thay được và sáu mốc gắn cây.

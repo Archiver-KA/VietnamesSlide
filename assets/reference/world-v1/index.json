@@ -1,0 +1,6881 @@
+{
+ "street.road": {
+  "nameVi": "Làn đường 5 × 3 m",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.road",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   5000,
+   3000,
+   110
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.alley": {
+  "nameVi": "Lòng hẻm 5 × 7 m",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.alley",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   5000,
+   7000,
+   110
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.concrete": {
+  "nameVi": "Đường bê tông",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.concrete",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   2000,
+   2000,
+   110
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.paver": {
+  "nameVi": "Vỉa hè đất nung",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.paver",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   1000,
+   1000,
+   180
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.sand": {
+  "nameVi": "Vỉa hè màu cát",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.sand",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   1000,
+   1000,
+   180
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.corner_l": {
+  "nameVi": "Bó vỉa cong trái",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.corner_l",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   999,
+   999,
+   180
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.corner_r": {
+  "nameVi": "Bó vỉa cong phải",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.corner_r",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   999,
+   999,
+   180
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.kerb": {
+  "nameVi": "Bó vỉa thẳng",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.kerb",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   996,
+   162,
+   150
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.ramp": {
+  "nameVi": "Dốc lên hè",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.ramp",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   1000,
+   1000,
+   189
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.step": {
+  "nameVi": "Bậc thềm",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.step",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   1650,
+   405,
+   146
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_bac_them_bc6507bd"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_ha_l4_cham_heritage"
+   ],
+   "pendingWords": []
+  }
+ },
+ "street.drain": {
+  "nameVi": "Song thoát nước",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.drain",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   720,
+   350,
+   24
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.cover": {
+  "nameVi": "Nắp cống",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.cover",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   736,
+   736,
+   28
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.crossing": {
+  "nameVi": "Vạch qua đường",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.crossing",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   2120,
+   5120,
+   6
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_vach_qua_duong_13532235"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l2_direction"
+   ],
+   "pendingWords": []
+  }
+ },
+ "street.divider": {
+  "nameVi": "Vạch phân làn",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.divider",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   1360,
+   120,
+   6
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.stop": {
+  "nameVi": "Vạch dừng",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.stop",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   220,
+   2640,
+   6
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.edge": {
+  "nameVi": "Vạch mép đường",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.edge",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   1000,
+   82,
+   6
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.pole": {
+  "nameVi": "Cột điện",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.pole",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   372,
+   1230,
+   6251
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.span": {
+  "nameVi": "Nhịp dây 10 m",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.span",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   10006,
+   1008,
+   1928
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.lamp": {
+  "nameVi": "Đèn đường",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.lamp",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   440,
+   1945,
+   5055
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.alley_sign": {
+  "nameVi": "Biển hẻm",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.alley_sign",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   1420,
+   179,
+   2800
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.street_sign": {
+  "nameVi": "Biển tên đường",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.street_sign",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   1420,
+   179,
+   2800
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.number": {
+  "nameVi": "Biển số nhà",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.number",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   360,
+   38,
+   220
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.pedestrian": {
+  "nameVi": "Biển qua đường",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.pedestrian",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   720,
+   189,
+   2880
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.bin": {
+  "nameVi": "Thùng rác",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.bin",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   598,
+   598,
+   983
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.hydrant": {
+  "nameVi": "Trụ cứu hỏa",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.hydrant",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   520,
+   360,
+   892
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.box": {
+  "nameVi": "Tủ điện",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.box",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   880,
+   510,
+   1440
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.bed": {
+  "nameVi": "Bồn cây",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.bed",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   1320,
+   940,
+   647
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.post": {
+  "nameVi": "Trụ phản quang",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.post",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   250,
+   250,
+   740
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.fence": {
+  "nameVi": "Hàng rào",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.fence",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   1510,
+   130,
+   1025
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.bench": {
+  "nameVi": "Ghế chờ",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.bench",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   1650,
+   588,
+   925
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.bike": {
+  "nameVi": "Giá để xe",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.bike",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   1196,
+   659,
+   638
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.tactile": {
+  "nameVi": "Gạch dẫn hướng",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.tactile",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   1000,
+   1000,
+   173
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.dots": {
+  "nameVi": "Gạch cảnh báo",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.dots",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   1000,
+   1000,
+   174
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.cone": {
+  "nameVi": "Cọc tiêu",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.cone",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   425,
+   425,
+   638
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "street.bus": {
+  "nameVi": "Biển xe buýt",
+  "category": "environment",
+  "group": "Hạ tầng đường phố",
+  "country": "VN",
+  "collection": "EV.Street.bus",
+  "library": "assets/reference/street-v1/street-library.blend",
+  "source": "assets/source/world-v1/saigon.json",
+  "dimensionsMm": [
+   800,
+   224,
+   2980
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.me_1": {
+  "nameVi": "Cây me · Tán gọn",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.me_1",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   2389,
+   2389,
+   3300
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.me_2": {
+  "nameVi": "Cây me · Tán xòe",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.me_2",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   5017,
+   5120,
+   5800
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.me_3": {
+  "nameVi": "Cây me · Trĩu quả",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.me_3",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   3488,
+   3467,
+   4400
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.bang_1": {
+  "nameVi": "Cây bàng · Lá non",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.bang_1",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   2800,
+   2592,
+   3350
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.bang_2": {
+  "nameVi": "Cây bàng · Bóng mát",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.bang_2",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   5004,
+   4823,
+   5200
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.bang_3": {
+  "nameVi": "Cây bàng · Mùa thay lá",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.bang_3",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   4233,
+   3915,
+   4600
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.phuong_1": {
+  "nameVi": "Cây phượng · Đầu hè",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.phuong_1",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   3377,
+   3271,
+   3850
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.phuong_2": {
+  "nameVi": "Cây phượng · Nở rộ",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.phuong_2",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   4645,
+   4647,
+   4700
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.phuong_3": {
+  "nameVi": "Cây phượng · Tán xanh",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.phuong_3",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   6200,
+   6075,
+   5900
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.sua_1": {
+  "nameVi": "Cây hoa sữa · Cây non",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.sua_1",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   1516,
+   1636,
+   3300
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.sua_2": {
+  "nameVi": "Cây hoa sữa · Chớm hoa",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.sua_2",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   2594,
+   2799,
+   4850
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.sua_3": {
+  "nameVi": "Cây hoa sữa · Đang mùa hoa",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.sua_3",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   3246,
+   3502,
+   5350
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.giay_1": {
+  "nameVi": "Hoa giấy · Hồng sen",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.giay_1",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   1523,
+   1579,
+   1580
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.giay_2": {
+  "nameVi": "Hoa giấy · Cam san hô",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.giay_2",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   1298,
+   1354,
+   1220
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.giay_3": {
+  "nameVi": "Hoa giấy · Trắng hồng",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.giay_3",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   1726,
+   1767,
+   2150
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.chuoi_1": {
+  "nameVi": "Cây chuối · Cây con",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.chuoi_1",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   2148,
+   1945,
+   1620
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.chuoi_2": {
+  "nameVi": "Cây chuối · Trổ buồng",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.chuoi_2",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   3539,
+   3360,
+   3120
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.chuoi_3": {
+  "nameVi": "Cây chuối · Bụi chuối",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.chuoi_3",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   4305,
+   4173,
+   3540
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.dua_1": {
+  "nameVi": "Cây dừa · Dừa xiêm",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.dua_1",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   3198,
+   3033,
+   3840
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.dua_2": {
+  "nameVi": "Cây dừa · Thân nghiêng",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.dua_2",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   4667,
+   4667,
+   6480
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.dua_3": {
+  "nameVi": "Cây dừa · Dừa cao",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.dua_3",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   5237,
+   5091,
+   7850
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.tre_1": {
+  "nameVi": "Khóm tre · Tre trúc",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.tre_1",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   1370,
+   1192,
+   2780
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.tre_2": {
+  "nameVi": "Khóm tre · Tre xanh",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.tre_2",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   2599,
+   2461,
+   4380
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.tre_3": {
+  "nameVi": "Khóm tre · Lũy tre",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.tre_3",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   3725,
+   3573,
+   5560
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.trau_ba_1": {
+  "nameVi": "Trầu bà · Xanh ngọc",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.trau_ba_1",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   735,
+   662,
+   470
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.trau_ba_2": {
+  "nameVi": "Trầu bà · Vàng chanh",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.trau_ba_2",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   1035,
+   956,
+   670
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.trau_ba_3": {
+  "nameVi": "Trầu bà · Bụi rậm",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.trau_ba_3",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   1393,
+   1299,
+   840
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": []
+  }
+ },
+ "flora.mai_1": {
+  "nameVi": "Mai vàng · Hé nụ",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.mai_1",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   1214,
+   1129,
+   1420
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_mai_vang_5512318b"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_cul_l1_tet_holiday"
+   ],
+   "pendingWords": []
+  }
+ },
+ "flora.mai_2": {
+  "nameVi": "Mai vàng · Khai xuân",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.mai_2",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   2146,
+   1899,
+   1950
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_mai_vang_5512318b"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_cul_l1_tet_holiday"
+   ],
+   "pendingWords": []
+  }
+ },
+ "flora.mai_3": {
+  "nameVi": "Mai vàng · Lộc mới",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.mai_3",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   2490,
+   2223,
+   2480
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_mai_vang_5512318b"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_cul_l1_tet_holiday"
+   ],
+   "pendingWords": []
+  }
+ },
+ "flora.dao_1": {
+  "nameVi": "Hoa đào · Đào phai",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.dao_1",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   1421,
+   1317,
+   1480
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_hoa_dao_0ddb7b5d"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_cul_l1_tet_holiday"
+   ],
+   "pendingWords": []
+  }
+ },
+ "flora.dao_2": {
+  "nameVi": "Hoa đào · Đào bích",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.dao_2",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   1701,
+   1515,
+   1900
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_hoa_dao_0ddb7b5d"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_cul_l1_tet_holiday"
+   ],
+   "pendingWords": []
+  }
+ },
+ "flora.dao_3": {
+  "nameVi": "Hoa đào · Đào thế",
+  "category": "vegetation",
+  "group": "Cây Việt Nam",
+  "country": "VN",
+  "collection": "EV.Flora.dao_3",
+  "library": "assets/reference/flora-v1/flora-library.blend",
+  "source": "assets/source/world-v1/flora.json",
+  "dimensionsMm": [
+   2539,
+   2272,
+   2250
+  ],
+  "components": [],
+  "interactions": [],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_hoa_dao_0ddb7b5d"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_cul_l1_tet_holiday"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.stool_red": {
+  "nameVi": "Ghế đẩu nhựa đỏ",
+  "category": "sidewalk",
+  "group": "Bàn ghế",
+  "country": "VN",
+  "collection": "EV.Sidewalk.stool_red",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/furniture/chairs.json",
+  "dimensionsMm": [
+   414,
+   374,
+   271
+  ],
+  "components": [
+   "seat",
+   "legs",
+   "grip_slot"
+  ],
+  "interactions": [
+   "sit",
+   "stack",
+   "move"
+  ],
+  "anchors": [
+   "seat"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ghe_chair"
+   ],
+   "propIds": [
+    "prop_chair"
+   ],
+   "lessonIds": [
+    "node_biz_l2_tech_meeting",
+    "node_boss_a1_checkpoint",
+    "node_cul_l3_folk_songs",
+    "node_cul_l4_kieu_literature",
+    "node_hn_l2_order_pho",
+    "node_pre_alphabet_tones",
+    "node_pre_spelling_telex",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.stool_blue": {
+  "nameVi": "Ghế đẩu nhựa xanh",
+  "category": "sidewalk",
+  "group": "Bàn ghế",
+  "country": "VN",
+  "collection": "EV.Sidewalk.stool_blue",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/furniture/chairs.json",
+  "dimensionsMm": [
+   414,
+   374,
+   271
+  ],
+  "components": [
+   "seat",
+   "legs",
+   "grip_slot"
+  ],
+  "interactions": [
+   "sit",
+   "stack",
+   "move"
+  ],
+  "anchors": [
+   "seat"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ghe_chair"
+   ],
+   "propIds": [
+    "prop_chair"
+   ],
+   "lessonIds": [
+    "node_biz_l2_tech_meeting",
+    "node_boss_a1_checkpoint",
+    "node_cul_l3_folk_songs",
+    "node_cul_l4_kieu_literature",
+    "node_hn_l2_order_pho",
+    "node_pre_alphabet_tones",
+    "node_pre_spelling_telex",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.stool_tall": {
+  "nameVi": "Ghế đẩu nhựa cao",
+  "category": "sidewalk",
+  "group": "Bàn ghế",
+  "country": "VN",
+  "collection": "EV.Sidewalk.stool_tall",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/furniture/chairs.json",
+  "dimensionsMm": [
+   415,
+   375,
+   361
+  ],
+  "components": [
+   "seat",
+   "legs",
+   "grip_slot"
+  ],
+  "interactions": [
+   "sit",
+   "stack",
+   "move"
+  ],
+  "anchors": [
+   "seat"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ghe_chair"
+   ],
+   "propIds": [
+    "prop_chair"
+   ],
+   "lessonIds": [
+    "node_biz_l2_tech_meeting",
+    "node_boss_a1_checkpoint",
+    "node_cul_l3_folk_songs",
+    "node_cul_l4_kieu_literature",
+    "node_hn_l2_order_pho",
+    "node_pre_alphabet_tones",
+    "node_pre_spelling_telex",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.chair_red": {
+  "nameVi": "Ghế nhựa có tựa đỏ",
+  "category": "sidewalk",
+  "group": "Bàn ghế",
+  "country": "VN",
+  "collection": "EV.Sidewalk.chair_red",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/furniture/chairs.json",
+  "dimensionsMm": [
+   464,
+   440,
+   640
+  ],
+  "components": [
+   "seat",
+   "legs",
+   "back"
+  ],
+  "interactions": [
+   "sit",
+   "stack",
+   "move"
+  ],
+  "anchors": [
+   "seat"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ghe_chair"
+   ],
+   "propIds": [
+    "prop_chair"
+   ],
+   "lessonIds": [
+    "node_biz_l2_tech_meeting",
+    "node_boss_a1_checkpoint",
+    "node_cul_l3_folk_songs",
+    "node_cul_l4_kieu_literature",
+    "node_hn_l2_order_pho",
+    "node_pre_alphabet_tones",
+    "node_pre_spelling_telex",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.chair_green": {
+  "nameVi": "Ghế nhựa có tựa xanh lá",
+  "category": "sidewalk",
+  "group": "Bàn ghế",
+  "country": "VN",
+  "collection": "EV.Sidewalk.chair_green",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/furniture/chairs.json",
+  "dimensionsMm": [
+   464,
+   440,
+   640
+  ],
+  "components": [
+   "seat",
+   "legs",
+   "back"
+  ],
+  "interactions": [
+   "sit",
+   "stack",
+   "move"
+  ],
+  "anchors": [
+   "seat"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ghe_chair"
+   ],
+   "propIds": [
+    "prop_chair"
+   ],
+   "lessonIds": [
+    "node_biz_l2_tech_meeting",
+    "node_boss_a1_checkpoint",
+    "node_cul_l3_folk_songs",
+    "node_cul_l4_kieu_literature",
+    "node_hn_l2_order_pho",
+    "node_pre_alphabet_tones",
+    "node_pre_spelling_telex",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.stool_wood": {
+  "nameVi": "Ghế gỗ nhỏ",
+  "category": "sidewalk",
+  "group": "Bàn ghế",
+  "country": "VN",
+  "collection": "EV.Sidewalk.stool_wood",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/furniture/chairs.json",
+  "dimensionsMm": [
+   400,
+   332,
+   250
+  ],
+  "components": [
+   "seat",
+   "legs",
+   "rail"
+  ],
+  "interactions": [
+   "sit",
+   "move"
+  ],
+  "anchors": [
+   "seat"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ghe_chair"
+   ],
+   "propIds": [
+    "prop_chair"
+   ],
+   "lessonIds": [
+    "node_biz_l2_tech_meeting",
+    "node_boss_a1_checkpoint",
+    "node_cul_l3_folk_songs",
+    "node_cul_l4_kieu_literature",
+    "node_hn_l2_order_pho",
+    "node_pre_alphabet_tones",
+    "node_pre_spelling_telex",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.chair_wood": {
+  "nameVi": "Ghế gỗ cà phê cóc",
+  "category": "sidewalk",
+  "group": "Bàn ghế",
+  "country": "VN",
+  "collection": "EV.Sidewalk.chair_wood",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/furniture/chairs.json",
+  "dimensionsMm": [
+   450,
+   430,
+   660
+  ],
+  "components": [
+   "seat",
+   "legs",
+   "back"
+  ],
+  "interactions": [
+   "sit",
+   "move"
+  ],
+  "anchors": [
+   "seat"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ghe_chair"
+   ],
+   "propIds": [
+    "prop_chair"
+   ],
+   "lessonIds": [
+    "node_biz_l2_tech_meeting",
+    "node_boss_a1_checkpoint",
+    "node_cul_l3_folk_songs",
+    "node_cul_l4_kieu_literature",
+    "node_hn_l2_order_pho",
+    "node_pre_alphabet_tones",
+    "node_pre_spelling_telex",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.lounger": {
+  "nameVi": "Ghế xếp vải bạt",
+  "category": "sidewalk",
+  "group": "Bàn ghế",
+  "country": "VN",
+  "collection": "EV.Sidewalk.lounger",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/furniture/chairs.json",
+  "dimensionsMm": [
+   496,
+   608,
+   790
+  ],
+  "components": [
+   "canvas",
+   "frame",
+   "hinge"
+  ],
+  "interactions": [
+   "sit",
+   "fold"
+  ],
+  "anchors": [
+   "seat"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ghe_chair"
+   ],
+   "propIds": [
+    "prop_chair"
+   ],
+   "lessonIds": [
+    "node_biz_l2_tech_meeting",
+    "node_boss_a1_checkpoint",
+    "node_cul_l3_folk_songs",
+    "node_cul_l4_kieu_literature",
+    "node_hn_l2_order_pho",
+    "node_pre_alphabet_tones",
+    "node_pre_spelling_telex",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.bench_wood": {
+  "nameVi": "Băng ghế gỗ dài",
+  "category": "sidewalk",
+  "group": "Bàn ghế",
+  "country": "VN",
+  "collection": "EV.Sidewalk.bench_wood",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/furniture/chairs.json",
+  "dimensionsMm": [
+   1200,
+   312,
+   330
+  ],
+  "components": [
+   "seat",
+   "legs"
+  ],
+  "interactions": [
+   "sit",
+   "move"
+  ],
+  "anchors": [
+   "seat",
+   "seat2"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ghe_chair"
+   ],
+   "propIds": [
+    "prop_chair"
+   ],
+   "lessonIds": [
+    "node_biz_l2_tech_meeting",
+    "node_boss_a1_checkpoint",
+    "node_cul_l3_folk_songs",
+    "node_cul_l4_kieu_literature",
+    "node_hn_l2_order_pho",
+    "node_pre_alphabet_tones",
+    "node_pre_spelling_telex",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.table_red": {
+  "nameVi": "Bàn nhựa thấp đỏ",
+  "category": "sidewalk",
+  "group": "Bàn ghế",
+  "country": "VN",
+  "collection": "EV.Sidewalk.table_red",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/furniture/tables.json",
+  "dimensionsMm": [
+   740,
+   620,
+   561
+  ],
+  "components": [
+   "top",
+   "legs"
+  ],
+  "interactions": [
+   "place",
+   "move"
+  ],
+  "anchors": [
+   "surface"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ban_table"
+   ],
+   "propIds": [
+    "prop_table"
+   ],
+   "lessonIds": [
+    "node_biz_l3_negotiation",
+    "node_boss_a1_checkpoint",
+    "node_ha_l2_food_caolau",
+    "node_ha_l3_lantern_making",
+    "node_hn_l2_order_pho",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee",
+    "node_sg_l3_phin_brew"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.table_blue": {
+  "nameVi": "Bàn nhựa thấp xanh",
+  "category": "sidewalk",
+  "group": "Bàn ghế",
+  "country": "VN",
+  "collection": "EV.Sidewalk.table_blue",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/furniture/tables.json",
+  "dimensionsMm": [
+   740,
+   620,
+   561
+  ],
+  "components": [
+   "top",
+   "legs"
+  ],
+  "interactions": [
+   "place",
+   "move"
+  ],
+  "anchors": [
+   "surface"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ban_table"
+   ],
+   "propIds": [
+    "prop_table"
+   ],
+   "lessonIds": [
+    "node_biz_l3_negotiation",
+    "node_boss_a1_checkpoint",
+    "node_ha_l2_food_caolau",
+    "node_ha_l3_lantern_making",
+    "node_hn_l2_order_pho",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee",
+    "node_sg_l3_phin_brew"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.table_inox": {
+  "nameVi": "Bàn inox gấp",
+  "category": "sidewalk",
+  "group": "Bàn ghế",
+  "country": "VN",
+  "collection": "EV.Sidewalk.table_inox",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/furniture/tables.json",
+  "dimensionsMm": [
+   1000,
+   634,
+   620
+  ],
+  "components": [
+   "top",
+   "cross_legs",
+   "hinge"
+  ],
+  "interactions": [
+   "place",
+   "fold",
+   "wipe"
+  ],
+  "anchors": [
+   "surface"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ban_table"
+   ],
+   "propIds": [
+    "prop_table"
+   ],
+   "lessonIds": [
+    "node_biz_l3_negotiation",
+    "node_boss_a1_checkpoint",
+    "node_ha_l2_food_caolau",
+    "node_ha_l3_lantern_making",
+    "node_hn_l2_order_pho",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee",
+    "node_sg_l3_phin_brew"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.table_coc": {
+  "nameVi": "Bàn cà phê cóc",
+  "category": "sidewalk",
+  "group": "Bàn ghế",
+  "country": "VN",
+  "collection": "EV.Sidewalk.table_coc",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/furniture/tables.json",
+  "dimensionsMm": [
+   740,
+   572,
+   540
+  ],
+  "components": [
+   "top",
+   "legs",
+   "rail"
+  ],
+  "interactions": [
+   "place",
+   "move"
+  ],
+  "anchors": [
+   "surface"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ban_table"
+   ],
+   "propIds": [
+    "prop_table"
+   ],
+   "lessonIds": [
+    "node_biz_l3_negotiation",
+    "node_boss_a1_checkpoint",
+    "node_ha_l2_food_caolau",
+    "node_ha_l3_lantern_making",
+    "node_hn_l2_order_pho",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee",
+    "node_sg_l3_phin_brew"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.table_round": {
+  "nameVi": "Bàn tròn inox",
+  "category": "sidewalk",
+  "group": "Bàn ghế",
+  "country": "VN",
+  "collection": "EV.Sidewalk.table_round",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/furniture/tables.json",
+  "dimensionsMm": [
+   794,
+   794,
+   620
+  ],
+  "components": [
+   "top",
+   "cross_legs"
+  ],
+  "interactions": [
+   "place",
+   "fold",
+   "wipe"
+  ],
+  "anchors": [
+   "surface"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ban_table"
+   ],
+   "propIds": [
+    "prop_table"
+   ],
+   "lessonIds": [
+    "node_biz_l3_negotiation",
+    "node_boss_a1_checkpoint",
+    "node_ha_l2_food_caolau",
+    "node_ha_l3_lantern_making",
+    "node_hn_l2_order_pho",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee",
+    "node_sg_l3_phin_brew"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.cart_banh_mi": {
+  "nameVi": "Xe bánh mì",
+  "category": "sidewalk",
+  "group": "Xe bán hàng",
+  "country": "VN",
+  "collection": "EV.Sidewalk.cart_banh_mi",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/vehicles/carts.json",
+  "dimensionsMm": [
+   1730,
+   1083,
+   2060
+  ],
+  "components": [
+   "body",
+   "glass_case",
+   "roof",
+   "sign",
+   "wheels",
+   "handle",
+   "bread"
+  ],
+  "interactions": [
+   "open",
+   "take",
+   "buy",
+   "push"
+  ],
+  "anchors": [
+   "counter",
+   "customer",
+   "grip",
+   "handle",
+   "vendor"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_banh_mi_bread"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": [
+    "xe bánh mì"
+   ]
+  }
+ },
+ "sidewalk.cart_ca_phe": {
+  "nameVi": "Xe cà phê",
+  "category": "sidewalk",
+  "group": "Xe bán hàng",
+  "country": "VN",
+  "collection": "EV.Sidewalk.cart_ca_phe",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/vehicles/carts.json",
+  "dimensionsMm": [
+   2017,
+   1063,
+   2060
+  ],
+  "components": [
+   "body",
+   "counter",
+   "roof",
+   "sign",
+   "wheels",
+   "handle",
+   "phin",
+   "glasses"
+  ],
+  "interactions": [
+   "brew",
+   "pour",
+   "buy",
+   "push"
+  ],
+  "anchors": [
+   "counter",
+   "customer",
+   "grip",
+   "grip_left",
+   "grip_right",
+   "handle",
+   "spout",
+   "vendor"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ca_phe_coffee"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.cart_nuoc_mia": {
+  "nameVi": "Xe nước mía",
+  "category": "sidewalk",
+  "group": "Xe bán hàng",
+  "country": "VN",
+  "collection": "EV.Sidewalk.cart_nuoc_mia",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/vehicles/carts.json",
+  "dimensionsMm": [
+   2508,
+   2066,
+   2360
+  ],
+  "components": [
+   "body",
+   "press",
+   "flywheel",
+   "canes",
+   "glasses",
+   "wheels",
+   "sign"
+  ],
+  "interactions": [
+   "press",
+   "pour",
+   "buy",
+   "push"
+  ],
+  "anchors": [
+   "counter",
+   "crank",
+   "customer",
+   "handle",
+   "vendor"
+  ],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "nước mía"
+   ]
+  }
+ },
+ "sidewalk.cart_hu_tieu": {
+  "nameVi": "Xe hủ tiếu",
+  "category": "sidewalk",
+  "group": "Xe bán hàng",
+  "country": "VN",
+  "collection": "EV.Sidewalk.cart_hu_tieu",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/vehicles/carts.json",
+  "dimensionsMm": [
+   1930,
+   1103,
+   2040
+  ],
+  "components": [
+   "body",
+   "stockpot",
+   "glass_case",
+   "roof",
+   "sign",
+   "wheels",
+   "bowls"
+  ],
+  "interactions": [
+   "ladle",
+   "serve",
+   "buy",
+   "push"
+  ],
+  "anchors": [
+   "counter",
+   "customer",
+   "grip",
+   "grip_left",
+   "grip_right",
+   "handle",
+   "surface",
+   "vendor"
+  ],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "hủ tiếu"
+   ]
+  }
+ },
+ "sidewalk.cart_trai_cay": {
+  "nameVi": "Xe trái cây",
+  "category": "sidewalk",
+  "group": "Xe bán hàng",
+  "country": "VN",
+  "collection": "EV.Sidewalk.cart_trai_cay",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/vehicles/carts.json",
+  "dimensionsMm": [
+   2342,
+   2164,
+   2360
+  ],
+  "components": [
+   "body",
+   "ice_tray",
+   "fruit",
+   "parasol",
+   "wheels",
+   "sign"
+  ],
+  "interactions": [
+   "take",
+   "cut",
+   "weigh",
+   "buy",
+   "push"
+  ],
+  "anchors": [
+   "counter",
+   "customer",
+   "grip",
+   "handle",
+   "vendor"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_trai_cay_0aab6269"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_mt_l1_floating_market"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.ganh": {
+  "nameVi": "Gánh hàng rong",
+  "category": "sidewalk",
+  "group": "Xe bán hàng",
+  "country": "VN",
+  "collection": "EV.Sidewalk.ganh",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/vehicles/carts.json",
+  "dimensionsMm": [
+   1549,
+   577,
+   897
+  ],
+  "components": [
+   "shoulder_pole",
+   "frames",
+   "baskets",
+   "fruit",
+   "non_la"
+  ],
+  "interactions": [
+   "lift",
+   "carry",
+   "place",
+   "buy"
+  ],
+  "anchors": [
+   "basket_left",
+   "basket_right",
+   "grip",
+   "head",
+   "shoulder"
+  ],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [
+    "prop_basket"
+   ],
+   "lessonIds": [
+    "node_hn_l3_local_market",
+    "node_sp_l2_sapa_highland",
+    "node_tn_l4_coffee_farm"
+   ],
+   "pendingWords": [
+    "gánh hàng",
+    "gánh hàng rong"
+   ]
+  }
+ },
+ "sidewalk.coffee_glass": {
+  "nameVi": "Ly cà phê sữa đá",
+  "category": "sidewalk",
+  "group": "Đồ uống",
+  "country": "VN",
+  "collection": "EV.Sidewalk.coffee_glass",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   78,
+   78,
+   176
+  ],
+  "components": [
+   "glass",
+   "milk_layer",
+   "coffee_layer",
+   "ice",
+   "straw"
+  ],
+  "interactions": [
+   "hold",
+   "stir",
+   "drink"
+  ],
+  "anchors": [
+   "grip"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ca_phe_coffee",
+    "voc_caphe_suada"
+   ],
+   "propIds": [
+    "prop_caphe_suada",
+    "prop_ice"
+   ],
+   "lessonIds": [
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.phin": {
+  "nameVi": "Phin cà phê trên ly",
+  "category": "sidewalk",
+  "group": "Đồ uống",
+  "country": "VN",
+  "collection": "EV.Sidewalk.phin",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   98,
+   98,
+   176
+  ],
+  "components": [
+   "lid",
+   "chamber",
+   "plate",
+   "glass",
+   "milk_layer"
+  ],
+  "interactions": [
+   "open",
+   "pour",
+   "wait"
+  ],
+  "anchors": [
+   "grip"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_phin_6c190e5e"
+   ],
+   "propIds": [
+    "prop_phin_filter"
+   ],
+   "lessonIds": [
+    "node_sg_l3_phin_brew"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.tea_glass": {
+  "nameVi": "Ly trà đá",
+  "category": "sidewalk",
+  "group": "Đồ uống",
+  "country": "VN",
+  "collection": "EV.Sidewalk.tea_glass",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   72,
+   72,
+   110
+  ],
+  "components": [
+   "glass",
+   "tea",
+   "ice"
+  ],
+  "interactions": [
+   "hold",
+   "drink"
+  ],
+  "anchors": [
+   "grip"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_tra_da_iced_tea",
+    "voc_tra_tea"
+   ],
+   "propIds": [
+    "prop_ice"
+   ],
+   "lessonIds": [
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.teapot": {
+  "nameVi": "Bình trà",
+  "category": "sidewalk",
+  "group": "Đồ uống",
+  "country": "VN",
+  "collection": "EV.Sidewalk.teapot",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   236,
+   180,
+   218
+  ],
+  "components": [
+   "body",
+   "lid",
+   "spout",
+   "handle"
+  ],
+  "interactions": [
+   "hold",
+   "pour",
+   "open"
+  ],
+  "anchors": [
+   "grip",
+   "spout"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_tra_tea"
+   ],
+   "propIds": [
+    "prop_kettle"
+   ],
+   "lessonIds": [
+    "node_sg_l2_order_coffee",
+    "node_sg_l3_phin_brew"
+   ],
+   "pendingWords": [
+    "bình trà"
+   ]
+  }
+ },
+ "sidewalk.tea_jug": {
+  "nameVi": "Ca trà đá",
+  "category": "sidewalk",
+  "group": "Đồ uống",
+  "country": "VN",
+  "collection": "EV.Sidewalk.tea_jug",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   223,
+   152,
+   213
+  ],
+  "components": [
+   "jug",
+   "tea",
+   "lid",
+   "handle"
+  ],
+  "interactions": [
+   "hold",
+   "pour"
+  ],
+  "anchors": [
+   "grip"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_tra_da_iced_tea"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.condensed_milk": {
+  "nameVi": "Lon sữa đặc",
+  "category": "sidewalk",
+  "group": "Đồ uống",
+  "country": "VN",
+  "collection": "EV.Sidewalk.condensed_milk",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   81,
+   77,
+   131
+  ],
+  "components": [
+   "can",
+   "label",
+   "spoon"
+  ],
+  "interactions": [
+   "open",
+   "pour"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_sua_dac_condensed_milk",
+    "voc_sua_milk"
+   ],
+   "propIds": [
+    "prop_condensed_milk"
+   ],
+   "lessonIds": [
+    "node_sg_l2_order_coffee",
+    "node_sg_l3_phin_brew"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.water_jug": {
+  "nameVi": "Bình nước 20 lít",
+  "category": "sidewalk",
+  "group": "Đồ uống",
+  "country": "VN",
+  "collection": "EV.Sidewalk.water_jug",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   315,
+   343,
+   965
+  ],
+  "components": [
+   "bottle",
+   "stand",
+   "tap"
+  ],
+  "interactions": [
+   "pour",
+   "replace"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nuoc_water"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.banh_mi": {
+  "nameVi": "Ổ bánh mì kẹp",
+  "category": "sidewalk",
+  "group": "Món ăn",
+  "country": "VN",
+  "collection": "EV.Sidewalk.banh_mi",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   248,
+   96,
+   86
+  ],
+  "components": [
+   "bread",
+   "filling",
+   "paper"
+  ],
+  "interactions": [
+   "take",
+   "give",
+   "eat"
+  ],
+  "anchors": [
+   "grip"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_banh_mi_bread"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.bread_basket": {
+  "nameVi": "Giỏ bánh mì",
+  "category": "sidewalk",
+  "group": "Món ăn",
+  "country": "VN",
+  "collection": "EV.Sidewalk.bread_basket",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   410,
+   410,
+   193
+  ],
+  "components": [
+   "basket",
+   "bread"
+  ],
+  "interactions": [
+   "take",
+   "refill"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_banh_mi_bread"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.hu_tieu_bowl": {
+  "nameVi": "Tô hủ tiếu",
+  "category": "sidewalk",
+  "group": "Món ăn",
+  "country": "VN",
+  "collection": "EV.Sidewalk.hu_tieu_bowl",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   184,
+   184,
+   84
+  ],
+  "components": [
+   "bowl",
+   "broth",
+   "noodles",
+   "shrimp",
+   "herbs"
+  ],
+  "interactions": [
+   "serve",
+   "eat"
+  ],
+  "anchors": [
+   "surface"
+  ],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "hủ tiếu"
+   ]
+  }
+ },
+ "sidewalk.pho_bowl": {
+  "nameVi": "Tô phở",
+  "category": "sidewalk",
+  "group": "Món ăn",
+  "country": "VN",
+  "collection": "EV.Sidewalk.pho_bowl",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   184,
+   184,
+   77
+  ],
+  "components": [
+   "bowl",
+   "broth",
+   "noodles",
+   "beef",
+   "onion"
+  ],
+  "interactions": [
+   "serve",
+   "eat"
+  ],
+  "anchors": [
+   "surface"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_pho_c04d36ae"
+   ],
+   "propIds": [
+    "prop_pho_bowl"
+   ],
+   "lessonIds": [
+    "node_hn_l2_order_pho"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.herbs": {
+  "nameVi": "Dĩa rau thơm",
+  "category": "sidewalk",
+  "group": "Món ăn",
+  "country": "VN",
+  "collection": "EV.Sidewalk.herbs",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   250,
+   255,
+   70
+  ],
+  "components": [
+   "plate",
+   "leaves",
+   "sprouts"
+  ],
+  "interactions": [
+   "take",
+   "serve"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_rau_41ff0fcb",
+    "voc_rau_thom_6bde9fa3"
+   ],
+   "propIds": [
+    "prop_herbs"
+   ],
+   "lessonIds": [
+    "node_ha_l2_food_caolau",
+    "node_hn_l2_order_pho",
+    "node_hn_l3_local_market"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.lime_dish": {
+  "nameVi": "Dĩa chanh ớt",
+  "category": "sidewalk",
+  "group": "Món ăn",
+  "country": "VN",
+  "collection": "EV.Sidewalk.lime_dish",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   140,
+   140,
+   50
+  ],
+  "components": [
+   "dish",
+   "lime",
+   "chilli"
+  ],
+  "interactions": [
+   "take",
+   "squeeze"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_chanh_3cb22c93",
+    "voc_ot_196a32ca"
+   ],
+   "propIds": [
+    "prop_lime"
+   ],
+   "lessonIds": [
+    "node_hn_l2_order_pho"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.sugarcane": {
+  "nameVi": "Bó mía",
+  "category": "sidewalk",
+  "group": "Trái cây",
+  "country": "VN",
+  "collection": "EV.Sidewalk.sugarcane",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   204,
+   204,
+   1500
+  ],
+  "components": [
+   "canes",
+   "tie"
+  ],
+  "interactions": [
+   "take",
+   "press"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "mía",
+    "nước mía"
+   ]
+  }
+ },
+ "sidewalk.coconut": {
+  "nameVi": "Dừa xiêm gọt",
+  "category": "sidewalk",
+  "group": "Trái cây",
+  "country": "VN",
+  "collection": "EV.Sidewalk.coconut",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   170,
+   167,
+   216
+  ],
+  "components": [
+   "husk",
+   "opening",
+   "straw"
+  ],
+  "interactions": [
+   "hold",
+   "drink"
+  ],
+  "anchors": [
+   "grip"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_dua_0820478b"
+   ],
+   "propIds": [
+    "prop_coconut"
+   ],
+   "lessonIds": [
+    "node_mt_l2_tropical_fruits",
+    "node_mt_l3_coconut_candy"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.mango_basket": {
+  "nameVi": "Rổ xoài",
+  "category": "sidewalk",
+  "group": "Trái cây",
+  "country": "VN",
+  "collection": "EV.Sidewalk.mango_basket",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   388,
+   388,
+   211
+  ],
+  "components": [
+   "basket",
+   "fruit"
+  ],
+  "interactions": [
+   "take",
+   "count",
+   "weigh"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_xoai_ba2af9b3"
+   ],
+   "propIds": [
+    "prop_mango"
+   ],
+   "lessonIds": [
+    "node_mt_l1_floating_market",
+    "node_mt_l2_tropical_fruits"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.banana_bunch": {
+  "nameVi": "Nải chuối",
+  "category": "sidewalk",
+  "group": "Trái cây",
+  "country": "VN",
+  "collection": "EV.Sidewalk.banana_bunch",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   223,
+   217,
+   123
+  ],
+  "components": [
+   "hand",
+   "fingers"
+  ],
+  "interactions": [
+   "take",
+   "count"
+  ],
+  "anchors": [
+   "grip"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_chuoi_9885a7fb"
+   ],
+   "propIds": [
+    "prop_fruit_basket"
+   ],
+   "lessonIds": [
+    "node_mt_l1_floating_market",
+    "node_mt_l2_tropical_fruits"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.dragon_fruit": {
+  "nameVi": "Rổ thanh long",
+  "category": "sidewalk",
+  "group": "Trái cây",
+  "country": "VN",
+  "collection": "EV.Sidewalk.dragon_fruit",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   388,
+   388,
+   258
+  ],
+  "components": [
+   "basket",
+   "fruit"
+  ],
+  "interactions": [
+   "take",
+   "count",
+   "weigh"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_thanh_long_044130ac"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_mt_l2_tropical_fruits"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.pineapple": {
+  "nameVi": "Trái thơm",
+  "category": "sidewalk",
+  "group": "Trái cây",
+  "country": "VN",
+  "collection": "EV.Sidewalk.pineapple",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   147,
+   145,
+   271
+  ],
+  "components": [
+   "fruit",
+   "crown"
+  ],
+  "interactions": [
+   "take",
+   "peel"
+  ],
+  "anchors": [
+   "grip"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_dua_1424d79d",
+    "voc_thom_e4b7be47"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l2_order_pho",
+    "node_mt_l2_tropical_fruits"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.watermelon": {
+  "nameVi": "Dưa hấu cắt miếng",
+  "category": "sidewalk",
+  "group": "Trái cây",
+  "country": "VN",
+  "collection": "EV.Sidewalk.watermelon",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   415,
+   252,
+   190
+  ],
+  "components": [
+   "whole",
+   "half",
+   "slice"
+  ],
+  "interactions": [
+   "take",
+   "cut"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_dua_hau_6b2e344e"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_mt_l2_tropical_fruits"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.ice_box": {
+  "nameVi": "Thùng đá",
+  "category": "sidewalk",
+  "group": "Dụng cụ",
+  "country": "VN",
+  "collection": "EV.Sidewalk.ice_box",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   703,
+   380,
+   419
+  ],
+  "components": [
+   "body",
+   "lid",
+   "handle",
+   "ice"
+  ],
+  "interactions": [
+   "open",
+   "take",
+   "carry"
+  ],
+  "anchors": [
+   "grip_left",
+   "grip_right"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_da_ice"
+   ],
+   "propIds": [
+    "prop_ice"
+   ],
+   "lessonIds": [
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.tray_inox": {
+  "nameVi": "Khay inox",
+  "category": "sidewalk",
+  "group": "Dụng cụ",
+  "country": "VN",
+  "collection": "EV.Sidewalk.tray_inox",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   407,
+   287,
+   24
+  ],
+  "components": [
+   "tray"
+  ],
+  "interactions": [
+   "hold",
+   "serve"
+  ],
+  "anchors": [
+   "grip_left",
+   "grip_right"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_khay_67352d74"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l2_order_pho"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.chopstick_box": {
+  "nameVi": "Hộp đũa muỗng",
+  "category": "sidewalk",
+  "group": "Dụng cụ",
+  "country": "VN",
+  "collection": "EV.Sidewalk.chopstick_box",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   137,
+   86,
+   241
+  ],
+  "components": [
+   "box",
+   "chopsticks",
+   "spoons"
+  ],
+  "interactions": [
+   "take",
+   "refill"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_dua_chopsticks",
+    "voc_muong_spoon_southern"
+   ],
+   "propIds": [
+    "prop_chopsticks"
+   ],
+   "lessonIds": [
+    "node_ha_l2_food_caolau",
+    "node_hn_l2_order_pho",
+    "node_pre_spelling_telex",
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.spice_set": {
+  "nameVi": "Bộ lọ gia vị",
+  "category": "sidewalk",
+  "group": "Dụng cụ",
+  "country": "VN",
+  "collection": "EV.Sidewalk.spice_set",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   260,
+   122,
+   195
+  ],
+  "components": [
+   "caddy",
+   "chilli_jar",
+   "sauce_bottle",
+   "pepper"
+  ],
+  "interactions": [
+   "take",
+   "pour"
+  ],
+  "anchors": [
+   "grip"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nuoc_mam_52e62926",
+    "voc_ot_196a32ca"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l2_order_pho"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.fish_sauce": {
+  "nameVi": "Chai nước mắm",
+  "category": "sidewalk",
+  "group": "Dụng cụ",
+  "country": "VN",
+  "collection": "EV.Sidewalk.fish_sauce",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   73,
+   75,
+   286
+  ],
+  "components": [
+   "bottle",
+   "label",
+   "cap"
+  ],
+  "interactions": [
+   "hold",
+   "pour"
+  ],
+  "anchors": [
+   "grip"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nuoc_mam_52e62926"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l2_order_pho"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.tissue": {
+  "nameVi": "Hộp khăn giấy",
+  "category": "sidewalk",
+  "group": "Dụng cụ",
+  "country": "VN",
+  "collection": "EV.Sidewalk.tissue",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   160,
+   100,
+   140
+  ],
+  "components": [
+   "box",
+   "tissue"
+  ],
+  "interactions": [
+   "take"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_khan_giay_tissue"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.stockpot": {
+  "nameVi": "Nồi nước lèo",
+  "category": "sidewalk",
+  "group": "Dụng cụ",
+  "country": "VN",
+  "collection": "EV.Sidewalk.stockpot",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   458,
+   352,
+   473
+  ],
+  "components": [
+   "pot",
+   "lid",
+   "ladle",
+   "handles"
+  ],
+  "interactions": [
+   "open",
+   "ladle"
+  ],
+  "anchors": [
+   "grip_left",
+   "grip_right"
+  ],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "nồi"
+   ]
+  }
+ },
+ "sidewalk.gas_stove": {
+  "nameVi": "Bếp gas đôi",
+  "category": "sidewalk",
+  "group": "Dụng cụ",
+  "country": "VN",
+  "collection": "EV.Sidewalk.gas_stove",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   680,
+   385,
+   134
+  ],
+  "components": [
+   "body",
+   "burners",
+   "knobs"
+  ],
+  "interactions": [
+   "turn_on",
+   "turn_off"
+  ],
+  "anchors": [
+   "surface"
+  ],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "bếp"
+   ]
+  }
+ },
+ "sidewalk.charcoal_stove": {
+  "nameVi": "Bếp than",
+  "category": "sidewalk",
+  "group": "Dụng cụ",
+  "country": "VN",
+  "collection": "EV.Sidewalk.charcoal_stove",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   370,
+   370,
+   280
+  ],
+  "components": [
+   "clay_body",
+   "coals",
+   "grill"
+  ],
+  "interactions": [
+   "light",
+   "grill"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_than_e5185c1a"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_mt_l3_coconut_candy"
+   ],
+   "pendingWords": [
+    "bếp"
+   ]
+  }
+ },
+ "sidewalk.kettle": {
+  "nameVi": "Ấm nước inox",
+  "category": "sidewalk",
+  "group": "Dụng cụ",
+  "country": "VN",
+  "collection": "EV.Sidewalk.kettle",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   288,
+   220,
+   273
+  ],
+  "components": [
+   "body",
+   "lid",
+   "spout",
+   "handle"
+  ],
+  "interactions": [
+   "hold",
+   "pour"
+  ],
+  "anchors": [
+   "grip",
+   "spout"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_am_nuoc_3a133e91",
+    "voc_am_warm"
+   ],
+   "propIds": [
+    "prop_kettle"
+   ],
+   "lessonIds": [
+    "node_sg_l2_order_coffee",
+    "node_sg_l3_phin_brew"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.cutting_board": {
+  "nameVi": "Thớt và dao",
+  "category": "sidewalk",
+  "group": "Dụng cụ",
+  "country": "VN",
+  "collection": "EV.Sidewalk.cutting_board",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   300,
+   300,
+   54
+  ],
+  "components": [
+   "board",
+   "knife"
+  ],
+  "interactions": [
+   "cut",
+   "hold"
+  ],
+  "anchors": [
+   "grip"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_dao_ee4f31bb"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_mt_l3_coconut_candy"
+   ],
+   "pendingWords": [
+    "thớt"
+   ]
+  }
+ },
+ "sidewalk.basin": {
+  "nameVi": "Thau rửa chén",
+  "category": "sidewalk",
+  "group": "Dụng cụ",
+  "country": "VN",
+  "collection": "EV.Sidewalk.basin",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   490,
+   490,
+   205
+  ],
+  "components": [
+   "basin",
+   "water",
+   "bowls"
+  ],
+  "interactions": [
+   "wash",
+   "carry"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "chén",
+    "thau"
+   ]
+  }
+ },
+ "sidewalk.parasol": {
+  "nameVi": "Ô che nắng",
+  "category": "sidewalk",
+  "group": "Trưng bày",
+  "country": "VN",
+  "collection": "EV.Sidewalk.parasol",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   2300,
+   2300,
+   2420
+  ],
+  "components": [
+   "canopy",
+   "pole",
+   "base"
+  ],
+  "interactions": [
+   "open",
+   "close"
+  ],
+  "anchors": [
+   "pole"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_du_d01d853e"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_mt_l4_flood_season"
+   ],
+   "pendingWords": [
+    "ô"
+   ]
+  }
+ },
+ "sidewalk.menu_board": {
+  "nameVi": "Bảng thực đơn",
+  "category": "sidewalk",
+  "group": "Trưng bày",
+  "country": "VN",
+  "collection": "EV.Sidewalk.menu_board",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   560,
+   288,
+   948
+  ],
+  "components": [
+   "board",
+   "frame",
+   "easel"
+  ],
+  "interactions": [
+   "read",
+   "point"
+  ],
+  "anchors": [
+   "panel"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_thuc_don_menu"
+   ],
+   "propIds": [
+    "prop_menu"
+   ],
+   "lessonIds": [
+    "node_boss_a1_checkpoint",
+    "node_ha_l2_food_caolau",
+    "node_hn_l2_order_pho",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.price_board": {
+  "nameVi": "Bảng giá",
+  "category": "sidewalk",
+  "group": "Trưng bày",
+  "country": "VN",
+  "collection": "EV.Sidewalk.price_board",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   620,
+   48,
+   610
+  ],
+  "components": [
+   "board",
+   "chain"
+  ],
+  "interactions": [
+   "read",
+   "point"
+  ],
+  "anchors": [
+   "panel"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_bang_gia_d08b9e82",
+    "voc_gia_e72a10d4"
+   ],
+   "propIds": [
+    "prop_price_board"
+   ],
+   "lessonIds": [
+    "node_biz_l3_negotiation",
+    "node_boss_a2_checkpoint",
+    "node_hl_l1_harbor_checkin",
+    "node_hl_l2_seafood_market",
+    "node_mt_l2_boat_ride",
+    "node_sg_l2_pay_bill",
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.string_lights": {
+  "nameVi": "Dây đèn 3 m",
+  "category": "sidewalk",
+  "group": "Trưng bày",
+  "country": "VN",
+  "collection": "EV.Sidewalk.string_lights",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   3005,
+   64,
+   449
+  ],
+  "components": [
+   "cable",
+   "bulbs"
+  ],
+  "interactions": [
+   "turn_on",
+   "turn_off"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_den_b8809616"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_ha_l1_ancient_town"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.non_la": {
+  "nameVi": "Nón lá",
+  "category": "sidewalk",
+  "group": "Trưng bày",
+  "country": "VN",
+  "collection": "EV.Sidewalk.non_la",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   414,
+   414,
+   185
+  ],
+  "components": [
+   "cone",
+   "strap"
+  ],
+  "interactions": [
+   "wear",
+   "take"
+  ],
+  "anchors": [
+   "head"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_non_la_59587197"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_ha_l1_ancient_town"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.bamboo_basket": {
+  "nameVi": "Thúng tre",
+  "category": "sidewalk",
+  "group": "Trưng bày",
+  "country": "VN",
+  "collection": "EV.Sidewalk.bamboo_basket",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   609,
+   609,
+   159
+  ],
+  "components": [
+   "basket",
+   "rim"
+  ],
+  "interactions": [
+   "carry",
+   "place"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ro_a8714940",
+    "voc_thung_6ddf059e"
+   ],
+   "propIds": [
+    "prop_basket"
+   ],
+   "lessonIds": [
+    "node_hn_l3_local_market",
+    "node_sp_l2_sapa_highland",
+    "node_tn_l4_coffee_farm"
+   ],
+   "pendingWords": []
+  }
+ },
+ "sidewalk.phone": {
+  "nameVi": "Điện thoại có bản đồ",
+  "category": "sidewalk",
+  "group": "Dụng cụ",
+  "country": "VN",
+  "collection": "EV.Sidewalk.phone",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   85,
+   24,
+   170
+  ],
+  "components": [
+   "case",
+   "screen",
+   "route",
+   "pin"
+  ],
+  "interactions": [
+   "hold",
+   "tap",
+   "show"
+  ],
+  "anchors": [
+   "grip"
+  ],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [
+    "prop_phone"
+   ],
+   "lessonIds": [
+    "node_biz_l1_office_etiquette",
+    "node_boss_a2_checkpoint",
+    "node_life_family_feelings",
+    "node_life_grab_qr",
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": [
+    "điện thoại"
+   ]
+  }
+ },
+ "sidewalk.umbrella": {
+  "nameVi": "Ô cầm tay",
+  "category": "sidewalk",
+  "group": "Dụng cụ",
+  "country": "VN",
+  "collection": "EV.Sidewalk.umbrella",
+  "library": "assets/reference/sidewalk-v1/sidewalk-library.blend",
+  "source": "assets/source/world-v1/props/street-food.json",
+  "dimensionsMm": [
+   1142,
+   1142,
+   1244
+  ],
+  "components": [
+   "canopy",
+   "shaft",
+   "handle"
+  ],
+  "interactions": [
+   "open",
+   "close",
+   "hold"
+  ],
+  "anchors": [
+   "grip"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_du_d01d853e"
+   ],
+   "propIds": [
+    "prop_weather_card"
+   ],
+   "lessonIds": [
+    "node_life_family_feelings",
+    "node_mt_l4_flood_season"
+   ],
+   "pendingWords": [
+    "ô"
+   ]
+  }
+ },
+ "vehicle.scooter": {
+  "nameVi": "Xe tay ga",
+  "category": "vehicle",
+  "group": "Xe máy",
+  "country": "VN",
+  "collection": "EV.Vehicle.scooter",
+  "library": "assets/reference/vehicle-v1/vehicle-library.blend",
+  "source": "assets/source/world-v1/vehicles/motor.json",
+  "dimensionsMm": [
+   736,
+   1781,
+   1275
+  ],
+  "components": [
+   "body",
+   "wheel_front",
+   "wheel_rear",
+   "handlebar",
+   "seat",
+   "stand",
+   "mirrors",
+   "lights"
+  ],
+  "interactions": [
+   "ride",
+   "park",
+   "start",
+   "fuel"
+  ],
+  "anchors": [
+   "axle_front",
+   "axle_rear",
+   "foot_left",
+   "foot_right",
+   "grip_left",
+   "grip_right",
+   "helmet",
+   "passenger",
+   "seat",
+   "stand"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_xe_may_d8d27d27"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_life_grab_qr"
+   ],
+   "pendingWords": [
+    "xe tay ga"
+   ]
+  }
+ },
+ "vehicle.cub": {
+  "nameVi": "Xe số",
+  "category": "vehicle",
+  "group": "Xe máy",
+  "country": "VN",
+  "collection": "EV.Vehicle.cub",
+  "library": "assets/reference/vehicle-v1/vehicle-library.blend",
+  "source": "assets/source/world-v1/vehicles/motor.json",
+  "dimensionsMm": [
+   736,
+   1839,
+   1260
+  ],
+  "components": [
+   "frame",
+   "leg_shield",
+   "engine",
+   "wheel_front",
+   "wheel_rear",
+   "handlebar",
+   "seat",
+   "rack",
+   "stand"
+  ],
+  "interactions": [
+   "ride",
+   "park",
+   "start",
+   "fuel"
+  ],
+  "anchors": [
+   "axle_front",
+   "axle_rear",
+   "foot_left",
+   "foot_right",
+   "grip_left",
+   "grip_right",
+   "helmet",
+   "passenger",
+   "seat",
+   "stand"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_xe_may_d8d27d27"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_life_grab_qr"
+   ],
+   "pendingWords": [
+    "xe số"
+   ]
+  }
+ },
+ "vehicle.cub_delivery": {
+  "nameVi": "Xe số giao hàng",
+  "category": "vehicle",
+  "group": "Xe máy",
+  "country": "VN",
+  "collection": "EV.Vehicle.cub_delivery",
+  "library": "assets/reference/vehicle-v1/vehicle-library.blend",
+  "source": "assets/source/world-v1/vehicles/motor.json",
+  "dimensionsMm": [
+   736,
+   1839,
+   1260
+  ],
+  "components": [
+   "frame",
+   "leg_shield",
+   "engine",
+   "wheel_front",
+   "wheel_rear",
+   "handlebar",
+   "seat",
+   "cargo_box",
+   "stand"
+  ],
+  "interactions": [
+   "ride",
+   "park",
+   "load",
+   "deliver"
+  ],
+  "anchors": [
+   "axle_front",
+   "axle_rear",
+   "cargo",
+   "foot_left",
+   "foot_right",
+   "grip_left",
+   "grip_right",
+   "helmet",
+   "seat",
+   "stand"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_xe_may_d8d27d27"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_life_grab_qr"
+   ],
+   "pendingWords": [
+    "giao hàng"
+   ]
+  }
+ },
+ "vehicle.ride_hail": {
+  "nameVi": "Xe ôm công nghệ",
+  "category": "vehicle",
+  "group": "Xe máy",
+  "country": "VN",
+  "collection": "EV.Vehicle.ride_hail",
+  "library": "assets/reference/vehicle-v1/vehicle-library.blend",
+  "source": "assets/source/world-v1/vehicles/motor.json",
+  "dimensionsMm": [
+   736,
+   1781,
+   1275
+  ],
+  "components": [
+   "body",
+   "wheel_front",
+   "wheel_rear",
+   "handlebar",
+   "phone_mount",
+   "seat",
+   "spare_helmet",
+   "stand"
+  ],
+  "interactions": [
+   "book",
+   "ride",
+   "pick_up",
+   "park"
+  ],
+  "anchors": [
+   "axle_front",
+   "axle_rear",
+   "foot_left",
+   "foot_right",
+   "grip_left",
+   "grip_right",
+   "helmet",
+   "passenger",
+   "phone",
+   "seat",
+   "stand"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_xe_may_d8d27d27",
+    "voc_xe_om_207570ed"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_life_grab_qr"
+   ],
+   "pendingWords": []
+  }
+ },
+ "vehicle.bicycle": {
+  "nameVi": "Xe đạp",
+  "category": "vehicle",
+  "group": "Xe đạp",
+  "country": "VN",
+  "collection": "EV.Vehicle.bicycle",
+  "library": "assets/reference/vehicle-v1/vehicle-library.blend",
+  "source": "assets/source/world-v1/vehicles/motor.json",
+  "dimensionsMm": [
+   580,
+   1652,
+   983
+  ],
+  "components": [
+   "frame",
+   "wheel_front",
+   "wheel_rear",
+   "handlebar",
+   "saddle",
+   "pedals",
+   "basket",
+   "rack",
+   "stand"
+  ],
+  "interactions": [
+   "ride",
+   "park",
+   "push"
+  ],
+  "anchors": [
+   "axle_front",
+   "axle_rear",
+   "basket",
+   "foot_left",
+   "foot_right",
+   "grip_left",
+   "grip_right",
+   "helmet",
+   "passenger",
+   "seat",
+   "stand"
+  ],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "xe đạp"
+   ]
+  }
+ },
+ "vehicle.ebike": {
+  "nameVi": "Xe đạp điện",
+  "category": "vehicle",
+  "group": "Xe đạp",
+  "country": "VN",
+  "collection": "EV.Vehicle.ebike",
+  "library": "assets/reference/vehicle-v1/vehicle-library.blend",
+  "source": "assets/source/world-v1/vehicles/motor.json",
+  "dimensionsMm": [
+   656,
+   1529,
+   1210
+  ],
+  "components": [
+   "frame",
+   "battery",
+   "wheel_front",
+   "wheel_rear",
+   "handlebar",
+   "seat",
+   "basket",
+   "stand"
+  ],
+  "interactions": [
+   "ride",
+   "park",
+   "charge"
+  ],
+  "anchors": [
+   "axle_front",
+   "axle_rear",
+   "basket",
+   "foot_left",
+   "foot_right",
+   "grip_left",
+   "grip_right",
+   "helmet",
+   "passenger",
+   "seat",
+   "stand"
+  ],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "xe đạp",
+    "xe đạp điện"
+   ]
+  }
+ },
+ "vehicle.cyclo": {
+  "nameVi": "Xích lô",
+  "category": "vehicle",
+  "group": "Xe đạp",
+  "country": "VN",
+  "collection": "EV.Vehicle.cyclo",
+  "library": "assets/reference/vehicle-v1/vehicle-library.blend",
+  "source": "assets/source/world-v1/vehicles/motor.json",
+  "dimensionsMm": [
+   1010,
+   1894,
+   1591
+  ],
+  "components": [
+   "passenger_seat",
+   "canopy",
+   "wheel_left",
+   "wheel_right",
+   "wheel_rear",
+   "saddle",
+   "pedals"
+  ],
+  "interactions": [
+   "ride",
+   "sit",
+   "pick_up"
+  ],
+  "anchors": [
+   "axle_front",
+   "axle_rear",
+   "foot_left",
+   "foot_right",
+   "grip_left",
+   "grip_right",
+   "passenger",
+   "seat"
+  ],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "xích lô"
+   ]
+  }
+ },
+ "vehicle.taxi": {
+  "nameVi": "Taxi",
+  "category": "vehicle",
+  "group": "Ô tô",
+  "country": "VN",
+  "collection": "EV.Vehicle.taxi",
+  "library": "assets/reference/vehicle-v1/vehicle-library.blend",
+  "source": "assets/source/world-v1/vehicles/motor.json",
+  "dimensionsMm": [
+   1890,
+   3925,
+   1655
+  ],
+  "components": [
+   "body",
+   "cabin",
+   "roof_sign",
+   "wheels",
+   "lights",
+   "doors"
+  ],
+  "interactions": [
+   "book",
+   "stop",
+   "ride"
+  ],
+  "anchors": [
+   "axle_front",
+   "axle_rear",
+   "door_driver",
+   "door_passenger",
+   "seat"
+  ],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "taxi",
+    "xe taxi"
+   ]
+  }
+ },
+ "vehicle.bus": {
+  "nameVi": "Xe buýt",
+  "category": "vehicle",
+  "group": "Ô tô",
+  "country": "VN",
+  "collection": "EV.Vehicle.bus",
+  "library": "assets/reference/vehicle-v1/vehicle-library.blend",
+  "source": "assets/source/world-v1/vehicles/motor.json",
+  "dimensionsMm": [
+   2510,
+   6725,
+   2790
+  ],
+  "components": [
+   "body",
+   "windows",
+   "doors",
+   "route_sign",
+   "wheels",
+   "lights"
+  ],
+  "interactions": [
+   "wait",
+   "board",
+   "get_off"
+  ],
+  "anchors": [
+   "axle_front",
+   "axle_rear",
+   "door_front",
+   "door_rear",
+   "seat"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_xe_buyt_29badc56"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_life_grab_qr"
+   ],
+   "pendingWords": []
+  }
+ },
+ "vehicle.truck": {
+  "nameVi": "Xe tải nhỏ",
+  "category": "vehicle",
+  "group": "Ô tô",
+  "country": "VN",
+  "collection": "EV.Vehicle.truck",
+  "library": "assets/reference/vehicle-v1/vehicle-library.blend",
+  "source": "assets/source/world-v1/vehicles/motor.json",
+  "dimensionsMm": [
+   1900,
+   4307,
+   1785
+  ],
+  "components": [
+   "cab",
+   "cargo_bed",
+   "wheels",
+   "lights",
+   "crates"
+  ],
+  "interactions": [
+   "load",
+   "deliver",
+   "park"
+  ],
+  "anchors": [
+   "axle_front",
+   "axle_rear",
+   "cargo",
+   "seat"
+  ],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "xe tải"
+   ]
+  }
+ },
+ "vehicle.ba_gac": {
+  "nameVi": "Xe ba gác",
+  "category": "vehicle",
+  "group": "Xe máy",
+  "country": "VN",
+  "collection": "EV.Vehicle.ba_gac",
+  "library": "assets/reference/vehicle-v1/vehicle-library.blend",
+  "source": "assets/source/world-v1/vehicles/motor.json",
+  "dimensionsMm": [
+   1430,
+   2909,
+   1200
+  ],
+  "components": [
+   "front_body",
+   "cargo_bed",
+   "wheel_front",
+   "wheel_left",
+   "wheel_right",
+   "handlebar",
+   "seat"
+  ],
+  "interactions": [
+   "load",
+   "deliver",
+   "park"
+  ],
+  "anchors": [
+   "axle_front",
+   "axle_rear",
+   "cargo",
+   "foot_left",
+   "foot_right",
+   "grip_left",
+   "grip_right",
+   "seat"
+  ],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "xe ba gác"
+   ]
+  }
+ },
+ "vehicle.helmet": {
+  "nameVi": "Nón bảo hiểm",
+  "category": "vehicle",
+  "group": "Phụ kiện",
+  "country": "VN",
+  "collection": "EV.Vehicle.helmet",
+  "library": "assets/reference/vehicle-v1/vehicle-library.blend",
+  "source": "assets/source/world-v1/vehicles/motor.json",
+  "dimensionsMm": [
+   453,
+   512,
+   283
+  ],
+  "components": [
+   "shell",
+   "visor",
+   "strap"
+  ],
+  "interactions": [
+   "wear",
+   "take_off",
+   "hang"
+  ],
+  "anchors": [
+   "head"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_mu_bao_hiem_ac353f86"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hl_l2_kayaking_safety"
+   ],
+   "pendingWords": [
+    "nón bảo hiểm"
+   ]
+  }
+ },
+ "vehicle.helmet_green": {
+  "nameVi": "Nón xe ôm công nghệ",
+  "category": "vehicle",
+  "group": "Phụ kiện",
+  "country": "VN",
+  "collection": "EV.Vehicle.helmet_green",
+  "library": "assets/reference/vehicle-v1/vehicle-library.blend",
+  "source": "assets/source/world-v1/vehicles/motor.json",
+  "dimensionsMm": [
+   453,
+   512,
+   283
+  ],
+  "components": [
+   "shell",
+   "visor",
+   "strap"
+  ],
+  "interactions": [
+   "wear",
+   "take_off",
+   "give"
+  ],
+  "anchors": [
+   "head"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_mu_bao_hiem_ac353f86"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hl_l2_kayaking_safety"
+   ],
+   "pendingWords": [
+    "nón bảo hiểm"
+   ]
+  }
+ },
+ "house.base_3": {
+  "nameVi": "Nền nhà 3 m",
+  "category": "architecture",
+  "group": "Nền móng",
+  "country": "VN",
+  "collection": "EV.House.base_3",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   2990,
+   4210,
+   126
+  ],
+  "components": [
+   "slab",
+   "tiles",
+   "step"
+  ],
+  "interactions": [
+   "place"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nha_b7a74321"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l1_old_quarter"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.base_4": {
+  "nameVi": "Nền nhà 4 m",
+  "category": "architecture",
+  "group": "Nền móng",
+  "country": "VN",
+  "collection": "EV.House.base_4",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3990,
+   4210,
+   126
+  ],
+  "components": [
+   "slab",
+   "tiles",
+   "step"
+  ],
+  "interactions": [
+   "place"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nha_b7a74321"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l1_old_quarter"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.ground_3": {
+  "nameVi": "Tầng trệt mở 3 m",
+  "category": "architecture",
+  "group": "Tầng trệt",
+  "country": "VN",
+  "collection": "EV.House.ground_3",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3030,
+   4120,
+   3115
+  ],
+  "components": [
+   "side_walls",
+   "back_wall",
+   "ceiling",
+   "header"
+  ],
+  "interactions": [
+   "enter"
+  ],
+  "anchors": [
+   "counter",
+   "sign",
+   "upper"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nha_b7a74321"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l1_old_quarter"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.ground_4": {
+  "nameVi": "Tầng trệt mở 4 m",
+  "category": "architecture",
+  "group": "Tầng trệt",
+  "country": "VN",
+  "collection": "EV.House.ground_4",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   4030,
+   4120,
+   3115
+  ],
+  "components": [
+   "side_walls",
+   "back_wall",
+   "ceiling",
+   "header"
+  ],
+  "interactions": [
+   "enter"
+  ],
+  "anchors": [
+   "counter",
+   "sign",
+   "upper"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nha_b7a74321"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l1_old_quarter"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.ground_tiled_4": {
+  "nameVi": "Tầng trệt ốp gạch 4 m",
+  "category": "architecture",
+  "group": "Tầng trệt",
+  "country": "VN",
+  "collection": "EV.House.ground_tiled_4",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   4030,
+   4120,
+   3115
+  ],
+  "components": [
+   "side_walls",
+   "back_wall",
+   "ceiling",
+   "header",
+   "tiles"
+  ],
+  "interactions": [
+   "enter"
+  ],
+  "anchors": [
+   "counter",
+   "sign",
+   "upper"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nha_b7a74321"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l1_old_quarter"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.upper_3": {
+  "nameVi": "Tầng lầu 3 m",
+  "category": "architecture",
+  "group": "Tầng trên",
+  "country": "VN",
+  "collection": "EV.House.upper_3",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3000,
+   4130,
+   2900
+  ],
+  "components": [
+   "walls",
+   "cornice",
+   "bands"
+  ],
+  "interactions": [
+   "place"
+  ],
+  "anchors": [
+   "upper",
+   "window",
+   "window_left",
+   "window_right"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nha_b7a74321"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l1_old_quarter"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.upper_4": {
+  "nameVi": "Tầng lầu 4 m",
+  "category": "architecture",
+  "group": "Tầng trên",
+  "country": "VN",
+  "collection": "EV.House.upper_4",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   4000,
+   4130,
+   2900
+  ],
+  "components": [
+   "walls",
+   "cornice",
+   "bands"
+  ],
+  "interactions": [
+   "place"
+  ],
+  "anchors": [
+   "upper",
+   "window",
+   "window_left",
+   "window_right"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nha_b7a74321"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l1_old_quarter"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.upper_tile_3": {
+  "nameVi": "Tầng lầu ốp gạch 3 m",
+  "category": "architecture",
+  "group": "Tầng trên",
+  "country": "VN",
+  "collection": "EV.House.upper_tile_3",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3000,
+   4130,
+   2900
+  ],
+  "components": [
+   "walls",
+   "tiles",
+   "cornice"
+  ],
+  "interactions": [
+   "place"
+  ],
+  "anchors": [
+   "upper",
+   "window",
+   "window_left",
+   "window_right"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nha_b7a74321"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l1_old_quarter"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.upper_bay_4": {
+  "nameVi": "Tầng lầu có khung nhô 4 m",
+  "category": "architecture",
+  "group": "Tầng trên",
+  "country": "VN",
+  "collection": "EV.House.upper_bay_4",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   4000,
+   4300,
+   2900
+  ],
+  "components": [
+   "walls",
+   "frame",
+   "cornice"
+  ],
+  "interactions": [
+   "place"
+  ],
+  "anchors": [
+   "upper",
+   "window",
+   "window_left",
+   "window_right"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nha_b7a74321"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l1_old_quarter"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.roll_down_3": {
+  "nameVi": "Cửa cuốn đóng 3 m",
+  "category": "architecture",
+  "group": "Cửa chính",
+  "country": "VN",
+  "collection": "EV.House.roll_down_3",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   2530,
+   240,
+   2695
+  ],
+  "components": [
+   "slats",
+   "rail",
+   "handle",
+   "box"
+  ],
+  "interactions": [
+   "open",
+   "close"
+  ],
+  "anchors": [
+   "handle"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_cua_door"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_pre_spelling_telex"
+   ],
+   "pendingWords": [
+    "cửa cuốn"
+   ]
+  }
+ },
+ "house.roll_half_3": {
+  "nameVi": "Cửa cuốn kéo nửa 3 m",
+  "category": "architecture",
+  "group": "Cửa chính",
+  "country": "VN",
+  "collection": "EV.House.roll_half_3",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   2530,
+   240,
+   2690
+  ],
+  "components": [
+   "slats",
+   "rail",
+   "handle",
+   "box"
+  ],
+  "interactions": [
+   "open",
+   "close"
+  ],
+  "anchors": [
+   "handle"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_cua_door"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_pre_spelling_telex"
+   ],
+   "pendingWords": [
+    "cửa cuốn"
+   ]
+  }
+ },
+ "house.roll_up_4": {
+  "nameVi": "Cửa cuốn mở 4 m",
+  "category": "architecture",
+  "group": "Cửa chính",
+  "country": "VN",
+  "collection": "EV.House.roll_up_4",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3530,
+   240,
+   2690
+  ],
+  "components": [
+   "slats",
+   "rail",
+   "handle",
+   "box"
+  ],
+  "interactions": [
+   "open",
+   "close"
+  ],
+  "anchors": [
+   "handle"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_cua_door"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_pre_spelling_telex"
+   ],
+   "pendingWords": [
+    "cửa cuốn"
+   ]
+  }
+ },
+ "house.gate_fold_3": {
+  "nameVi": "Cửa sắt kéo 3 m",
+  "category": "architecture",
+  "group": "Cửa chính",
+  "country": "VN",
+  "collection": "EV.House.gate_fold_3",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   2462,
+   90,
+   2590
+  ],
+  "components": [
+   "lattice",
+   "rails",
+   "handle"
+  ],
+  "interactions": [
+   "open",
+   "close"
+  ],
+  "anchors": [
+   "handle"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_cua_door"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_pre_spelling_telex"
+   ],
+   "pendingWords": [
+    "cửa sắt"
+   ]
+  }
+ },
+ "house.door_wood": {
+  "nameVi": "Cửa gỗ hai cánh",
+  "category": "architecture",
+  "group": "Cửa chính",
+  "country": "VN",
+  "collection": "EV.House.door_wood",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   1500,
+   205,
+   2320
+  ],
+  "components": [
+   "leaves",
+   "frame",
+   "handles",
+   "transom"
+  ],
+  "interactions": [
+   "open",
+   "close",
+   "knock"
+  ],
+  "anchors": [
+   "handle"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_cua_door"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_pre_spelling_telex"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.shopfront_4": {
+  "nameVi": "Mặt tiền kính 4 m",
+  "category": "architecture",
+  "group": "Cửa chính",
+  "country": "VN",
+  "collection": "EV.House.shopfront_4",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3515,
+   138,
+   2608
+  ],
+  "components": [
+   "glass",
+   "frame",
+   "door",
+   "handle"
+  ],
+  "interactions": [
+   "open",
+   "close"
+  ],
+  "anchors": [
+   "handle"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_cua_door"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_pre_spelling_telex"
+   ],
+   "pendingWords": [
+    "cửa kính"
+   ]
+  }
+ },
+ "house.window_louver": {
+  "nameVi": "Cửa sổ lá sách",
+  "category": "architecture",
+  "group": "Cửa sổ",
+  "country": "VN",
+  "collection": "EV.House.window_louver",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   1300,
+   349,
+   1572
+  ],
+  "components": [
+   "shutters",
+   "frame",
+   "sill"
+  ],
+  "interactions": [
+   "open",
+   "close"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_cua_so_a74d2468"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.window_glass": {
+  "nameVi": "Cửa sổ kính lùa",
+  "category": "architecture",
+  "group": "Cửa sổ",
+  "country": "VN",
+  "collection": "EV.House.window_glass",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   1660,
+   215,
+   1332
+  ],
+  "components": [
+   "glass",
+   "frame",
+   "sill"
+  ],
+  "interactions": [
+   "open",
+   "close"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_cua_so_a74d2468"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.window_cage": {
+  "nameVi": "Cửa sổ khung sắt",
+  "category": "architecture",
+  "group": "Cửa sổ",
+  "country": "VN",
+  "collection": "EV.House.window_cage",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   1546,
+   523,
+   1414
+  ],
+  "components": [
+   "glass",
+   "frame",
+   "cage",
+   "plants"
+  ],
+  "interactions": [
+   "open",
+   "close"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_cua_so_a74d2468"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.window_arch": {
+  "nameVi": "Cửa sổ vòm",
+  "category": "architecture",
+  "group": "Cửa sổ",
+  "country": "VN",
+  "collection": "EV.House.window_arch",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   1340,
+   210,
+   1872
+  ],
+  "components": [
+   "shutters",
+   "arch",
+   "sill"
+  ],
+  "interactions": [
+   "open",
+   "close"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_cua_so_a74d2468"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.vent_blocks": {
+  "nameVi": "Mảng gạch bông gió",
+  "category": "architecture",
+  "group": "Cửa sổ",
+  "country": "VN",
+  "collection": "EV.House.vent_blocks",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   1400,
+   130,
+   1400
+  ],
+  "components": [
+   "blocks",
+   "frame"
+  ],
+  "interactions": [
+   "look"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_gach_aa4f666e"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_ha_l4_cham_heritage"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.balcony_iron_3": {
+  "nameVi": "Ban công sắt 3 m",
+  "category": "architecture",
+  "group": "Ban công",
+  "country": "VN",
+  "collection": "EV.House.balcony_iron_3",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   2920,
+   780,
+   1295
+  ],
+  "components": [
+   "slab",
+   "railing",
+   "brackets"
+  ],
+  "interactions": [
+   "stand",
+   "look"
+  ],
+  "anchors": [
+   "stand"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ban_cong_4ade9492"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.balcony_iron_4": {
+  "nameVi": "Ban công sắt 4 m",
+  "category": "architecture",
+  "group": "Ban công",
+  "country": "VN",
+  "collection": "EV.House.balcony_iron_4",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3920,
+   780,
+   1295
+  ],
+  "components": [
+   "slab",
+   "railing",
+   "brackets"
+  ],
+  "interactions": [
+   "stand",
+   "look"
+  ],
+  "anchors": [
+   "stand"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ban_cong_4ade9492"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.balcony_wall_4": {
+  "nameVi": "Ban công tường 4 m",
+  "category": "architecture",
+  "group": "Ban công",
+  "country": "VN",
+  "collection": "EV.House.balcony_wall_4",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3940,
+   800,
+   1201
+  ],
+  "components": [
+   "slab",
+   "parapet",
+   "cap"
+  ],
+  "interactions": [
+   "stand",
+   "look"
+  ],
+  "anchors": [
+   "stand"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ban_cong_4ade9492"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.balcony_green_3": {
+  "nameVi": "Ban công cây xanh 3 m",
+  "category": "architecture",
+  "group": "Ban công",
+  "country": "VN",
+  "collection": "EV.House.balcony_green_3",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   2920,
+   988,
+   1295
+  ],
+  "components": [
+   "slab",
+   "railing",
+   "planters"
+  ],
+  "interactions": [
+   "stand",
+   "water"
+  ],
+  "anchors": [
+   "stand"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ban_cong_4ade9492"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": [
+    "cây"
+   ]
+  }
+ },
+ "house.awning_stripe_3": {
+  "nameVi": "Mái hiên sọc 3 m",
+  "category": "architecture",
+  "group": "Mái hiên",
+  "country": "VN",
+  "collection": "EV.House.awning_stripe_3",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   2901,
+   1115,
+   718
+  ],
+  "components": [
+   "cloth",
+   "valance",
+   "arms"
+  ],
+  "interactions": [
+   "open",
+   "close"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "mái hiên"
+   ]
+  }
+ },
+ "house.awning_stripe_4": {
+  "nameVi": "Mái hiên sọc 4 m",
+  "category": "architecture",
+  "group": "Mái hiên",
+  "country": "VN",
+  "collection": "EV.House.awning_stripe_4",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3901,
+   1115,
+   718
+  ],
+  "components": [
+   "cloth",
+   "valance",
+   "arms"
+  ],
+  "interactions": [
+   "open",
+   "close"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "mái hiên"
+   ]
+  }
+ },
+ "house.awning_tin_3": {
+  "nameVi": "Mái hiên tôn 3 m",
+  "category": "architecture",
+  "group": "Mái hiên",
+  "country": "VN",
+  "collection": "EV.House.awning_tin_3",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   2960,
+   1232,
+   727
+  ],
+  "components": [
+   "sheet",
+   "brackets",
+   "gutter"
+  ],
+  "interactions": [
+   "shelter"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "mái hiên",
+    "mái tôn"
+   ]
+  }
+ },
+ "house.awning_tin_4": {
+  "nameVi": "Mái hiên tôn 4 m",
+  "category": "architecture",
+  "group": "Mái hiên",
+  "country": "VN",
+  "collection": "EV.House.awning_tin_4",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3959,
+   1231,
+   724
+  ],
+  "components": [
+   "sheet",
+   "brackets",
+   "gutter"
+  ],
+  "interactions": [
+   "shelter"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "mái hiên",
+    "mái tôn"
+   ]
+  }
+ },
+ "house.awning_roll_4": {
+  "nameVi": "Mái hiên bạt cuốn 4 m",
+  "category": "architecture",
+  "group": "Mái hiên",
+  "country": "VN",
+  "collection": "EV.House.awning_roll_4",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3800,
+   1240,
+   620
+  ],
+  "components": [
+   "cloth",
+   "roller",
+   "arms"
+  ],
+  "interactions": [
+   "open",
+   "close"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "mái hiên"
+   ]
+  }
+ },
+ "house.terrace_3": {
+  "nameVi": "Sân thượng 3 m",
+  "category": "architecture",
+  "group": "Mái nhà",
+  "country": "VN",
+  "collection": "EV.House.terrace_3",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3000,
+   4120,
+   1055
+  ],
+  "components": [
+   "deck",
+   "parapet",
+   "cap"
+  ],
+  "interactions": [
+   "stand"
+  ],
+  "anchors": [
+   "deck"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_san_thuong_77eff13c"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": [
+    "mái nhà"
+   ]
+  }
+ },
+ "house.terrace_4": {
+  "nameVi": "Sân thượng 4 m",
+  "category": "architecture",
+  "group": "Mái nhà",
+  "country": "VN",
+  "collection": "EV.House.terrace_4",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   4000,
+   4120,
+   1055
+  ],
+  "components": [
+   "deck",
+   "parapet",
+   "cap"
+  ],
+  "interactions": [
+   "stand"
+  ],
+  "anchors": [
+   "deck"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_san_thuong_77eff13c"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": [
+    "mái nhà"
+   ]
+  }
+ },
+ "house.roof_tile_3": {
+  "nameVi": "Mái ngói 3 m",
+  "category": "architecture",
+  "group": "Mái nhà",
+  "country": "VN",
+  "collection": "EV.House.roof_tile_3",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3000,
+   4802,
+   1610
+  ],
+  "components": [
+   "tiles",
+   "ridge",
+   "gable",
+   "eaves"
+  ],
+  "interactions": [
+   "shelter"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "mái ngói",
+    "mái nhà"
+   ]
+  }
+ },
+ "house.roof_tile_4": {
+  "nameVi": "Mái ngói 4 m",
+  "category": "architecture",
+  "group": "Mái nhà",
+  "country": "VN",
+  "collection": "EV.House.roof_tile_4",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   4000,
+   4802,
+   1610
+  ],
+  "components": [
+   "tiles",
+   "ridge",
+   "gable",
+   "eaves"
+  ],
+  "interactions": [
+   "shelter"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "mái ngói",
+    "mái nhà"
+   ]
+  }
+ },
+ "house.roof_tin_4": {
+  "nameVi": "Mái tôn 4 m",
+  "category": "architecture",
+  "group": "Mái nhà",
+  "country": "VN",
+  "collection": "EV.House.roof_tin_4",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   4019,
+   4859,
+   1033
+  ],
+  "components": [
+   "sheet",
+   "gable",
+   "eaves"
+  ],
+  "interactions": [
+   "shelter"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "mái nhà",
+    "mái tôn"
+   ]
+  }
+ },
+ "house.water_tank": {
+  "nameVi": "Bồn nước inox",
+  "category": "architecture",
+  "group": "Mái nhà",
+  "country": "VN",
+  "collection": "EV.House.water_tank",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   1746,
+   790,
+   1440
+  ],
+  "components": [
+   "tank",
+   "stand",
+   "pipe"
+  ],
+  "interactions": [
+   "fill"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nuoc_water"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.sign_cafe": {
+  "nameVi": "Biển quán cà phê",
+  "category": "architecture",
+  "group": "Biển hiệu",
+  "country": "VN",
+  "collection": "EV.House.sign_cafe",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3570,
+   444,
+   783
+  ],
+  "components": [
+   "board",
+   "frame",
+   "letters",
+   "lights"
+  ],
+  "interactions": [
+   "read",
+   "point"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ca_phe_coffee",
+    "voc_quan_ca_phe_cafe"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.sign_banh_mi": {
+  "nameVi": "Biển tiệm bánh mì",
+  "category": "architecture",
+  "group": "Biển hiệu",
+  "country": "VN",
+  "collection": "EV.House.sign_banh_mi",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   2570,
+   444,
+   783
+  ],
+  "components": [
+   "board",
+   "frame",
+   "letters",
+   "lights"
+  ],
+  "interactions": [
+   "read",
+   "point"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_banh_mi_bread"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": [
+    "tiệm bánh mì"
+   ]
+  }
+ },
+ "house.sign_pho": {
+  "nameVi": "Biển quán phở",
+  "category": "architecture",
+  "group": "Biển hiệu",
+  "country": "VN",
+  "collection": "EV.House.sign_pho",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3370,
+   444,
+   783
+  ],
+  "components": [
+   "board",
+   "frame",
+   "letters",
+   "lights"
+  ],
+  "interactions": [
+   "read",
+   "point"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_pho_c04d36ae"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l2_order_pho"
+   ],
+   "pendingWords": [
+    "quán phở"
+   ]
+  }
+ },
+ "house.sign_tap_hoa": {
+  "nameVi": "Biển tạp hóa",
+  "category": "architecture",
+  "group": "Biển hiệu",
+  "country": "VN",
+  "collection": "EV.House.sign_tap_hoa",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   3470,
+   444,
+   783
+  ],
+  "components": [
+   "board",
+   "frame",
+   "letters",
+   "lights"
+  ],
+  "interactions": [
+   "read",
+   "point"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "tạp hóa"
+   ]
+  }
+ },
+ "house.sign_may": {
+  "nameVi": "Biển tiệm may",
+  "category": "architecture",
+  "group": "Biển hiệu",
+  "country": "VN",
+  "collection": "EV.House.sign_may",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   2570,
+   444,
+   783
+  ],
+  "components": [
+   "board",
+   "frame",
+   "letters",
+   "lights"
+  ],
+  "interactions": [
+   "read",
+   "point"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_tiem_may_033878cb"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_ha_l2_tailor_shop"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.sign_thuoc": {
+  "nameVi": "Biển nhà thuốc",
+  "category": "architecture",
+  "group": "Biển hiệu",
+  "country": "VN",
+  "collection": "EV.House.sign_thuoc",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   2670,
+   444,
+   783
+  ],
+  "components": [
+   "board",
+   "frame",
+   "letters",
+   "lights"
+  ],
+  "interactions": [
+   "read",
+   "point"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nha_thuoc_e3902fc2"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l2_direction"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.sign_blade": {
+  "nameVi": "Hộp đèn dọc CÀ PHÊ",
+  "category": "architecture",
+  "group": "Biển hiệu",
+  "country": "VN",
+  "collection": "EV.House.sign_blade",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   172,
+   700,
+   1900
+  ],
+  "components": [
+   "light_box",
+   "letters",
+   "brackets"
+  ],
+  "interactions": [
+   "read"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ca_phe_coffee"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.sign_cross": {
+  "nameVi": "Biển chữ thập nhà thuốc",
+  "category": "architecture",
+  "group": "Biển hiệu",
+  "country": "VN",
+  "collection": "EV.House.sign_cross",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   150,
+   780,
+   620
+  ],
+  "components": [
+   "cross",
+   "brackets"
+  ],
+  "interactions": [
+   "read"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nha_thuoc_e3902fc2"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l2_direction"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.air_con": {
+  "nameVi": "Cục nóng máy lạnh",
+  "category": "architecture",
+  "group": "Trang trí",
+  "country": "VN",
+  "collection": "EV.House.air_con",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   944,
+   456,
+   835
+  ],
+  "components": [
+   "body",
+   "fan",
+   "brackets",
+   "pipe"
+  ],
+  "interactions": [
+   "turn_on",
+   "turn_off"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_may_lanh_7b42d0af"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.laundry": {
+  "nameVi": "Sào phơi quần áo",
+  "category": "architecture",
+  "group": "Trang trí",
+  "country": "VN",
+  "collection": "EV.House.laundry",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   2106,
+   382,
+   706
+  ],
+  "components": [
+   "pole",
+   "shirts",
+   "trousers",
+   "towel"
+  ],
+  "interactions": [
+   "hang",
+   "take"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "quần áo"
+   ]
+  }
+ },
+ "house.lantern": {
+  "nameVi": "Đèn lồng treo",
+  "category": "architecture",
+  "group": "Trang trí",
+  "country": "VN",
+  "collection": "EV.House.lantern",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   375,
+   375,
+   780
+  ],
+  "components": [
+   "lantern",
+   "cord",
+   "tassel"
+  ],
+  "interactions": [
+   "turn_on"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_den_b8809616",
+    "voc_den_long_46445e38"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_ha_l1_ancient_town"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.meter": {
+  "nameVi": "Đồng hồ điện",
+  "category": "architecture",
+  "group": "Trang trí",
+  "country": "VN",
+  "collection": "EV.House.meter",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   240,
+   154,
+   1550
+  ],
+  "components": [
+   "box",
+   "dial",
+   "pipe"
+  ],
+  "interactions": [
+   "read"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_dien_0b7297c2"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.plant_shelf": {
+  "nameVi": "Kệ cây cảnh",
+  "category": "architecture",
+  "group": "Trang trí",
+  "country": "VN",
+  "collection": "EV.House.plant_shelf",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   1100,
+   524,
+   820
+  ],
+  "components": [
+   "shelf",
+   "pots",
+   "plants"
+  ],
+  "interactions": [
+   "water",
+   "move"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "cây",
+    "cây cảnh"
+   ]
+  }
+ },
+ "house.wall_lamp": {
+  "nameVi": "Đèn tường",
+  "category": "architecture",
+  "group": "Trang trí",
+  "country": "VN",
+  "collection": "EV.House.wall_lamp",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/townhouse.json",
+  "dimensionsMm": [
+   300,
+   433,
+   324
+  ],
+  "components": [
+   "bracket",
+   "shade",
+   "bulb"
+  ],
+  "interactions": [
+   "turn_on",
+   "turn_off"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_den_b8809616"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_ha_l1_ancient_town"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.counter_cafe": {
+  "nameVi": "Quầy pha chế",
+  "category": "architecture",
+  "group": "Quán cà phê",
+  "country": "VN",
+  "collection": "EV.House.counter_cafe",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/interiors.json",
+  "dimensionsMm": [
+   1900,
+   642,
+   1288
+  ],
+  "components": [
+   "counter",
+   "machine",
+   "grinder",
+   "cups",
+   "phin"
+  ],
+  "interactions": [
+   "brew",
+   "serve",
+   "order"
+  ],
+  "anchors": [
+   "counter",
+   "customer",
+   "grip",
+   "grip_left",
+   "grip_right",
+   "staff"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ca_phe_coffee",
+    "voc_quay_7b5ff707"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l3_local_market",
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.cashier": {
+  "nameVi": "Quầy thu ngân",
+  "category": "architecture",
+  "group": "Quán cà phê",
+  "country": "VN",
+  "collection": "EV.House.cashier",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/interiors.json",
+  "dimensionsMm": [
+   1150,
+   560,
+   1215
+  ],
+  "components": [
+   "counter",
+   "till",
+   "qr_stand",
+   "tip_jar"
+  ],
+  "interactions": [
+   "pay",
+   "order",
+   "give"
+  ],
+  "anchors": [
+   "counter",
+   "customer",
+   "staff"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_thanh_toan_71816be4",
+    "voc_tinh_tien_d9e8f860"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l2_pay_bill"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.shelf_cafe": {
+  "nameVi": "Kệ tường quán cà phê",
+  "category": "architecture",
+  "group": "Quán cà phê",
+  "country": "VN",
+  "collection": "EV.House.shelf_cafe",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/interiors.json",
+  "dimensionsMm": [
+   1900,
+   265,
+   1548
+  ],
+  "components": [
+   "shelves",
+   "jars",
+   "cups",
+   "plants",
+   "menu"
+  ],
+  "interactions": [
+   "take",
+   "read"
+  ],
+  "anchors": [
+   "grip",
+   "spout"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_thuc_don_menu"
+   ],
+   "propIds": [
+    "prop_menu"
+   ],
+   "lessonIds": [
+    "node_boss_a1_checkpoint",
+    "node_ha_l2_food_caolau",
+    "node_hn_l2_order_pho",
+    "node_sg_l1_cafe_intro",
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.bread_rack": {
+  "nameVi": "Kệ bánh mì",
+  "category": "architecture",
+  "group": "Tiệm bánh mì",
+  "country": "VN",
+  "collection": "EV.House.bread_rack",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/interiors.json",
+  "dimensionsMm": [
+   1380,
+   480,
+   1750
+  ],
+  "components": [
+   "frame",
+   "trays",
+   "loaves"
+  ],
+  "interactions": [
+   "take",
+   "buy"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_banh_mi_bread"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l2_order_coffee"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.kitchen_pho": {
+  "nameVi": "Bếp phở",
+  "category": "architecture",
+  "group": "Quán phở",
+  "country": "VN",
+  "collection": "EV.House.kitchen_pho",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/interiors.json",
+  "dimensionsMm": [
+   1955,
+   660,
+   2630
+  ],
+  "components": [
+   "counter",
+   "stove",
+   "stockpots",
+   "hood",
+   "bowls"
+  ],
+  "interactions": [
+   "cook",
+   "ladle",
+   "serve"
+  ],
+  "anchors": [
+   "counter",
+   "customer",
+   "grip",
+   "grip_left",
+   "grip_right",
+   "staff",
+   "surface"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_pho_c04d36ae"
+   ],
+   "propIds": [
+    "prop_pho_bowl"
+   ],
+   "lessonIds": [
+    "node_hn_l2_order_pho"
+   ],
+   "pendingWords": [
+    "bếp",
+    "nồi"
+   ]
+  }
+ },
+ "house.shelf_grocery": {
+  "nameVi": "Kệ hàng tạp hóa",
+  "category": "architecture",
+  "group": "Tạp hóa",
+  "country": "VN",
+  "collection": "EV.House.shelf_grocery",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/interiors.json",
+  "dimensionsMm": [
+   1400,
+   428,
+   1990
+  ],
+  "components": [
+   "shelves",
+   "boxes",
+   "bottles",
+   "cans"
+  ],
+  "interactions": [
+   "take",
+   "buy"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ke_ea2018d7"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": [
+    "tạp hóa"
+   ]
+  }
+ },
+ "house.snack_rack": {
+  "nameVi": "Dây bánh kẹo",
+  "category": "architecture",
+  "group": "Tạp hóa",
+  "country": "VN",
+  "collection": "EV.House.snack_rack",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/interiors.json",
+  "dimensionsMm": [
+   1500,
+   55,
+   1107
+  ],
+  "components": [
+   "rail",
+   "packets"
+  ],
+  "interactions": [
+   "take",
+   "buy"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_keo_28e573b2"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_mt_l3_coconut_candy"
+   ],
+   "pendingWords": [
+    "bánh kẹo"
+   ]
+  }
+ },
+ "house.fridge": {
+  "nameVi": "Tủ nước",
+  "category": "architecture",
+  "group": "Tạp hóa",
+  "country": "VN",
+  "collection": "EV.House.fridge",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/interiors.json",
+  "dimensionsMm": [
+   800,
+   594,
+   1860
+  ],
+  "components": [
+   "body",
+   "glass_door",
+   "bottles"
+  ],
+  "interactions": [
+   "open",
+   "take"
+  ],
+  "anchors": [
+   "handle"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nuoc_water",
+    "voc_tu_lanh_4d1398c5"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_sg_l2_order_coffee",
+    "node_sg_l3_rent_apartment"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.mannequin": {
+  "nameVi": "Ma-nơ-canh áo dài",
+  "category": "architecture",
+  "group": "Tiệm may",
+  "country": "VN",
+  "collection": "EV.House.mannequin",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/interiors.json",
+  "dimensionsMm": [
+   553,
+   408,
+   1355
+  ],
+  "components": [
+   "stand",
+   "torso",
+   "ao_dai"
+  ],
+  "interactions": [
+   "look",
+   "measure"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_ao_dai_1a52eeba"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_ha_l1_ancient_town"
+   ],
+   "pendingWords": [
+    "áo"
+   ]
+  }
+ },
+ "house.sewing_machine": {
+  "nameVi": "Bàn máy may",
+  "category": "architecture",
+  "group": "Tiệm may",
+  "country": "VN",
+  "collection": "EV.House.sewing_machine",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/interiors.json",
+  "dimensionsMm": [
+   1050,
+   540,
+   966
+  ],
+  "components": [
+   "table",
+   "machine",
+   "thread",
+   "cloth"
+  ],
+  "interactions": [
+   "sew",
+   "sit"
+  ],
+  "anchors": [
+   "needle",
+   "seat"
+  ],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "máy may"
+   ]
+  }
+ },
+ "house.cloth_shelf": {
+  "nameVi": "Kệ vải",
+  "category": "architecture",
+  "group": "Tiệm may",
+  "country": "VN",
+  "collection": "EV.House.cloth_shelf",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/interiors.json",
+  "dimensionsMm": [
+   1472,
+   510,
+   2264
+  ],
+  "components": [
+   "shelves",
+   "rolls",
+   "stacks"
+  ],
+  "interactions": [
+   "take",
+   "choose"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [
+    "voc_vai_e6e50015"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_ha_l2_tailor_shop"
+   ],
+   "pendingWords": []
+  }
+ },
+ "house.medicine_cabinet": {
+  "nameVi": "Tủ thuốc",
+  "category": "architecture",
+  "group": "Nhà thuốc",
+  "country": "VN",
+  "collection": "EV.House.medicine_cabinet",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/interiors.json",
+  "dimensionsMm": [
+   1600,
+   461,
+   2080
+  ],
+  "components": [
+   "cabinet",
+   "boxes",
+   "bottles",
+   "cross"
+  ],
+  "interactions": [
+   "open",
+   "take"
+  ],
+  "anchors": [],
+  "learning": {
+   "vocabularyIds": [],
+   "propIds": [],
+   "lessonIds": [],
+   "pendingWords": [
+    "thuốc",
+    "tủ thuốc"
+   ]
+  }
+ },
+ "house.counter_pharmacy": {
+  "nameVi": "Quầy nhà thuốc",
+  "category": "architecture",
+  "group": "Nhà thuốc",
+  "country": "VN",
+  "collection": "EV.House.counter_pharmacy",
+  "library": "assets/reference/house-v1/house-library.blend",
+  "source": "assets/source/world-v1/architecture/interiors.json",
+  "dimensionsMm": [
+   1720,
+   520,
+   1123
+  ],
+  "components": [
+   "glass_counter",
+   "boxes",
+   "scale"
+  ],
+  "interactions": [
+   "ask",
+   "buy",
+   "pay"
+  ],
+  "anchors": [
+   "counter",
+   "customer",
+   "staff"
+  ],
+  "learning": {
+   "vocabularyIds": [
+    "voc_nha_thuoc_e3902fc2"
+   ],
+   "propIds": [],
+   "lessonIds": [
+    "node_hn_l2_direction"
+   ],
+   "pendingWords": [
+    "thuốc"
+   ]
+  }
+ }
+}

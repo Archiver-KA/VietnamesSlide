@@ -507,8 +507,7 @@
       "sign",
       "wheels",
       "handle",
-      "bread",
-      "price_board"
+      "bread"
     ],
     "interactions": [
       "open",
@@ -541,11 +540,6 @@
         0.32,
         0.2,
         1.13
-      ],
-      "panel": [
-        0.555,
-        -0.3756,
-        1.52
       ]
     }
   },
@@ -2095,5 +2089,76 @@
       "carry",
       "place"
     ]
+  },
+  "phone": {
+    "name": "Điện thoại có bản đồ",
+    "group": "Dụng cụ",
+    "collection": "EV.Sidewalk.phone",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.0425,
+        -0.016875,
+        0.0
+      ],
+      [
+        0.0425,
+        0.007,
+        0.17
+      ]
+    ],
+    "components": [
+      "case",
+      "screen",
+      "route",
+      "pin"
+    ],
+    "interactions": [
+      "hold",
+      "tap",
+      "show"
+    ],
+    "anchors": {
+      "grip": [
+        0.0,
+        0.007,
+        0.06
+      ]
+    }
+  },
+  "umbrella": {
+    "name": "Ô cầm tay",
+    "group": "Dụng cụ",
+    "collection": "EV.Sidewalk.umbrella",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.5712,
+        -0.5712,
+        -0.035276
+      ],
+      [
+        0.5712,
+        0.5712,
+        1.2084
+      ]
+    ],
+    "components": [
+      "canopy",
+      "shaft",
+      "handle"
+    ],
+    "interactions": [
+      "open",
+      "close",
+      "hold"
+    ],
+    "anchors": {
+      "grip": [
+        0.0,
+        0.0,
+        0.07
+      ]
+    }
   }
 }

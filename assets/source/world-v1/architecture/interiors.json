@@ -1,8 +1,8 @@
 {
   "counter_cafe": {"name": "Quầy pha chế", "group": "Quán cà phê", "color": "136361", "components": ["counter", "machine", "grinder", "cups", "phin"], "interactions": ["brew", "serve", "order"], "props": [], "words": ["quầy", "cà phê"]},
-  "cashier": {"name": "Quầy thu ngân", "group": "Quán cà phê", "color": "B9713F", "components": ["counter", "till", "qr_stand", "tip_jar"], "interactions": ["pay", "order", "give"], "props": ["prop_wallet"], "words": ["thanh toán", "tính tiền"]},
+  "cashier": {"name": "Quầy thu ngân", "group": "Quán cà phê", "color": "B9713F", "components": ["counter", "till", "qr_stand", "tip_jar"], "interactions": ["pay", "order", "give"], "props": [], "words": ["thanh toán", "tính tiền"]},
   "shelf_cafe": {"name": "Kệ tường quán cà phê", "group": "Quán cà phê", "color": "B9713F", "components": ["shelves", "jars", "cups", "plants", "menu"], "interactions": ["take", "read"], "props": ["prop_menu"], "words": ["thực đơn"]},
-  "bread_rack": {"name": "Kệ bánh mì", "group": "Tiệm bánh mì", "components": ["frame", "trays", "loaves"], "interactions": ["take", "buy"], "props": ["prop_bakery_shelf"], "words": ["bánh mì"]},
+  "bread_rack": {"name": "Kệ bánh mì", "group": "Tiệm bánh mì", "components": ["frame", "trays", "loaves"], "interactions": ["take", "buy"], "props": [], "words": ["bánh mì"]},
   "kitchen_pho": {"name": "Bếp phở", "group": "Quán phở", "components": ["counter", "stove", "stockpots", "hood", "bowls"], "interactions": ["cook", "ladle", "serve"], "props": ["prop_pho_bowl"], "words": ["bếp", "nồi", "phở"]},
   "shelf_grocery": {"name": "Kệ hàng tạp hóa", "group": "Tạp hóa", "color": "E99C43", "components": ["shelves", "boxes", "bottles", "cans"], "interactions": ["take", "buy"], "props": [], "words": ["kệ", "tạp hóa"]},
   "snack_rack": {"name": "Dây bánh kẹo", "group": "Tạp hóa", "components": ["rail", "packets"], "interactions": ["take", "buy"], "props": [], "words": ["bánh kẹo", "kẹo"]},
@@ -10,6 +10,6 @@
   "mannequin": {"name": "Ma-nơ-canh áo dài", "group": "Tiệm may", "color": "E98AA0", "components": ["stand", "torso", "ao_dai"], "interactions": ["look", "measure"], "props": [], "words": ["áo dài", "áo"]},
   "sewing_machine": {"name": "Bàn máy may", "group": "Tiệm may", "components": ["table", "machine", "thread", "cloth"], "interactions": ["sew", "sit"], "props": [], "words": ["máy may"]},
   "cloth_shelf": {"name": "Kệ vải", "group": "Tiệm may", "color": "C98449", "components": ["shelves", "rolls", "stacks"], "interactions": ["take", "choose"], "props": [], "words": ["vải"]},
-  "medicine_cabinet": {"name": "Tủ thuốc", "group": "Nhà thuốc", "components": ["cabinet", "boxes", "bottles", "cross"], "interactions": ["open", "take"], "props": ["prop_medicine"], "words": ["tủ thuốc", "thuốc"]},
-  "counter_pharmacy": {"name": "Quầy nhà thuốc", "group": "Nhà thuốc", "components": ["glass_counter", "boxes", "scale"], "interactions": ["ask", "buy", "pay"], "props": ["prop_medicine"], "words": ["nhà thuốc", "thuốc"]}
+  "medicine_cabinet": {"name": "Tủ thuốc", "group": "Nhà thuốc", "components": ["cabinet", "boxes", "bottles", "cross"], "interactions": ["open", "take"], "props": [], "words": ["tủ thuốc", "thuốc"]},
+  "counter_pharmacy": {"name": "Quầy nhà thuốc", "group": "Nhà thuốc", "components": ["glass_counter", "boxes", "scale"], "interactions": ["ask", "buy", "pay"], "props": [], "words": ["nhà thuốc", "thuốc"]}
 }

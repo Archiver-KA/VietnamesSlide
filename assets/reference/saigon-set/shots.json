@@ -1,0 +1,444 @@
+{
+  "source": "2ced3159912df4cbabaf32fd8212b15b96475585579562aa410c08fd4001d7a0",
+  "shots": {
+    "overview": {
+      "cast": {
+        "minh": {
+          "at": [
+            -3.9732,
+            0.6388,
+            0.15
+          ],
+          "yaw": 0.9425,
+          "hipDrop": 0.0247,
+          "feetAboveSupport": 0
+        },
+        "vy": {
+          "at": [
+            -2.2905,
+            0.636,
+            0.15
+          ],
+          "yaw": -0.9425,
+          "hipDrop": 0.033,
+          "feetAboveSupport": 0
+        },
+        "phuc": {
+          "at": [
+            -1.5384,
+            0.6353,
+            0.15
+          ],
+          "yaw": 0.9425,
+          "hipDrop": 0.0053,
+          "feetAboveSupport": 0
+        },
+        "bin": {
+          "at": [
+            0.1016,
+            0.6085,
+            0.2745
+          ],
+          "yaw": -0.9425,
+          "hipDrop": 0.0,
+          "feetAboveSupport": 0.1245
+        },
+        "hanh": {
+          "at": [
+            -1.05,
+            1.75,
+            0.15
+          ],
+          "yaw": -0.3491,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        },
+        "son": {
+          "at": [
+            -5.65,
+            2.71,
+            0.15
+          ],
+          "yaw": -0.2443,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        },
+        "nam": {
+          "at": [
+            -6.33,
+            0.9,
+            0.15
+          ],
+          "yaw": 2.618,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        },
+        "nhi": {
+          "at": [
+            -5.63,
+            0.9,
+            0.15
+          ],
+          "yaw": 2.8798,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        },
+        "khoi": {
+          "at": [
+            -5.6078,
+            -4.4,
+            0.412
+          ],
+          "yaw": 1.5708,
+          "hipDrop": 0.0,
+          "feetAboveSupport": 0.156
+        },
+        "lien": {
+          "at": [
+            1.2,
+            -3.5,
+            0.0
+          ],
+          "yaw": 0.3491,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        },
+        "mi": {
+          "at": [
+            1.75,
+            -3.6,
+            0.0
+          ],
+          "yaw": 0.1745,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        }
+      },
+      "contacts": {}
+    },
+    "chao_hoi": {
+      "name": "Chào hỏi",
+      "place": "Trước quán cà phê",
+      "lessons": [
+        "node_sg_l1_cafe_intro"
+      ],
+      "practice": [],
+      "cast": {
+        "hanh": {
+          "at": [
+            -1.55,
+            1.75,
+            0.15
+          ],
+          "yaw": 0.6283,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        },
+        "minh": {
+          "at": [
+            -0.4,
+            1.7,
+            0.15
+          ],
+          "yaw": -0.6283,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        }
+      },
+      "contacts": {}
+    },
+    "gioi_thieu": {
+      "name": "Giới thiệu bản thân",
+      "place": "Bàn ghế vỉa hè",
+      "lessons": [
+        "node_sg_l1_cafe_intro"
+      ],
+      "practice": [
+        "node_hn_l1_old_quarter"
+      ],
+      "cast": {
+        "minh": {
+          "at": [
+            -3.9732,
+            0.6388,
+            0.15
+          ],
+          "yaw": 0.9425,
+          "hipDrop": 0.0247,
+          "feetAboveSupport": 0
+        },
+        "vy": {
+          "at": [
+            -2.2905,
+            0.636,
+            0.15
+          ],
+          "yaw": -0.9425,
+          "hipDrop": 0.033,
+          "feetAboveSupport": 0
+        }
+      },
+      "contacts": {}
+    },
+    "goi_ca_phe": {
+      "name": "Gọi cà phê",
+      "place": "Bàn khách",
+      "lessons": [
+        "node_sg_l2_order_coffee"
+      ],
+      "practice": [],
+      "cast": {
+        "minh": {
+          "at": [
+            0.1432,
+            0.6388,
+            0.15
+          ],
+          "yaw": -0.9425,
+          "hipDrop": 0.061,
+          "feetAboveSupport": 0
+        },
+        "vy": {
+          "at": [
+            -1.5395,
+            0.636,
+            0.15
+          ],
+          "yaw": 0.9425,
+          "hipDrop": 0.0684,
+          "feetAboveSupport": 0
+        },
+        "hanh": {
+          "at": [
+            -0.73,
+            1.32,
+            0.15
+          ],
+          "yaw": 0.1396,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        }
+      },
+      "contacts": {}
+    },
+    "thanh_toan": {
+      "name": "Thanh toán",
+      "place": "Quầy thu ngân",
+      "lessons": [
+        "node_sg_l2_pay_bill"
+      ],
+      "practice": [],
+      "cast": {
+        "hanh": {
+          "at": [
+            0.3,
+            6.42,
+            0.276
+          ],
+          "yaw": -0.384,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        },
+        "minh": {
+          "at": [
+            -0.8,
+            4.82,
+            0.276
+          ],
+          "yaw": 1.4661,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        }
+      },
+      "contacts": {}
+    },
+    "pha_phin": {
+      "name": "Pha cà phê phin",
+      "place": "Quầy pha chế",
+      "lessons": [
+        "node_sg_l3_phin_brew"
+      ],
+      "practice": [],
+      "cast": {
+        "hanh": {
+          "at": [
+            -1.42,
+            6.4,
+            0.276
+          ],
+          "yaw": 0.0,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        },
+        "minh": {
+          "at": [
+            -0.45,
+            4.88,
+            0.276
+          ],
+          "yaw": -1.7104,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        }
+      },
+      "contacts": {}
+    },
+    "mua_banh_mi": {
+      "name": "Mua bánh mì",
+      "place": "Xe bánh mì",
+      "lessons": [
+        "node_sg_l2_order_coffee"
+      ],
+      "practice": [],
+      "cast": {
+        "son": {
+          "at": [
+            -5.65,
+            2.71,
+            0.15
+          ],
+          "yaw": -0.2443,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        },
+        "minh": {
+          "at": [
+            -7.23,
+            1.55,
+            0.15
+          ],
+          "yaw": 1.2915,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        }
+      },
+      "contacts": {}
+    },
+    "hoi_duong": {
+      "name": "Hỏi đường",
+      "place": "Góc giao lộ",
+      "lessons": [],
+      "practice": [
+        "node_hn_l2_direction"
+      ],
+      "cast": {
+        "son": {
+          "at": [
+            1.75,
+            1.85,
+            0.15
+          ],
+          "yaw": -0.2793,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        },
+        "minh": {
+          "at": [
+            0.85,
+            1.7,
+            0.15
+          ],
+          "yaw": 0.733,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        }
+      },
+      "contacts": {}
+    },
+    "dat_xe": {
+      "name": "Đặt xe",
+      "place": "Điểm đón ven đường",
+      "lessons": [
+        "node_life_grab_qr"
+      ],
+      "practice": [],
+      "cast": {
+        "son": {
+          "at": [
+            -6.7269,
+            -0.62,
+            0.4354
+          ],
+          "yaw": -1.5708,
+          "hipDrop": 0.0,
+          "feetAboveSupport": 0.0754
+        },
+        "minh": {
+          "at": [
+            -7.85,
+            0.55,
+            0.15
+          ],
+          "yaw": 0.9076,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        }
+      },
+      "contacts": {}
+    },
+    "hoi_gia": {
+      "name": "Hỏi giá",
+      "place": "Tiệm tạp hóa",
+      "lessons": [
+        "node_sg_l2_pay_bill"
+      ],
+      "practice": [
+        "node_hn_l3_local_market"
+      ],
+      "cast": {
+        "lien": {
+          "at": [
+            -4.1,
+            5.08,
+            0.276
+          ],
+          "yaw": -0.1745,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        },
+        "vy": {
+          "at": [
+            -5.35,
+            4.0,
+            0.276
+          ],
+          "yaw": 0.5236,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        }
+      },
+      "contacts": {}
+    },
+    "thoi_tiet": {
+      "name": "Thời tiết",
+      "place": "Dưới mái hiên",
+      "lessons": [
+        "node_life_family_feelings"
+      ],
+      "practice": [],
+      "cast": {
+        "minh": {
+          "at": [
+            -5.75,
+            2.2,
+            0.15
+          ],
+          "yaw": 0.5236,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        },
+        "vy": {
+          "at": [
+            -4.5,
+            1.6,
+            0.15
+          ],
+          "yaw": -0.4887,
+          "hipDrop": 0,
+          "feetAboveSupport": 0
+        }
+      },
+      "contacts": {}
+    }
+  }
+}

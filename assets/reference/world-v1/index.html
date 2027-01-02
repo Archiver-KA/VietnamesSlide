@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easy Viet Studio · Phim trường Sài Gòn</title>
+<style>
+/* Family accents in light mode are exclusively step 100 of the supplied palette.
+   Neutral ink, focus and structural surfaces stay separate from accents. */
+.ev {
+  color-scheme: light;
+  --ev-paper: #fff;
+  --ev-bg: #f3f5f7;
+  --ev-raised: #fff;
+  --ev-cell: #ebebef;
+  --ev-on-soft: #121217;
+  --ev-hint: #333;
+  --ev-preview-light: #fff;
+  --ev-preview-dark: #161618;
+  --ev-ink: #121217;
+  --ev-muted: #44444f;
+  --ev-inverse: #fff;
+  --ev-purple: #e2dafb;
+  --ev-green: #dff6ea;
+  --ev-blue: #dcf3ff;
+  --ev-red: #fdd8e1;
+  --ev-yellow: #fff3d6;
+  --ev-pink: #fdddf8;
+  --ev-orange: #ffe8e1;
+  --ev-selection: var(--ev-purple);
+  --ev-note: var(--ev-yellow);
+  --ev-active: var(--ev-purple);
+  --ev-active-ink: var(--ev-ink);
+  --ev-accent-ink: var(--ev-ink);
+  --ev-glass: rgb(255 255 255 / 82%);
+  --ev-shadow: 0 8px 24px #1d242f1a;
+  --ev-blur: 26px;
+  --ev-font: -apple-system, BlinkMacSystemFont, Inter, Roboto, 'Noto Sans', sans-serif;
+  --ev-title: clamp(1.65rem, 3vw, 2.25rem);
+  --ev-body: 1rem;
+  --ev-small: 0.86rem;
+  --ev-gap: clamp(12px, 1.5vw, 22px);
+  --ev-pad: clamp(16px, 4vw, 26px);
+  --ev-card: 36px;
+  --ev-inset: 24px;
+  --ev-pill: 999px;
+  --ev-target: 48px;
+  --ev-rail: 74px;
+  --ev-safe: env(safe-area-inset-bottom, 0px);
+  --ev-max: 1500px;
+  --ev-column: 32rem;
+}
+.ev[data-theme='dark'] {
+  color-scheme: dark;
+  --ev-bg: #000;
+  --ev-paper: #161618;
+  --ev-raised: #212123;
+  --ev-cell: #2c2b30;
+  --ev-ink: #fff;
+  --ev-muted: #d1d1db;
+  --ev-inverse: #000;
+  --ev-selection: #c6b8f7;
+  --ev-note: #ffda85;
+  --ev-active: #fff;
+  --ev-active-ink: #000;
+  --ev-glass: rgb(33 33 35 / 78%);
+  --ev-shadow: 0 8px 24px #0004;
+  --ev-purple: var(--ev-raised);
+  --ev-green: var(--ev-raised);
+  --ev-red: var(--ev-raised);
+  --ev-yellow: var(--ev-raised);
+  --ev-blue: var(--ev-raised);
+  --ev-orange: var(--ev-raised);
+  --ev-pink: var(--ev-raised);
+  --ev-accent-ink: var(--ev-selection);
+  --ev-success: #84deae;
+  --ev-retry: #f98ba6;
+  --ev-info: #70d1ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+body.ev {
+  margin: 0;
+  background: var(--ev-bg);
+  color: var(--ev-ink);
+  font: var(--ev-body) / 1.5 var(--ev-font);
+}
+[hidden] {
+  display: none !important;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+  min-height: var(--ev-target);
+  border: 0;
+  background: var(--ev-paper);
+  padding: 0 16px;
+  min-width: 0;
+  max-width: 100%;
+}
+input,
+select {
+  border: 1px solid color-mix(in srgb, var(--ev-muted) 26%, transparent);
+  border-radius: 16px;
+}
+button {
+  font-weight: 650;
+  border-radius: var(--ev-pill);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+button,
+summary,
+select {
+  cursor: pointer;
+}
+button[aria-pressed='true'] {
+  background: var(--ev-active);
+  color: var(--ev-active-ink);
+}
+:focus-visible {
+  outline: 3px solid var(--ev-ink);
+  outline-offset: 2px;
+}
+button:hover {
+  box-shadow: inset 0 0 0 2px currentColor;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+h1 {
+  font-size: var(--ev-title);
+  font-weight: 800;
+}
+small,
+footer {
+  color: var(--ev-muted);
+  font-size: var(--ev-small);
+}
+article,
+dialog {
+  background: var(--ev-paper);
+  color: inherit;
+  border-radius: var(--ev-inset);
+  border: 0;
+  overflow-wrap: anywhere;
+}
+dialog::backdrop {
+  background: rgb(0 0 0/0.55);
+}
+footer {
+  padding: 24px 0;
+}
+
+main{max-width:1280px;padding:var(--ev-pad);margin:auto}
+header,.bar,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{background:var(--ev-paper);border-radius:var(--ev-inset);padding:10px 18px;font-size:1.25rem}
+header span,p{color:var(--ev-muted)}
+nav{font-size:var(--ev-body)}
+h1{margin:22px 0 6px}
+p{margin:0 0 20px}
+img{width:100%;display:block;border-radius:var(--ev-inset)}
+.bar{margin:20px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:var(--ev-gap)}
+#parts{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+article{padding:12px;display:grid;gap:5px;align-content:start;min-width:0;overflow-wrap:anywhere}
+article img{margin-bottom:8px}
+#sheets{margin-bottom:var(--ev-gap)}
+@media(max-width:580px){nav button{padding:0 10px;font-size:14px}header{padding:10px}article{padding:9px}}
+</style>
+<body class="ev">
+<main>
+<header><div><b>Easy Viet</b> <span>Studio</span></div><nav>
+<button value="set">Toàn cảnh</button><button value="shots">Góc quay</button><button value="library">Thư viện</button>
+</nav></header>
+<section id="set"><h1>Phim trường Sài Gòn</h1>
+<p>Nhà dân, tiệm tạp hóa, quán cà phê và Hẻm 18.</p>
+<img src="../saigon-set/overview.webp" alt="Toàn cảnh phim trường Sài Gòn"></section>
+<section id="shots" hidden><h1>10 góc quay</h1>
+<p>Chờ duyệt nghĩa là bài chưa dùng bối cảnh này trong giáo án.</p><div class="grid"><article><img loading="lazy" src="../saigon-set/chao_hoi.webp" alt="Chào hỏi"><b>Chào hỏi</b><span>Trước quán cà phê</span><small>Sài Gòn: Chào hỏi quán vỉa hè</small></article><article><img loading="lazy" src="../saigon-set/gioi_thieu.webp" alt="Giới thiệu bản thân"><b>Giới thiệu bản thân</b><span>Bàn ghế vỉa hè</span><small>Sài Gòn: Chào hỏi quán vỉa hè</small><small>Hà Nội: Làm quen phố cổ · chờ duyệt</small></article><article><img loading="lazy" src="../saigon-set/goi_ca_phe.webp" alt="Gọi cà phê"><b>Gọi cà phê</b><span>Bàn khách</span><small>Gọi cà phê &amp; Từ chỉ loại</small></article><article><img loading="lazy" src="../saigon-set/thanh_toan.webp" alt="Thanh toán"><b>Thanh toán</b><span>Quầy thu ngân</span><small>Tính tiền &amp; Tiền Polymer</small></article><article><img loading="lazy" src="../saigon-set/pha_phin.webp" alt="Pha cà phê phin"><b>Pha cà phê phin</b><span>Quầy pha chế</span><small>Nghệ thuật pha cà phê phin</small></article><article><img loading="lazy" src="../saigon-set/mua_banh_mi.webp" alt="Mua bánh mì"><b>Mua bánh mì</b><span>Xe bánh mì</span><small>Gọi cà phê &amp; Từ chỉ loại</small></article><article><img loading="lazy" src="../saigon-set/hoi_duong.webp" alt="Hỏi đường"><b>Hỏi đường</b><span>Góc giao lộ</span><small>Hỏi đường quanh Hồ Gươm · chờ duyệt</small></article><article><img loading="lazy" src="../saigon-set/dat_xe.webp" alt="Đặt xe"><b>Đặt xe</b><span>Điểm đón ven đường</span><small>Đặt xe công nghệ &amp; Chuyển khoản QR</small></article><article><img loading="lazy" src="../saigon-set/hoi_gia.webp" alt="Hỏi giá"><b>Hỏi giá</b><span>Tiệm tạp hóa</span><small>Tính tiền &amp; Tiền Polymer</small><small>Đi chợ truyền thống &amp; Mặc cả · chờ duyệt</small></article><article><img loading="lazy" src="../saigon-set/thoi_tiet.webp" alt="Thời tiết"><b>Thời tiết</b><span>Dưới mái hiên</span><small>Gia đình, Cảm xúc &amp; Thời tiết</small></article></div></section>
+<section id="library" hidden><h1>Thư viện Easy Viet World</h1>
+<div class="bar"><input id="search" type="search" placeholder="Tên, mã hoặc nhóm" aria-label="Tìm mẫu"><b id="total" role="status"></b></div>
+<div id="sheets" class="grid"><article><img loading="lazy" src="../street-v1/catalog.png" alt=""><b>Hạ tầng đường phố</b></article><article><img loading="lazy" src="../flora-v1/catalog.png" alt=""><b>Cây Việt Nam</b></article><article><img loading="lazy" src="../sidewalk-v1/catalog.png" alt=""><b>Đời sống vỉa hè</b></article><article><img loading="lazy" src="../vehicle-v1/catalog.png" alt=""><b>Phương tiện</b></article><article><img loading="lazy" src="../house-v1/catalog.png" alt=""><b>Nhà phố</b></article></div><div id="parts" class="grid"><article><b>Làn đường 5 × 3 m</b><span>Hạ tầng đường phố</span><small>EV.Street.road</small><small>5000 × 3000 × 110 mm</small><small>Chưa có từ liên kết</small></article><article><b>Lòng hẻm 5 × 7 m</b><span>Hạ tầng đường phố</span><small>EV.Street.alley</small><small>5000 × 7000 × 110 mm</small><small>Chưa có từ liên kết</small></article><article><b>Đường bê tông</b><span>Hạ tầng đường phố</span><small>EV.Street.concrete</small><small>2000 × 2000 × 110 mm</small><small>Chưa có từ liên kết</small></article><article><b>Vỉa hè đất nung</b><span>Hạ tầng đường phố</span><small>EV.Street.paver</small><small>1000 × 1000 × 180 mm</small><small>Chưa có từ liên kết</small></article><article><b>Vỉa hè màu cát</b><span>Hạ tầng đường phố</span><small>EV.Street.sand</small><small>1000 × 1000 × 180 mm</small><small>Chưa có từ liên kết</small></article><article><b>Bó vỉa cong trái</b><span>Hạ tầng đường phố</span><small>EV.Street.corner_l</small><small>999 × 999 × 180 mm</small><small>Chưa có từ liên kết</small></article><article><b>Bó vỉa cong phải</b><span>Hạ tầng đường phố</span><small>EV.Street.corner_r</small><small>999 × 999 × 180 mm</small><small>Chưa có từ liên kết</small></article><article><b>Bó vỉa thẳng</b><span>Hạ tầng đường phố</span><small>EV.Street.kerb</small><small>996 × 162 × 150 mm</small><small>Chưa có từ liên kết</small></article><article><b>Dốc lên hè</b><span>Hạ tầng đường phố</span><small>EV.Street.ramp</small><small>1000 × 1000 × 189 mm</small><small>Chưa có từ liên kết</small></article><article><b>Bậc thềm</b><span>Hạ tầng đường phố</span><small>EV.Street.step</small><small>1650 × 405 × 146 mm</small><small>1 từ trong giáo trình</small></article><article><b>Song thoát nước</b><span>Hạ tầng đường phố</span><small>EV.Street.drain</small><small>720 × 350 × 24 mm</small><small>Chưa có từ liên kết</small></article><article><b>Nắp cống</b><span>Hạ tầng đường phố</span><small>EV.Street.cover</small><small>736 × 736 × 28 mm</small><small>Chưa có từ liên kết</small></article><article><b>Vạch qua đường</b><span>Hạ tầng đường phố</span><small>EV.Street.crossing</small><small>2120 × 5120 × 6 mm</small><small>1 từ trong giáo trình</small></article><article><b>Vạch phân làn</b><span>Hạ tầng đường phố</span><small>EV.Street.divider</small><small>1360 × 120 × 6 mm</small><small>Chưa có từ liên kết</small></article><article><b>Vạch dừng</b><span>Hạ tầng đường phố</span><small>EV.Street.stop</small><small>220 × 2640 × 6 mm</small><small>Chưa có từ liên kết</small></article><article><b>Vạch mép đường</b><span>Hạ tầng đường phố</span><small>EV.Street.edge</small><small>1000 × 82 × 6 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cột điện</b><span>Hạ tầng đường phố</span><small>EV.Street.pole</small><small>372 × 1230 × 6251 mm</small><small>Chưa có từ liên kết</small></article><article><b>Nhịp dây 10 m</b><span>Hạ tầng đường phố</span><small>EV.Street.span</small><small>10006 × 1008 × 1928 mm</small><small>Chưa có từ liên kết</small></article><article><b>Đèn đường</b><span>Hạ tầng đường phố</span><small>EV.Street.lamp</small><small>440 × 1945 × 5055 mm</small><small>Chưa có từ liên kết</small></article><article><b>Biển hẻm</b><span>Hạ tầng đường phố</span><small>EV.Street.alley_sign</small><small>1420 × 179 × 2800 mm</small><small>Chưa có từ liên kết</small></article><article><b>Biển tên đường</b><span>Hạ tầng đường phố</span><small>EV.Street.street_sign</small><small>1420 × 179 × 2800 mm</small><small>Chưa có từ liên kết</small></article><article><b>Biển số nhà</b><span>Hạ tầng đường phố</span><small>EV.Street.number</small><small>360 × 38 × 220 mm</small><small>Chưa có từ liên kết</small></article><article><b>Biển qua đường</b><span>Hạ tầng đường phố</span><small>EV.Street.pedestrian</small><small>720 × 189 × 2880 mm</small><small>Chưa có từ liên kết</small></article><article><b>Thùng rác</b><span>Hạ tầng đường phố</span><small>EV.Street.bin</small><small>598 × 598 × 983 mm</small><small>Chưa có từ liên kết</small></article><article><b>Trụ cứu hỏa</b><span>Hạ tầng đường phố</span><small>EV.Street.hydrant</small><small>520 × 360 × 892 mm</small><small>Chưa có từ liên kết</small></article><article><b>Tủ điện</b><span>Hạ tầng đường phố</span><small>EV.Street.box</small><small>880 × 510 × 1440 mm</small><small>Chưa có từ liên kết</small></article><article><b>Bồn cây</b><span>Hạ tầng đường phố</span><small>EV.Street.bed</small><small>1320 × 940 × 647 mm</small><small>Chưa có từ liên kết</small></article><article><b>Trụ phản quang</b><span>Hạ tầng đường phố</span><small>EV.Street.post</small><small>250 × 250 × 740 mm</small><small>Chưa có từ liên kết</small></article><article><b>Hàng rào</b><span>Hạ tầng đường phố</span><small>EV.Street.fence</small><small>1510 × 130 × 1025 mm</small><small>Chưa có từ liên kết</small></article><article><b>Ghế chờ</b><span>Hạ tầng đường phố</span><small>EV.Street.bench</small><small>1650 × 588 × 925 mm</small><small>Chưa có từ liên kết</small></article><article><b>Giá để xe</b><span>Hạ tầng đường phố</span><small>EV.Street.bike</small><small>1196 × 659 × 638 mm</small><small>Chưa có từ liên kết</small></article><article><b>Gạch dẫn hướng</b><span>Hạ tầng đường phố</span><small>EV.Street.tactile</small><small>1000 × 1000 × 173 mm</small><small>Chưa có từ liên kết</small></article><article><b>Gạch cảnh báo</b><span>Hạ tầng đường phố</span><small>EV.Street.dots</small><small>1000 × 1000 × 174 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cọc tiêu</b><span>Hạ tầng đường phố</span><small>EV.Street.cone</small><small>425 × 425 × 638 mm</small><small>Chưa có từ liên kết</small></article><article><b>Biển xe buýt</b><span>Hạ tầng đường phố</span><small>EV.Street.bus</small><small>800 × 224 × 2980 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây me · Tán gọn</b><span>Cây Việt Nam</span><small>EV.Flora.me_1</small><small>2389 × 2389 × 3300 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây me · Tán xòe</b><span>Cây Việt Nam</span><small>EV.Flora.me_2</small><small>5017 × 5120 × 5800 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây me · Trĩu quả</b><span>Cây Việt Nam</span><small>EV.Flora.me_3</small><small>3488 × 3467 × 4400 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây bàng · Lá non</b><span>Cây Việt Nam</span><small>EV.Flora.bang_1</small><small>2800 × 2592 × 3350 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây bàng · Bóng mát</b><span>Cây Việt Nam</span><small>EV.Flora.bang_2</small><small>5004 × 4823 × 5200 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây bàng · Mùa thay lá</b><span>Cây Việt Nam</span><small>EV.Flora.bang_3</small><small>4233 × 3915 × 4600 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây phượng · Đầu hè</b><span>Cây Việt Nam</span><small>EV.Flora.phuong_1</small><small>3377 × 3271 × 3850 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây phượng · Nở rộ</b><span>Cây Việt Nam</span><small>EV.Flora.phuong_2</small><small>4645 × 4647 × 4700 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây phượng · Tán xanh</b><span>Cây Việt Nam</span><small>EV.Flora.phuong_3</small><small>6200 × 6075 × 5900 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây hoa sữa · Cây non</b><span>Cây Việt Nam</span><small>EV.Flora.sua_1</small><small>1516 × 1636 × 3300 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây hoa sữa · Chớm hoa</b><span>Cây Việt Nam</span><small>EV.Flora.sua_2</small><small>2594 × 2799 × 4850 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây hoa sữa · Đang mùa hoa</b><span>Cây Việt Nam</span><small>EV.Flora.sua_3</small><small>3246 × 3502 × 5350 mm</small><small>Chưa có từ liên kết</small></article><article><b>Hoa giấy · Hồng sen</b><span>Cây Việt Nam</span><small>EV.Flora.giay_1</small><small>1523 × 1579 × 1580 mm</small><small>Chưa có từ liên kết</small></article><article><b>Hoa giấy · Cam san hô</b><span>Cây Việt Nam</span><small>EV.Flora.giay_2</small><small>1298 × 1354 × 1220 mm</small><small>Chưa có từ liên kết</small></article><article><b>Hoa giấy · Trắng hồng</b><span>Cây Việt Nam</span><small>EV.Flora.giay_3</small><small>1726 × 1767 × 2150 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây chuối · Cây con</b><span>Cây Việt Nam</span><small>EV.Flora.chuoi_1</small><small>2148 × 1945 × 1620 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây chuối · Trổ buồng</b><span>Cây Việt Nam</span><small>EV.Flora.chuoi_2</small><small>3539 × 3360 × 3120 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây chuối · Bụi chuối</b><span>Cây Việt Nam</span><small>EV.Flora.chuoi_3</small><small>4305 × 4173 × 3540 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây dừa · Dừa xiêm</b><span>Cây Việt Nam</span><small>EV.Flora.dua_1</small><small>3198 × 3033 × 3840 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây dừa · Thân nghiêng</b><span>Cây Việt Nam</span><small>EV.Flora.dua_2</small><small>4667 × 4667 × 6480 mm</small><small>Chưa có từ liên kết</small></article><article><b>Cây dừa · Dừa cao</b><span>Cây Việt Nam</span><small>EV.Flora.dua_3</small><small>5237 × 5091 × 7850 mm</small><small>Chưa có từ liên kết</small></article><article><b>Khóm tre · Tre trúc</b><span>Cây Việt Nam</span><small>EV.Flora.tre_1</small><small>1370 × 1192 × 2780 mm</small><small>Chưa có từ liên kết</small></article><article><b>Khóm tre · Tre xanh</b><span>Cây Việt Nam</span><small>EV.Flora.tre_2</small><small>2599 × 2461 × 4380 mm</small><small>Chưa có từ liên kết</small></article><article><b>Khóm tre · Lũy tre</b><span>Cây Việt Nam</span><small>EV.Flora.tre_3</small><small>3725 × 3573 × 5560 mm</small><small>Chưa có từ liên kết</small></article><article><b>Trầu bà · Xanh ngọc</b><span>Cây Việt Nam</span><small>EV.Flora.trau_ba_1</small><small>735 × 662 × 470 mm</small><small>Chưa có từ liên kết</small></article><article><b>Trầu bà · Vàng chanh</b><span>Cây Việt Nam</span><small>EV.Flora.trau_ba_2</small><small>1035 × 956 × 670 mm</small><small>Chưa có từ liên kết</small></article><article><b>Trầu bà · Bụi rậm</b><span>Cây Việt Nam</span><small>EV.Flora.trau_ba_3</small><small>1393 × 1299 × 840 mm</small><small>Chưa có từ liên kết</small></article><article><b>Mai vàng · Hé nụ</b><span>Cây Việt Nam</span><small>EV.Flora.mai_1</small><small>1214 × 1129 × 1420 mm</small><small>1 từ trong giáo trình</small></article><article><b>Mai vàng · Khai xuân</b><span>Cây Việt Nam</span><small>EV.Flora.mai_2</small><small>2146 × 1899 × 1950 mm</small><small>1 từ trong giáo trình</small></article><article><b>Mai vàng · Lộc mới</b><span>Cây Việt Nam</span><small>EV.Flora.mai_3</small><small>2490 × 2223 × 2480 mm</small><small>1 từ trong giáo trình</small></article><article><b>Hoa đào · Đào phai</b><span>Cây Việt Nam</span><small>EV.Flora.dao_1</small><small>1421 × 1317 × 1480 mm</small><small>1 từ trong giáo trình</small></article><article><b>Hoa đào · Đào bích</b><span>Cây Việt Nam</span><small>EV.Flora.dao_2</small><small>1701 × 1515 × 1900 mm</small><small>1 từ trong giáo trình</small></article><article><b>Hoa đào · Đào thế</b><span>Cây Việt Nam</span><small>EV.Flora.dao_3</small><small>2539 × 2272 × 2250 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ghế đẩu nhựa đỏ</b><span>Bàn ghế</span><small>EV.Sidewalk.stool_red</small><small>414 × 374 × 271 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ghế đẩu nhựa xanh</b><span>Bàn ghế</span><small>EV.Sidewalk.stool_blue</small><small>414 × 374 × 271 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ghế đẩu nhựa cao</b><span>Bàn ghế</span><small>EV.Sidewalk.stool_tall</small><small>415 × 375 × 361 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ghế nhựa có tựa đỏ</b><span>Bàn ghế</span><small>EV.Sidewalk.chair_red</small><small>464 × 440 × 640 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ghế nhựa có tựa xanh lá</b><span>Bàn ghế</span><small>EV.Sidewalk.chair_green</small><small>464 × 440 × 640 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ghế gỗ nhỏ</b><span>Bàn ghế</span><small>EV.Sidewalk.stool_wood</small><small>400 × 332 × 250 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ghế gỗ cà phê cóc</b><span>Bàn ghế</span><small>EV.Sidewalk.chair_wood</small><small>450 × 430 × 660 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ghế xếp vải bạt</b><span>Bàn ghế</span><small>EV.Sidewalk.lounger</small><small>496 × 608 × 790 mm</small><small>1 từ trong giáo trình</small></article><article><b>Băng ghế gỗ dài</b><span>Bàn ghế</span><small>EV.Sidewalk.bench_wood</small><small>1200 × 312 × 330 mm</small><small>1 từ trong giáo trình</small></article><article><b>Bàn nhựa thấp đỏ</b><span>Bàn ghế</span><small>EV.Sidewalk.table_red</small><small>740 × 620 × 561 mm</small><small>1 từ trong giáo trình</small></article><article><b>Bàn nhựa thấp xanh</b><span>Bàn ghế</span><small>EV.Sidewalk.table_blue</small><small>740 × 620 × 561 mm</small><small>1 từ trong giáo trình</small></article><article><b>Bàn inox gấp</b><span>Bàn ghế</span><small>EV.Sidewalk.table_inox</small><small>1000 × 634 × 620 mm</small><small>1 từ trong giáo trình</small></article><article><b>Bàn cà phê cóc</b><span>Bàn ghế</span><small>EV.Sidewalk.table_coc</small><small>740 × 572 × 540 mm</small><small>1 từ trong giáo trình</small></article><article><b>Bàn tròn inox</b><span>Bàn ghế</span><small>EV.Sidewalk.table_round</small><small>794 × 794 × 620 mm</small><small>1 từ trong giáo trình</small></article><article><b>Xe bánh mì</b><span>Xe bán hàng</span><small>EV.Sidewalk.cart_banh_mi</small><small>1730 × 1083 × 2060 mm</small><small>1 từ trong giáo trình</small></article><article><b>Xe cà phê</b><span>Xe bán hàng</span><small>EV.Sidewalk.cart_ca_phe</small><small>2017 × 1063 × 2060 mm</small><small>1 từ trong giáo trình</small></article><article><b>Xe nước mía</b><span>Xe bán hàng</span><small>EV.Sidewalk.cart_nuoc_mia</small><small>2508 × 2066 × 2360 mm</small><small>Chưa có từ liên kết</small></article><article><b>Xe hủ tiếu</b><span>Xe bán hàng</span><small>EV.Sidewalk.cart_hu_tieu</small><small>1930 × 1103 × 2040 mm</small><small>Chưa có từ liên kết</small></article><article><b>Xe trái cây</b><span>Xe bán hàng</span><small>EV.Sidewalk.cart_trai_cay</small><small>2342 × 2164 × 2360 mm</small><small>1 từ trong giáo trình</small></article><article><b>Gánh hàng rong</b><span>Xe bán hàng</span><small>EV.Sidewalk.ganh</small><small>1549 × 577 × 897 mm</small><small>Chưa có từ liên kết</small></article><article><b>Ly cà phê sữa đá</b><span>Đồ uống</span><small>EV.Sidewalk.coffee_glass</small><small>78 × 78 × 176 mm</small><small>2 từ trong giáo trình</small></article><article><b>Phin cà phê trên ly</b><span>Đồ uống</span><small>EV.Sidewalk.phin</small><small>98 × 98 × 176 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ly trà đá</b><span>Đồ uống</span><small>EV.Sidewalk.tea_glass</small><small>72 × 72 × 110 mm</small><small>2 từ trong giáo trình</small></article><article><b>Bình trà</b><span>Đồ uống</span><small>EV.Sidewalk.teapot</small><small>236 × 180 × 218 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ca trà đá</b><span>Đồ uống</span><small>EV.Sidewalk.tea_jug</small><small>223 × 152 × 213 mm</small><small>1 từ trong giáo trình</small></article><article><b>Lon sữa đặc</b><span>Đồ uống</span><small>EV.Sidewalk.condensed_milk</small><small>81 × 77 × 131 mm</small><small>2 từ trong giáo trình</small></article><article><b>Bình nước 20 lít</b><span>Đồ uống</span><small>EV.Sidewalk.water_jug</small><small>315 × 343 × 965 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ổ bánh mì kẹp</b><span>Món ăn</span><small>EV.Sidewalk.banh_mi</small><small>248 × 96 × 86 mm</small><small>1 từ trong giáo trình</small></article><article><b>Giỏ bánh mì</b><span>Món ăn</span><small>EV.Sidewalk.bread_basket</small><small>410 × 410 × 193 mm</small><small>1 từ trong giáo trình</small></article><article><b>Tô hủ tiếu</b><span>Món ăn</span><small>EV.Sidewalk.hu_tieu_bowl</small><small>184 × 184 × 84 mm</small><small>Chưa có từ liên kết</small></article><article><b>Tô phở</b><span>Món ăn</span><small>EV.Sidewalk.pho_bowl</small><small>184 × 184 × 77 mm</small><small>1 từ trong giáo trình</small></article><article><b>Dĩa rau thơm</b><span>Món ăn</span><small>EV.Sidewalk.herbs</small><small>250 × 255 × 70 mm</small><small>2 từ trong giáo trình</small></article><article><b>Dĩa chanh ớt</b><span>Món ăn</span><small>EV.Sidewalk.lime_dish</small><small>140 × 140 × 50 mm</small><small>2 từ trong giáo trình</small></article><article><b>Bó mía</b><span>Trái cây</span><small>EV.Sidewalk.sugarcane</small><small>204 × 204 × 1500 mm</small><small>Chưa có từ liên kết</small></article><article><b>Dừa xiêm gọt</b><span>Trái cây</span><small>EV.Sidewalk.coconut</small><small>170 × 167 × 216 mm</small><small>1 từ trong giáo trình</small></article><article><b>Rổ xoài</b><span>Trái cây</span><small>EV.Sidewalk.mango_basket</small><small>388 × 388 × 211 mm</small><small>1 từ trong giáo trình</small></article><article><b>Nải chuối</b><span>Trái cây</span><small>EV.Sidewalk.banana_bunch</small><small>223 × 217 × 123 mm</small><small>1 từ trong giáo trình</small></article><article><b>Rổ thanh long</b><span>Trái cây</span><small>EV.Sidewalk.dragon_fruit</small><small>388 × 388 × 258 mm</small><small>1 từ trong giáo trình</small></article><article><b>Trái thơm</b><span>Trái cây</span><small>EV.Sidewalk.pineapple</small><small>147 × 145 × 271 mm</small><small>2 từ trong giáo trình</small></article><article><b>Dưa hấu cắt miếng</b><span>Trái cây</span><small>EV.Sidewalk.watermelon</small><small>415 × 252 × 190 mm</small><small>1 từ trong giáo trình</small></article><article><b>Thùng đá</b><span>Dụng cụ</span><small>EV.Sidewalk.ice_box</small><small>703 × 380 × 419 mm</small><small>1 từ trong giáo trình</small></article><article><b>Khay inox</b><span>Dụng cụ</span><small>EV.Sidewalk.tray_inox</small><small>407 × 287 × 24 mm</small><small>1 từ trong giáo trình</small></article><article><b>Hộp đũa muỗng</b><span>Dụng cụ</span><small>EV.Sidewalk.chopstick_box</small><small>137 × 86 × 241 mm</small><small>2 từ trong giáo trình</small></article><article><b>Bộ lọ gia vị</b><span>Dụng cụ</span><small>EV.Sidewalk.spice_set</small><small>260 × 122 × 195 mm</small><small>2 từ trong giáo trình</small></article><article><b>Chai nước mắm</b><span>Dụng cụ</span><small>EV.Sidewalk.fish_sauce</small><small>73 × 75 × 286 mm</small><small>1 từ trong giáo trình</small></article><article><b>Hộp khăn giấy</b><span>Dụng cụ</span><small>EV.Sidewalk.tissue</small><small>160 × 100 × 140 mm</small><small>1 từ trong giáo trình</small></article><article><b>Nồi nước lèo</b><span>Dụng cụ</span><small>EV.Sidewalk.stockpot</small><small>458 × 352 × 473 mm</small><small>Chưa có từ liên kết</small></article><article><b>Bếp gas đôi</b><span>Dụng cụ</span><small>EV.Sidewalk.gas_stove</small><small>680 × 385 × 134 mm</small><small>Chưa có từ liên kết</small></article><article><b>Bếp than</b><span>Dụng cụ</span><small>EV.Sidewalk.charcoal_stove</small><small>370 × 370 × 280 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ấm nước inox</b><span>Dụng cụ</span><small>EV.Sidewalk.kettle</small><small>288 × 220 × 273 mm</small><small>2 từ trong giáo trình</small></article><article><b>Thớt và dao</b><span>Dụng cụ</span><small>EV.Sidewalk.cutting_board</small><small>300 × 300 × 54 mm</small><small>1 từ trong giáo trình</small></article><article><b>Thau rửa chén</b><span>Dụng cụ</span><small>EV.Sidewalk.basin</small><small>490 × 490 × 205 mm</small><small>Chưa có từ liên kết</small></article><article><b>Ô che nắng</b><span>Trưng bày</span><small>EV.Sidewalk.parasol</small><small>2300 × 2300 × 2420 mm</small><small>1 từ trong giáo trình</small></article><article><b>Bảng thực đơn</b><span>Trưng bày</span><small>EV.Sidewalk.menu_board</small><small>560 × 288 × 948 mm</small><small>1 từ trong giáo trình</small></article><article><b>Bảng giá</b><span>Trưng bày</span><small>EV.Sidewalk.price_board</small><small>620 × 48 × 610 mm</small><small>2 từ trong giáo trình</small></article><article><b>Dây đèn 3 m</b><span>Trưng bày</span><small>EV.Sidewalk.string_lights</small><small>3005 × 64 × 449 mm</small><small>1 từ trong giáo trình</small></article><article><b>Nón lá</b><span>Trưng bày</span><small>EV.Sidewalk.non_la</small><small>414 × 414 × 185 mm</small><small>1 từ trong giáo trình</small></article><article><b>Thúng tre</b><span>Trưng bày</span><small>EV.Sidewalk.bamboo_basket</small><small>609 × 609 × 159 mm</small><small>2 từ trong giáo trình</small></article><article><b>Điện thoại có bản đồ</b><span>Dụng cụ</span><small>EV.Sidewalk.phone</small><small>85 × 24 × 170 mm</small><small>Chưa có từ liên kết</small></article><article><b>Ô cầm tay</b><span>Dụng cụ</span><small>EV.Sidewalk.umbrella</small><small>1142 × 1142 × 1244 mm</small><small>1 từ trong giáo trình</small></article><article><b>Xe tay ga</b><span>Xe máy</span><small>EV.Vehicle.scooter</small><small>736 × 1781 × 1275 mm</small><small>1 từ trong giáo trình</small></article><article><b>Xe số</b><span>Xe máy</span><small>EV.Vehicle.cub</small><small>736 × 1839 × 1260 mm</small><small>1 từ trong giáo trình</small></article><article><b>Xe số giao hàng</b><span>Xe máy</span><small>EV.Vehicle.cub_delivery</small><small>736 × 1839 × 1260 mm</small><small>1 từ trong giáo trình</small></article><article><b>Xe ôm công nghệ</b><span>Xe máy</span><small>EV.Vehicle.ride_hail</small><small>736 × 1781 × 1275 mm</small><small>2 từ trong giáo trình</small></article><article><b>Xe đạp</b><span>Xe đạp</span><small>EV.Vehicle.bicycle</small><small>580 × 1652 × 983 mm</small><small>Chưa có từ liên kết</small></article><article><b>Xe đạp điện</b><span>Xe đạp</span><small>EV.Vehicle.ebike</small><small>656 × 1529 × 1210 mm</small><small>Chưa có từ liên kết</small></article><article><b>Xích lô</b><span>Xe đạp</span><small>EV.Vehicle.cyclo</small><small>1010 × 1894 × 1591 mm</small><small>Chưa có từ liên kết</small></article><article><b>Taxi</b><span>Ô tô</span><small>EV.Vehicle.taxi</small><small>1890 × 3925 × 1655 mm</small><small>Chưa có từ liên kết</small></article><article><b>Xe buýt</b><span>Ô tô</span><small>EV.Vehicle.bus</small><small>2510 × 6725 × 2790 mm</small><small>1 từ trong giáo trình</small></article><article><b>Xe tải nhỏ</b><span>Ô tô</span><small>EV.Vehicle.truck</small><small>1900 × 4307 × 1785 mm</small><small>Chưa có từ liên kết</small></article><article><b>Xe ba gác</b><span>Xe máy</span><small>EV.Vehicle.ba_gac</small><small>1430 × 2909 × 1200 mm</small><small>Chưa có từ liên kết</small></article><article><b>Nón bảo hiểm</b><span>Phụ kiện</span><small>EV.Vehicle.helmet</small><small>453 × 512 × 283 mm</small><small>1 từ trong giáo trình</small></article><article><b>Nón xe ôm công nghệ</b><span>Phụ kiện</span><small>EV.Vehicle.helmet_green</small><small>453 × 512 × 283 mm</small><small>1 từ trong giáo trình</small></article><article><b>Nền nhà 3 m</b><span>Nền móng</span><small>EV.House.base_3</small><small>2990 × 4210 × 126 mm</small><small>1 từ trong giáo trình</small></article><article><b>Nền nhà 4 m</b><span>Nền móng</span><small>EV.House.base_4</small><small>3990 × 4210 × 126 mm</small><small>1 từ trong giáo trình</small></article><article><b>Tầng trệt mở 3 m</b><span>Tầng trệt</span><small>EV.House.ground_3</small><small>3030 × 4120 × 3115 mm</small><small>1 từ trong giáo trình</small></article><article><b>Tầng trệt mở 4 m</b><span>Tầng trệt</span><small>EV.House.ground_4</small><small>4030 × 4120 × 3115 mm</small><small>1 từ trong giáo trình</small></article><article><b>Tầng trệt ốp gạch 4 m</b><span>Tầng trệt</span><small>EV.House.ground_tiled_4</small><small>4030 × 4120 × 3115 mm</small><small>1 từ trong giáo trình</small></article><article><b>Tầng lầu 3 m</b><span>Tầng trên</span><small>EV.House.upper_3</small><small>3000 × 4130 × 2900 mm</small><small>1 từ trong giáo trình</small></article><article><b>Tầng lầu 4 m</b><span>Tầng trên</span><small>EV.House.upper_4</small><small>4000 × 4130 × 2900 mm</small><small>1 từ trong giáo trình</small></article><article><b>Tầng lầu ốp gạch 3 m</b><span>Tầng trên</span><small>EV.House.upper_tile_3</small><small>3000 × 4130 × 2900 mm</small><small>1 từ trong giáo trình</small></article><article><b>Tầng lầu có khung nhô 4 m</b><span>Tầng trên</span><small>EV.House.upper_bay_4</small><small>4000 × 4300 × 2900 mm</small><small>1 từ trong giáo trình</small></article><article><b>Cửa cuốn đóng 3 m</b><span>Cửa chính</span><small>EV.House.roll_down_3</small><small>2530 × 240 × 2695 mm</small><small>1 từ trong giáo trình</small></article><article><b>Cửa cuốn kéo nửa 3 m</b><span>Cửa chính</span><small>EV.House.roll_half_3</small><small>2530 × 240 × 2690 mm</small><small>1 từ trong giáo trình</small></article><article><b>Cửa cuốn mở 4 m</b><span>Cửa chính</span><small>EV.House.roll_up_4</small><small>3530 × 240 × 2690 mm</small><small>1 từ trong giáo trình</small></article><article><b>Cửa sắt kéo 3 m</b><span>Cửa chính</span><small>EV.House.gate_fold_3</small><small>2462 × 90 × 2590 mm</small><small>1 từ trong giáo trình</small></article><article><b>Cửa gỗ hai cánh</b><span>Cửa chính</span><small>EV.House.door_wood</small><small>1500 × 205 × 2320 mm</small><small>1 từ trong giáo trình</small></article><article><b>Mặt tiền kính 4 m</b><span>Cửa chính</span><small>EV.House.shopfront_4</small><small>3515 × 138 × 2608 mm</small><small>1 từ trong giáo trình</small></article><article><b>Cửa sổ lá sách</b><span>Cửa sổ</span><small>EV.House.window_louver</small><small>1300 × 349 × 1572 mm</small><small>1 từ trong giáo trình</small></article><article><b>Cửa sổ kính lùa</b><span>Cửa sổ</span><small>EV.House.window_glass</small><small>1660 × 215 × 1332 mm</small><small>1 từ trong giáo trình</small></article><article><b>Cửa sổ khung sắt</b><span>Cửa sổ</span><small>EV.House.window_cage</small><small>1546 × 523 × 1414 mm</small><small>1 từ trong giáo trình</small></article><article><b>Cửa sổ vòm</b><span>Cửa sổ</span><small>EV.House.window_arch</small><small>1340 × 210 × 1872 mm</small><small>1 từ trong giáo trình</small></article><article><b>Mảng gạch bông gió</b><span>Cửa sổ</span><small>EV.House.vent_blocks</small><small>1400 × 130 × 1400 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ban công sắt 3 m</b><span>Ban công</span><small>EV.House.balcony_iron_3</small><small>2920 × 780 × 1295 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ban công sắt 4 m</b><span>Ban công</span><small>EV.House.balcony_iron_4</small><small>3920 × 780 × 1295 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ban công tường 4 m</b><span>Ban công</span><small>EV.House.balcony_wall_4</small><small>3940 × 800 × 1201 mm</small><small>1 từ trong giáo trình</small></article><article><b>Ban công cây xanh 3 m</b><span>Ban công</span><small>EV.House.balcony_green_3</small><small>2920 × 988 × 1295 mm</small><small>1 từ trong giáo trình</small></article><article><b>Mái hiên sọc 3 m</b><span>Mái hiên</span><small>EV.House.awning_stripe_3</small><small>2901 × 1115 × 718 mm</small><small>Chưa có từ liên kết</small></article><article><b>Mái hiên sọc 4 m</b><span>Mái hiên</span><small>EV.House.awning_stripe_4</small><small>3901 × 1115 × 718 mm</small><small>Chưa có từ liên kết</small></article><article><b>Mái hiên tôn 3 m</b><span>Mái hiên</span><small>EV.House.awning_tin_3</small><small>2960 × 1232 × 727 mm</small><small>Chưa có từ liên kết</small></article><article><b>Mái hiên tôn 4 m</b><span>Mái hiên</span><small>EV.House.awning_tin_4</small><small>3959 × 1231 × 724 mm</small><small>Chưa có từ liên kết</small></article><article><b>Mái hiên bạt cuốn 4 m</b><span>Mái hiên</span><small>EV.House.awning_roll_4</small><small>3800 × 1240 × 620 mm</small><small>Chưa có từ liên kết</small></article><article><b>Sân thượng 3 m</b><span>Mái nhà</span><small>EV.House.terrace_3</small><small>3000 × 4120 × 1055 mm</small><small>1 từ trong giáo trình</small></article><article><b>Sân thượng 4 m</b><span>Mái nhà</span><small>EV.House.terrace_4</small><small>4000 × 4120 × 1055 mm</small><small>1 từ trong giáo trình</small></article><article><b>Mái ngói 3 m</b><span>Mái nhà</span><small>EV.House.roof_tile_3</small><small>3000 × 4802 × 1610 mm</small><small>Chưa có từ liên kết</small></article><article><b>Mái ngói 4 m</b><span>Mái nhà</span><small>EV.House.roof_tile_4</small><small>4000 × 4802 × 1610 mm</small><small>Chưa có từ liên kết</small></article><article><b>Mái tôn 4 m</b><span>Mái nhà</span><small>EV.House.roof_tin_4</small><small>4019 × 4859 × 1033 mm</small><small>Chưa có từ liên kết</small></article><article><b>Bồn nước inox</b><span>Mái nhà</span><small>EV.House.water_tank</small><small>1746 × 790 × 1440 mm</small><small>1 từ trong giáo trình</small></article><article><b>Biển quán cà phê</b><span>Biển hiệu</span><small>EV.House.sign_cafe</small><small>3570 × 444 × 783 mm</small><small>2 từ trong giáo trình</small></article><article><b>Biển tiệm bánh mì</b><span>Biển hiệu</span><small>EV.House.sign_banh_mi</small><small>2570 × 444 × 783 mm</small><small>1 từ trong giáo trình</small></article><article><b>Biển quán phở</b><span>Biển hiệu</span><small>EV.House.sign_pho</small><small>3370 × 444 × 783 mm</small><small>1 từ trong giáo trình</small></article><article><b>Biển tạp hóa</b><span>Biển hiệu</span><small>EV.House.sign_tap_hoa</small><small>3470 × 444 × 783 mm</small><small>Chưa có từ liên kết</small></article><article><b>Biển tiệm may</b><span>Biển hiệu</span><small>EV.House.sign_may</small><small>2570 × 444 × 783 mm</small><small>1 từ trong giáo trình</small></article><article><b>Biển nhà thuốc</b><span>Biển hiệu</span><small>EV.House.sign_thuoc</small><small>2670 × 444 × 783 mm</small><small>1 từ trong giáo trình</small></article><article><b>Hộp đèn dọc CÀ PHÊ</b><span>Biển hiệu</span><small>EV.House.sign_blade</small><small>172 × 700 × 1900 mm</small><small>1 từ trong giáo trình</small></article><article><b>Biển chữ thập nhà thuốc</b><span>Biển hiệu</span><small>EV.House.sign_cross</small><small>150 × 780 × 620 mm</small><small>1 từ trong giáo trình</small></article><article><b>Cục nóng máy lạnh</b><span>Trang trí</span><small>EV.House.air_con</small><small>944 × 456 × 835 mm</small><small>1 từ trong giáo trình</small></article><article><b>Sào phơi quần áo</b><span>Trang trí</span><small>EV.House.laundry</small><small>2106 × 382 × 706 mm</small><small>Chưa có từ liên kết</small></article><article><b>Đèn lồng treo</b><span>Trang trí</span><small>EV.House.lantern</small><small>375 × 375 × 780 mm</small><small>2 từ trong giáo trình</small></article><article><b>Đồng hồ điện</b><span>Trang trí</span><small>EV.House.meter</small><small>240 × 154 × 1550 mm</small><small>1 từ trong giáo trình</small></article><article><b>Kệ cây cảnh</b><span>Trang trí</span><small>EV.House.plant_shelf</small><small>1100 × 524 × 820 mm</small><small>Chưa có từ liên kết</small></article><article><b>Đèn tường</b><span>Trang trí</span><small>EV.House.wall_lamp</small><small>300 × 433 × 324 mm</small><small>1 từ trong giáo trình</small></article><article><b>Quầy pha chế</b><span>Quán cà phê</span><small>EV.House.counter_cafe</small><small>1900 × 642 × 1288 mm</small><small>2 từ trong giáo trình</small></article><article><b>Quầy thu ngân</b><span>Quán cà phê</span><small>EV.House.cashier</small><small>1150 × 560 × 1215 mm</small><small>2 từ trong giáo trình</small></article><article><b>Kệ tường quán cà phê</b><span>Quán cà phê</span><small>EV.House.shelf_cafe</small><small>1900 × 265 × 1548 mm</small><small>1 từ trong giáo trình</small></article><article><b>Kệ bánh mì</b><span>Tiệm bánh mì</span><small>EV.House.bread_rack</small><small>1380 × 480 × 1750 mm</small><small>1 từ trong giáo trình</small></article><article><b>Bếp phở</b><span>Quán phở</span><small>EV.House.kitchen_pho</small><small>1955 × 660 × 2630 mm</small><small>1 từ trong giáo trình</small></article><article><b>Kệ hàng tạp hóa</b><span>Tạp hóa</span><small>EV.House.shelf_grocery</small><small>1400 × 428 × 1990 mm</small><small>1 từ trong giáo trình</small></article><article><b>Dây bánh kẹo</b><span>Tạp hóa</span><small>EV.House.snack_rack</small><small>1500 × 55 × 1107 mm</small><small>1 từ trong giáo trình</small></article><article><b>Tủ nước</b><span>Tạp hóa</span><small>EV.House.fridge</small><small>800 × 594 × 1860 mm</small><small>2 từ trong giáo trình</small></article><article><b>Ma-nơ-canh áo dài</b><span>Tiệm may</span><small>EV.House.mannequin</small><small>553 × 408 × 1355 mm</small><small>1 từ trong giáo trình</small></article><article><b>Bàn máy may</b><span>Tiệm may</span><small>EV.House.sewing_machine</small><small>1050 × 540 × 966 mm</small><small>Chưa có từ liên kết</small></article><article><b>Kệ vải</b><span>Tiệm may</span><small>EV.House.cloth_shelf</small><small>1472 × 510 × 2264 mm</small><small>1 từ trong giáo trình</small></article><article><b>Tủ thuốc</b><span>Nhà thuốc</span><small>EV.House.medicine_cabinet</small><small>1600 × 461 × 2080 mm</small><small>Chưa có từ liên kết</small></article><article><b>Quầy nhà thuốc</b><span>Nhà thuốc</span><small>EV.House.counter_pharmacy</small><small>1720 × 520 × 1123 mm</small><small>1 từ trong giáo trình</small></article></div></section>
+<footer>Giai đoạn 19 đến 22 · Giữ nguyên các thư mục cạnh nhau khi chuyển máy.</footer>
+</main>
+<script>
+const byId=id=>document.getElementById(id);
+document.body.dataset.theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+const buttons=document.querySelectorAll('nav button');
+for(const button of buttons)button.onclick=()=>{
+  for(const b of buttons){
+    b.setAttribute('aria-pressed',String(b===button));
+    byId(b.value).hidden=b!==button;
+  }
+}
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('đ','d').trim();
+byId('search').oninput=()=>{
+  const query=norm(byId('search').value);
+  let count=0;
+  for(const a of byId('parts').children)count+=!(a.hidden=!norm(a.textContent).includes(query));
+  byId('sheets').hidden=!!query;
+  byId('total').textContent=count+' mẫu';
+}
+byId('search').oninput();buttons[0].click();
+</script>
+</body></html>

@@ -95,7 +95,19 @@ class Plant:
         self.rings(role, c, verts, n)
 
     def pad(
-        self, p, ray, width, c, *, normal=Z, bend=0.18, thick=0.3, tip=0.5, role="Leaves", n=10, rows=7
+        self,
+        p,
+        ray,
+        width,
+        c,
+        *,
+        normal=Z,
+        bend=0.18,
+        thick=0.3,
+        tip=0.5,
+        role="Leaves",
+        n=10,
+        rows=7,
     ):
         """A thick paddle leaf. `tip` places the widest point along the blade."""
         length = ray.length
@@ -126,7 +138,13 @@ class Plant:
         up = d.cross(side)
         n = 28
         verts = []
-        for scale, lift in ((0.55, -0.11), (0.9, -0.09), (1, 0), (0.9, 0.09), (0.5, 0.14)):
+        for scale, lift in (
+            (0.55, -0.11),
+            (0.9, -0.09),
+            (1, 0),
+            (0.9, 0.09),
+            (0.5, 0.14),
+        ):
             for i in range(n):
                 a = i * tau / n
                 x = 16 * sin(a) ** 3 / 16

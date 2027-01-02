@@ -7,7 +7,12 @@ from kit import cli, publish, sources
 from room_library import write_json
 from sidewalk_fit import measure
 
-FILES = ("furniture/chairs.json", "furniture/tables.json", "vehicles/carts.json", "props/street-food.json")
+FILES = (
+    "furniture/chairs.json",
+    "furniture/tables.json",
+    "vehicles/carts.json",
+    "props/street-food.json",
+)
 MAKE = {**sidewalk_seats.MAKE, **sidewalk_carts.MAKE, **sidewalk_goods.MAKE}
 
 

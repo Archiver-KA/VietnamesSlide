@@ -262,7 +262,9 @@ def measure(group, deps):
     return bounds(points)
 
 
-def publish(folder, family, title, specs, make, *, columns=8, tile=250, pitch=26, sheet=True):
+def publish(
+    folder, family, title, specs, make, *, columns=8, tile=250, pitch=26, sheet=True
+):
     """Build native collections, then derive every measurement from them."""
     prefix = f"EV.{family.capitalize()}."
     folder.mkdir(parents=True, exist_ok=True)
@@ -333,4 +335,3 @@ def cli(doc):
     parser.add_argument("--draft", action="store_true", help="skip the contact sheet")
     args = parser.parse_args()
     return args.folder.resolve(), args
-
