@@ -47,7 +47,8 @@ CAMERA = {"target", "yaw", "pitch", "span", "size"}
 def check(plan, catalogs, people, nodes):
     """Reject unknown IDs and impossible references before opening Blender data."""
     recipes = venues()
-    for key, v in plan["venues"].items():
+    raised = plan.get("venues", {})
+    for key, v in raised.items():
         require(key in recipes and len(v["at"]) == 3, "venue: " + key)
         refs = {r[0] for layer in LAYERS for r in recipes[key][layer]}
         require(set(v.get("skip", [])) <= refs, "skip: " + key)
@@ -56,7 +57,7 @@ def check(plan, catalogs, people, nodes):
         record(catalogs, parse(row)[0])
     ids = [s["id"] for s in plan["shots"]]
     require(len(ids) == len(set(ids)), "duplicate shot")
-    for shot in [plan["overview"], *plan["shots"]]:
+    for shot in [*filter(None, [plan.get("overview")]), *plan["shots"]]:
         cam = shot["camera"]
         require(set(cam) == CAMERA and cam["span"] > 0, "camera")
         require(all(map(number, [*cam["target"], cam["yaw"], cam["pitch"]])), "camera")
@@ -73,7 +74,7 @@ def check(plan, catalogs, people, nodes):
             require(node in nodes, "unknown lesson: " + node)
         for name in shot.get("hide", []):
             head = name.partition(".")[0]
-            require(name in items or head in plan["venues"], "hide: " + name)
+            require(name in items or head in raised, "hide: " + name)
 
 
 class Stage:
@@ -95,8 +96,9 @@ class Stage:
         self.scene.collection.children.link(g)
         return g
 
-    def dress(self):
-        world, plan = self.world, self.plan
+    def terrain(self):
+        """Paving, road and kerbs of the Saigon corner."""
+        world = self.world
         ground = self.group("Set.ground")
         foundation(Model(ground))
 
@@ -106,9 +108,13 @@ class Stage:
             world.put(ground, "street." + key, (x, y, z), yaw)
 
         layout(put)
+
+    def dress(self):
+        world, plan = self.world, self.plan
+        self.terrain()
         self.venues = {}
         recipes = venues()
-        for key, v in plan["venues"].items():
+        for key, v in plan.get("venues", {}).items():
             skip = set(v.get("skip", []))
             spec = {
                 layer: [r for r in recipes[key][layer] if r[0] not in skip]
@@ -172,7 +178,7 @@ class Stage:
 
     def hand(self, group, actor, person, spec, label):
         """Hang the prop's own grip anchor in the palm and keep it upright."""
-        ref, side = spec
+        ref, side, *turn = spec
         rec = record(self.world.catalogs, ref)
         h = person.body.height
         wrist = person.sockets[side].translation
@@ -180,7 +186,10 @@ class Stage:
         grip = Vector(rec.get("anchors", {}).get("grip", (0, 0, 0.03)))
         o = self.world.put(group, ref, (0, 0, 0), name=f"{label}.{ref}")
         o.matrix_world = (
-            actor.matrix_world @ Matrix.Translation(palm) @ Matrix.Translation(-grip)
+            actor.matrix_world
+            @ Matrix.Translation(palm)
+            @ Matrix.Rotation(radians(turn[0] if turn else 0), 4, "Z")
+            @ Matrix.Translation(-grip)
         )
 
     def protect(self, group, actor, person, paint, label):

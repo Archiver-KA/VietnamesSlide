@@ -28,6 +28,7 @@ def inventories():
     return {
         f: read(REFERENCE / folder / "inventory.json")
         for f, (folder, _) in FAMILIES.items()
+        if (REFERENCE / folder / "inventory.json").exists()
     }
 
 

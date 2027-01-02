@@ -3,5 +3,13 @@
   "flora": {"name":"Cây Việt Nam","category":"vegetation","namespace":"EV.Flora.","library":"flora-v1/flora-library.blend","sources":["flora.json"]},
   "sidewalk": {"name":"Đời sống vỉa hè","category":"sidewalk","namespace":"EV.Sidewalk.","library":"sidewalk-v1/sidewalk-library.blend","sources":["furniture/chairs.json","furniture/tables.json","vehicles/carts.json","props/street-food.json"]},
   "vehicle": {"name":"Phương tiện","category":"vehicle","namespace":"EV.Vehicle.","library":"vehicle-v1/vehicle-library.blend","sources":["vehicles/motor.json"]},
-  "house": {"name":"Nhà phố","category":"architecture","namespace":"EV.House.","library":"house-v1/house-library.blend","sources":["architecture/townhouse.json","architecture/interiors.json"]}
+  "house": {"name":"Nhà phố","category":"architecture","namespace":"EV.House.","library":"house-v1/house-library.blend","sources":["architecture/townhouse.json","architecture/interiors.json"]},
+  "study": {"name":"Học liệu","category":"learning","namespace":"EV.Study.","library":"study-v1/study-library.blend","sources":["study/props.json"],"modules":["study_parts"]},
+  "craft": {"name":"Ẩm thực, thủ công và thiên nhiên","category":"craft","namespace":"EV.Craft.","library":"craft-v1/craft-library.blend","sources":["craft/props.json"],"modules":["craft_parts"]},
+  "civic": {"name":"Công trình công cộng","category":"architecture","namespace":"EV.Civic.","library":"civic-v1/civic-library.blend","sources":["architecture/civic.json"],"modules":["civic_parts"]},
+  "trade": {"name":"Cửa hàng và nhà ở","category":"architecture","namespace":"EV.Trade.","library":"trade-v1/trade-library.blend","sources":["architecture/trade.json"],"modules":["trade_parts"]},
+  "town": {"name":"Đường phố, công viên và kênh","category":"environment","namespace":"EV.Town.","library":"town-v1/town-library.blend","sources":["environment/town.json"],"modules":["town_parts"]},
+  "heritage": {"name":"Bối cảnh địa phương","category":"environment","namespace":"EV.Heritage.","library":"heritage-v1/heritage-library.blend","sources":["environment/heritage.json"],"modules":["heritage_parts"]},
+  "water": {"name":"Bến và mặt nước","category":"environment","namespace":"EV.Water.","library":"water-v1/water-library.blend","sources":["environment/water.json"],"modules":["water_parts"]},
+  "indoor": {"name":"Nội thất bài học","category":"architecture","namespace":"EV.Indoor.","library":"indoor-v1/indoor-library.blend","sources":["architecture/indoor.json"],"modules":["indoor_parts"]}
 }

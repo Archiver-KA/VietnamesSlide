@@ -51,6 +51,8 @@ def compile_index():
                     raise ValueError(f"Duplicate asset: {family}.{key}")
                 source[key] = (name, spec)
         folder = Path(rule["library"]).parent
+        if not (REFERENCE / folder / "inventory.json").exists():
+            continue
         for key, item in read(REFERENCE / folder / "inventory.json").items():
             # Phase 17 and 18 catalogues predate the learning fields.
             name, spec = source.get(key, (rule["sources"][0], {}))
