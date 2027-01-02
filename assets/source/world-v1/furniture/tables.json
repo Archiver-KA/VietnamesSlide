@@ -1,0 +1,7 @@
+{
+  "table_red": {"name":"Bàn nhựa thấp đỏ","group":"Bàn ghế","top":[0.74,0.62,0.56],"color":"DF4A3F","components":["top","legs"],"interactions":["place","move"],"props":["prop_table"],"words":["bàn"]},
+  "table_blue": {"name":"Bàn nhựa thấp xanh","group":"Bàn ghế","top":[0.74,0.62,0.56],"color":"3B82C4","components":["top","legs"],"interactions":["place","move"],"props":["prop_table"],"words":["bàn"]},
+  "table_inox": {"name":"Bàn inox gấp","group":"Bàn ghế","top":[1.0,0.62,0.62],"color":"D5DEDC","components":["top","cross_legs","hinge"],"interactions":["place","fold","wipe"],"props":["prop_table"],"words":["bàn"]},
+  "table_coc": {"name":"Bàn cà phê cóc","group":"Bàn ghế","top":[0.74,0.58,0.54],"color":"C98449","components":["top","legs","rail"],"interactions":["place","move"],"props":["prop_table"],"words":["bàn"]},
+  "table_round": {"name":"Bàn tròn inox","group":"Bàn ghế","top":[0.78,0.78,0.62],"color":"D5DEDC","components":["top","cross_legs"],"interactions":["place","fold","wipe"],"props":["prop_table"],"words":["bàn"]}
+}

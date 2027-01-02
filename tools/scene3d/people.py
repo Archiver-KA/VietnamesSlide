@@ -122,6 +122,7 @@ class Body:
         self.arm_r = self.width * (0.495 if self.style in ("knit", "hoodie") else 0.407)
         self.hip = self.width * 0.528
         self.ankle = self.hip + 0.013
+        self.drop = 0.0
         require(
             self.cuff + 0.04
             < self.knee

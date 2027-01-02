@@ -165,10 +165,10 @@ def walk(b, bones, f):
 
 
 def sit_offset(b):
+    """Hip travel from standing to sitting. `drop` lowers it onto a low stool."""
     angle = radians(85)
-    return Vector(
-        (0, 0, -(b.waist - 0.056 - b.knee) * (1 - cos(angle)) - 0.005 * sin(angle))
-    )
+    fold = (b.waist - 0.056 - b.knee) * (1 - cos(angle)) + 0.005 * sin(angle)
+    return Vector((0, 0, -fold - b.drop))
 
 
 def cup_center(b, f):

@@ -1,0 +1,618 @@
+{
+  "mi": {
+    "stool_red": {
+      "seat": 0.27,
+      "drop": 0.0,
+      "feet": 0.1227,
+      "overhang": 0
+    },
+    "stool_blue": {
+      "seat": 0.27,
+      "drop": 0.0,
+      "feet": 0.1227,
+      "overhang": 0
+    },
+    "stool_tall": {
+      "seat": 0.36,
+      "drop": 0.0,
+      "feet": 0.2127,
+      "overhang": 0
+    },
+    "chair_red": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.1527,
+      "overhang": 0
+    },
+    "chair_green": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.1527,
+      "overhang": 0
+    },
+    "stool_wood": {
+      "seat": 0.25,
+      "drop": 0.0,
+      "feet": 0.1027,
+      "overhang": 0
+    },
+    "chair_wood": {
+      "seat": 0.31,
+      "drop": 0.0,
+      "feet": 0.1627,
+      "overhang": 0
+    },
+    "lounger": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.1527,
+      "overhang": 0
+    },
+    "bench_wood": {
+      "seat": 0.33,
+      "drop": 0.0,
+      "feet": 0.1827,
+      "overhang": 0
+    }
+  },
+  "bin": {
+    "stool_red": {
+      "seat": 0.27,
+      "drop": 0.0,
+      "feet": 0.1245,
+      "overhang": 0
+    },
+    "stool_blue": {
+      "seat": 0.27,
+      "drop": 0.0,
+      "feet": 0.1245,
+      "overhang": 0
+    },
+    "stool_tall": {
+      "seat": 0.36,
+      "drop": 0.0,
+      "feet": 0.2145,
+      "overhang": 0
+    },
+    "chair_red": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.1545,
+      "overhang": 0
+    },
+    "chair_green": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.1545,
+      "overhang": 0
+    },
+    "stool_wood": {
+      "seat": 0.25,
+      "drop": 0.0,
+      "feet": 0.1045,
+      "overhang": 0
+    },
+    "chair_wood": {
+      "seat": 0.31,
+      "drop": 0.0,
+      "feet": 0.1645,
+      "overhang": 0
+    },
+    "lounger": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.1545,
+      "overhang": 0
+    },
+    "bench_wood": {
+      "seat": 0.33,
+      "drop": 0.0,
+      "feet": 0.1845,
+      "overhang": 0
+    }
+  },
+  "nhi": {
+    "stool_red": {
+      "seat": 0.27,
+      "drop": 0.0,
+      "feet": 0.0424,
+      "overhang": 0
+    },
+    "stool_blue": {
+      "seat": 0.27,
+      "drop": 0.0,
+      "feet": 0.0424,
+      "overhang": 0
+    },
+    "stool_tall": {
+      "seat": 0.36,
+      "drop": 0.0,
+      "feet": 0.1324,
+      "overhang": 0
+    },
+    "chair_red": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0725,
+      "overhang": 0
+    },
+    "chair_green": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0725,
+      "overhang": 0
+    },
+    "stool_wood": {
+      "seat": 0.25,
+      "drop": 0.0,
+      "feet": 0.0224,
+      "overhang": 0
+    },
+    "chair_wood": {
+      "seat": 0.31,
+      "drop": 0.0,
+      "feet": 0.0825,
+      "overhang": 0
+    },
+    "lounger": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0725,
+      "overhang": 0
+    },
+    "bench_wood": {
+      "seat": 0.33,
+      "drop": 0.0,
+      "feet": 0.1024,
+      "overhang": 0
+    }
+  },
+  "nam": {
+    "stool_red": {
+      "seat": 0.27,
+      "drop": 0.0,
+      "feet": 0.0284,
+      "overhang": 0
+    },
+    "stool_blue": {
+      "seat": 0.27,
+      "drop": 0.0,
+      "feet": 0.0284,
+      "overhang": 0
+    },
+    "stool_tall": {
+      "seat": 0.36,
+      "drop": 0.0,
+      "feet": 0.1184,
+      "overhang": 0
+    },
+    "chair_red": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0584,
+      "overhang": 0
+    },
+    "chair_green": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0584,
+      "overhang": 0
+    },
+    "stool_wood": {
+      "seat": 0.25,
+      "drop": 0.0,
+      "feet": 0.0083,
+      "overhang": 0
+    },
+    "chair_wood": {
+      "seat": 0.31,
+      "drop": 0.0,
+      "feet": 0.0684,
+      "overhang": 0
+    },
+    "lounger": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0584,
+      "overhang": 0
+    },
+    "bench_wood": {
+      "seat": 0.33,
+      "drop": 0.0,
+      "feet": 0.0883,
+      "overhang": 0
+    }
+  },
+  "khoi": {
+    "stool_red": {
+      "seat": 0.2712,
+      "drop": 0.0401,
+      "feet": 0,
+      "overhang": 0
+    },
+    "stool_blue": {
+      "seat": 0.2712,
+      "drop": 0.0401,
+      "feet": 0,
+      "overhang": 0
+    },
+    "stool_tall": {
+      "seat": 0.36,
+      "drop": 0.0,
+      "feet": 0.056,
+      "overhang": 0
+    },
+    "chair_red": {
+      "seat": 0.3006,
+      "drop": 0.004,
+      "feet": 0,
+      "overhang": 0
+    },
+    "chair_green": {
+      "seat": 0.3006,
+      "drop": 0.004,
+      "feet": 0,
+      "overhang": 0
+    },
+    "stool_wood": {
+      "seat": 0.251,
+      "drop": 0.064,
+      "feet": 0,
+      "overhang": 0
+    },
+    "chair_wood": {
+      "seat": 0.31,
+      "drop": 0.0,
+      "feet": 0.006,
+      "overhang": 0
+    },
+    "lounger": {
+      "seat": 0.3007,
+      "drop": 0.0043,
+      "feet": 0,
+      "overhang": 0
+    },
+    "bench_wood": {
+      "seat": 0.33,
+      "drop": 0.0,
+      "feet": 0.026,
+      "overhang": 0
+    }
+  },
+  "vy": {
+    "stool_red": {
+      "seat": 0.2709,
+      "drop": 0.0684,
+      "feet": 0,
+      "overhang": 0
+    },
+    "stool_blue": {
+      "seat": 0.2709,
+      "drop": 0.0684,
+      "feet": 0,
+      "overhang": 0
+    },
+    "stool_tall": {
+      "seat": 0.36,
+      "drop": 0.0,
+      "feet": 0.0315,
+      "overhang": 0
+    },
+    "chair_red": {
+      "seat": 0.3008,
+      "drop": 0.033,
+      "feet": 0,
+      "overhang": 0
+    },
+    "chair_green": {
+      "seat": 0.3008,
+      "drop": 0.033,
+      "feet": 0,
+      "overhang": 0
+    },
+    "stool_wood": {
+      "seat": 0.2513,
+      "drop": 0.0902,
+      "feet": 0,
+      "overhang": 0
+    },
+    "chair_wood": {
+      "seat": 0.3105,
+      "drop": 0.0213,
+      "feet": 0,
+      "overhang": 0
+    },
+    "lounger": {
+      "seat": 0.3008,
+      "drop": 0.0331,
+      "feet": 0,
+      "overhang": 0
+    },
+    "bench_wood": {
+      "seat": 0.33,
+      "drop": 0.0,
+      "feet": 0.0015,
+      "overhang": 0
+    }
+  },
+  "minh": {
+    "stool_red": {
+      "seat": 0.2713,
+      "drop": 0.061,
+      "feet": 0,
+      "overhang": 0
+    },
+    "stool_blue": {
+      "seat": 0.2713,
+      "drop": 0.061,
+      "feet": 0,
+      "overhang": 0
+    },
+    "stool_tall": {
+      "seat": 0.36,
+      "drop": 0.0,
+      "feet": 0.0389,
+      "overhang": 0
+    },
+    "chair_red": {
+      "seat": 0.3007,
+      "drop": 0.0247,
+      "feet": 0,
+      "overhang": 0
+    },
+    "chair_green": {
+      "seat": 0.3007,
+      "drop": 0.0247,
+      "feet": 0,
+      "overhang": 0
+    },
+    "stool_wood": {
+      "seat": 0.2515,
+      "drop": 0.0834,
+      "feet": 0,
+      "overhang": 0
+    },
+    "chair_wood": {
+      "seat": 0.3118,
+      "drop": 0.0111,
+      "feet": 0,
+      "overhang": 0
+    },
+    "lounger": {
+      "seat": 0.3007,
+      "drop": 0.025,
+      "feet": 0,
+      "overhang": 0
+    },
+    "bench_wood": {
+      "seat": 0.33,
+      "drop": 0.0,
+      "feet": 0.0089,
+      "overhang": 0
+    }
+  },
+  "hanh": {
+    "stool_red": {
+      "seat": 0.27,
+      "drop": 0.0,
+      "feet": 0.0085,
+      "overhang": 0
+    },
+    "stool_blue": {
+      "seat": 0.27,
+      "drop": 0.0,
+      "feet": 0.0085,
+      "overhang": 0
+    },
+    "stool_tall": {
+      "seat": 0.36,
+      "drop": 0.0,
+      "feet": 0.0985,
+      "overhang": 0
+    },
+    "chair_red": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0384,
+      "overhang": 0
+    },
+    "chair_green": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0384,
+      "overhang": 0
+    },
+    "stool_wood": {
+      "seat": 0.2519,
+      "drop": 0.0114,
+      "feet": 0,
+      "overhang": 0
+    },
+    "chair_wood": {
+      "seat": 0.31,
+      "drop": 0.0,
+      "feet": 0.0484,
+      "overhang": 0
+    },
+    "lounger": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0385,
+      "overhang": 0
+    },
+    "bench_wood": {
+      "seat": 0.33,
+      "drop": 0.0,
+      "feet": 0.0686,
+      "overhang": 0
+    }
+  },
+  "son": {
+    "stool_red": {
+      "seat": 0.2708,
+      "drop": 0.0056,
+      "feet": 0,
+      "overhang": 0.0225
+    },
+    "stool_blue": {
+      "seat": 0.2708,
+      "drop": 0.0056,
+      "feet": 0,
+      "overhang": 0.0225
+    },
+    "stool_tall": {
+      "seat": 0.36,
+      "drop": 0.0,
+      "feet": 0.0844,
+      "overhang": 0.0225
+    },
+    "chair_red": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0242,
+      "overhang": 0
+    },
+    "chair_green": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0242,
+      "overhang": 0
+    },
+    "stool_wood": {
+      "seat": 0.2508,
+      "drop": 0.0299,
+      "feet": 0,
+      "overhang": 0.0225
+    },
+    "chair_wood": {
+      "seat": 0.31,
+      "drop": 0.0,
+      "feet": 0.0342,
+      "overhang": 0
+    },
+    "lounger": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0243,
+      "overhang": 0
+    },
+    "bench_wood": {
+      "seat": 0.33,
+      "drop": 0.0,
+      "feet": 0.0544,
+      "overhang": 0
+    }
+  },
+  "lien": {
+    "stool_red": {
+      "seat": 0.27,
+      "drop": 0.0,
+      "feet": 0.0131,
+      "overhang": 0
+    },
+    "stool_blue": {
+      "seat": 0.27,
+      "drop": 0.0,
+      "feet": 0.0131,
+      "overhang": 0
+    },
+    "stool_tall": {
+      "seat": 0.36,
+      "drop": 0.0,
+      "feet": 0.1031,
+      "overhang": 0
+    },
+    "chair_red": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0431,
+      "overhang": 0
+    },
+    "chair_green": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0431,
+      "overhang": 0
+    },
+    "stool_wood": {
+      "seat": 0.2511,
+      "drop": 0.0069,
+      "feet": 0,
+      "overhang": 0
+    },
+    "chair_wood": {
+      "seat": 0.31,
+      "drop": 0.0,
+      "feet": 0.0531,
+      "overhang": 0
+    },
+    "lounger": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0432,
+      "overhang": 0
+    },
+    "bench_wood": {
+      "seat": 0.33,
+      "drop": 0.0,
+      "feet": 0.0733,
+      "overhang": 0
+    }
+  },
+  "phuc": {
+    "stool_red": {
+      "seat": 0.2709,
+      "drop": 0.0052,
+      "feet": 0,
+      "overhang": 0
+    },
+    "stool_blue": {
+      "seat": 0.2709,
+      "drop": 0.0052,
+      "feet": 0,
+      "overhang": 0
+    },
+    "stool_tall": {
+      "seat": 0.36,
+      "drop": 0.0,
+      "feet": 0.0848,
+      "overhang": 0
+    },
+    "chair_red": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0247,
+      "overhang": 0
+    },
+    "chair_green": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0247,
+      "overhang": 0
+    },
+    "stool_wood": {
+      "seat": 0.2509,
+      "drop": 0.0296,
+      "feet": 0,
+      "overhang": 0
+    },
+    "chair_wood": {
+      "seat": 0.31,
+      "drop": 0.0,
+      "feet": 0.0347,
+      "overhang": 0
+    },
+    "lounger": {
+      "seat": 0.3,
+      "drop": 0.0,
+      "feet": 0.0248,
+      "overhang": 0
+    },
+    "bench_wood": {
+      "seat": 0.33,
+      "drop": 0.0,
+      "feet": 0.0549,
+      "overhang": 0
+    }
+  }
+}

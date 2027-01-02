@@ -43,7 +43,8 @@ def wrap(obj, b, s):
     key.value = 1
 
 
-def perform(group, rig, b, kind, poses, d, *, poles=None):
+def perform(group, rig, b, kind, poses, d, *, poles=None, start=1):
+    """Bake `poses` from frame `start`. Film stills use one frame of a later beat."""
     fabric_and_hair(group, b, walking=False)
     fit_collar(group)
     controls = face_keys(group, b)
@@ -62,7 +63,7 @@ def perform(group, rig, b, kind, poses, d, *, poles=None):
                     arch.value = 1
                 fingers.append((s, o["digit"], o.data.shape_keys.key_blocks["Curl"]))
     bones = rig.pose.bones
-    for f, pose in enumerate(poses, 1):
+    for f, pose in enumerate(poses, start):
         rotate(
             bones["Head"], f, x=pose.look * 16 + 1, y=1.7 * sin(f * 0.13), z=pose.turn
         )

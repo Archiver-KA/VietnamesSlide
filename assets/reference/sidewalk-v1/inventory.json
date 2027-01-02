@@ -1,0 +1,2099 @@
+{
+  "stool_red": {
+    "name": "Ghế đẩu nhựa đỏ",
+    "group": "Bàn ghế",
+    "collection": "EV.Sidewalk.stool_red",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.207025,
+        -0.187025,
+        0.0
+      ],
+      [
+        0.207025,
+        0.187025,
+        0.271
+      ]
+    ],
+    "components": [
+      "seat",
+      "legs",
+      "grip_slot"
+    ],
+    "interactions": [
+      "sit",
+      "stack",
+      "move"
+    ],
+    "anchors": {
+      "seat": [
+        0.0,
+        0.0,
+        0.27
+      ]
+    }
+  },
+  "stool_blue": {
+    "name": "Ghế đẩu nhựa xanh",
+    "group": "Bàn ghế",
+    "collection": "EV.Sidewalk.stool_blue",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.207025,
+        -0.187025,
+        0.0
+      ],
+      [
+        0.207025,
+        0.187025,
+        0.271
+      ]
+    ],
+    "components": [
+      "seat",
+      "legs",
+      "grip_slot"
+    ],
+    "interactions": [
+      "sit",
+      "stack",
+      "move"
+    ],
+    "anchors": {
+      "seat": [
+        0.0,
+        0.0,
+        0.27
+      ]
+    }
+  },
+  "stool_tall": {
+    "name": "Ghế đẩu nhựa cao",
+    "group": "Bàn ghế",
+    "collection": "EV.Sidewalk.stool_tall",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.207306,
+        -0.187306,
+        0.0
+      ],
+      [
+        0.207306,
+        0.187306,
+        0.361
+      ]
+    ],
+    "components": [
+      "seat",
+      "legs",
+      "grip_slot"
+    ],
+    "interactions": [
+      "sit",
+      "stack",
+      "move"
+    ],
+    "anchors": {
+      "seat": [
+        0.0,
+        0.0,
+        0.36
+      ]
+    }
+  },
+  "chair_red": {
+    "name": "Ghế nhựa có tựa đỏ",
+    "group": "Bàn ghế",
+    "collection": "EV.Sidewalk.chair_red",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.232158,
+        -0.197158,
+        0.0
+      ],
+      [
+        0.232158,
+        0.243,
+        0.64
+      ]
+    ],
+    "components": [
+      "seat",
+      "legs",
+      "back"
+    ],
+    "interactions": [
+      "sit",
+      "stack",
+      "move"
+    ],
+    "anchors": {
+      "seat": [
+        0.0,
+        0.0,
+        0.3
+      ]
+    }
+  },
+  "chair_green": {
+    "name": "Ghế nhựa có tựa xanh lá",
+    "group": "Bàn ghế",
+    "collection": "EV.Sidewalk.chair_green",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.232158,
+        -0.197158,
+        0.0
+      ],
+      [
+        0.232158,
+        0.243,
+        0.64
+      ]
+    ],
+    "components": [
+      "seat",
+      "legs",
+      "back"
+    ],
+    "interactions": [
+      "sit",
+      "stack",
+      "move"
+    ],
+    "anchors": {
+      "seat": [
+        0.0,
+        0.0,
+        0.3
+      ]
+    }
+  },
+  "stool_wood": {
+    "name": "Ghế gỗ nhỏ",
+    "group": "Bàn ghế",
+    "collection": "EV.Sidewalk.stool_wood",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.2,
+        -0.166,
+        0.0
+      ],
+      [
+        0.2,
+        0.166,
+        0.25
+      ]
+    ],
+    "components": [
+      "seat",
+      "legs",
+      "rail"
+    ],
+    "interactions": [
+      "sit",
+      "move"
+    ],
+    "anchors": {
+      "seat": [
+        0.0,
+        0.0,
+        0.25
+      ]
+    }
+  },
+  "chair_wood": {
+    "name": "Ghế gỗ cà phê cóc",
+    "group": "Bàn ghế",
+    "collection": "EV.Sidewalk.chair_wood",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.225,
+        -0.186,
+        0.0
+      ],
+      [
+        0.225,
+        0.243823,
+        0.66
+      ]
+    ],
+    "components": [
+      "seat",
+      "legs",
+      "back"
+    ],
+    "interactions": [
+      "sit",
+      "move"
+    ],
+    "anchors": {
+      "seat": [
+        0.0,
+        0.0,
+        0.31
+      ]
+    }
+  },
+  "lounger": {
+    "name": "Ghế xếp vải bạt",
+    "group": "Bàn ghế",
+    "collection": "EV.Sidewalk.lounger",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.248,
+        -0.224989,
+        0.003
+      ],
+      [
+        0.248,
+        0.383,
+        0.793
+      ]
+    ],
+    "components": [
+      "canvas",
+      "frame",
+      "hinge"
+    ],
+    "interactions": [
+      "sit",
+      "fold"
+    ],
+    "anchors": {
+      "seat": [
+        0.0,
+        0.0,
+        0.3
+      ]
+    }
+  },
+  "bench_wood": {
+    "name": "Băng ghế gỗ dài",
+    "group": "Bàn ghế",
+    "collection": "EV.Sidewalk.bench_wood",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.6,
+        -0.156,
+        0.0
+      ],
+      [
+        0.6,
+        0.156,
+        0.33
+      ]
+    ],
+    "components": [
+      "seat",
+      "legs"
+    ],
+    "interactions": [
+      "sit",
+      "move"
+    ],
+    "anchors": {
+      "seat": [
+        -0.3,
+        0.0,
+        0.33
+      ],
+      "seat2": [
+        0.3,
+        0.0,
+        0.33
+      ]
+    }
+  },
+  "table_red": {
+    "name": "Bàn nhựa thấp đỏ",
+    "group": "Bàn ghế",
+    "collection": "EV.Sidewalk.table_red",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.37,
+        -0.31,
+        0.0
+      ],
+      [
+        0.37,
+        0.31,
+        0.561
+      ]
+    ],
+    "components": [
+      "top",
+      "legs"
+    ],
+    "interactions": [
+      "place",
+      "move"
+    ],
+    "anchors": {
+      "surface": [
+        0.0,
+        0.0,
+        0.56
+      ]
+    }
+  },
+  "table_blue": {
+    "name": "Bàn nhựa thấp xanh",
+    "group": "Bàn ghế",
+    "collection": "EV.Sidewalk.table_blue",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.37,
+        -0.31,
+        0.0
+      ],
+      [
+        0.37,
+        0.31,
+        0.561
+      ]
+    ],
+    "components": [
+      "top",
+      "legs"
+    ],
+    "interactions": [
+      "place",
+      "move"
+    ],
+    "anchors": {
+      "surface": [
+        0.0,
+        0.0,
+        0.56
+      ]
+    }
+  },
+  "table_inox": {
+    "name": "Bàn inox gấp",
+    "group": "Bàn ghế",
+    "collection": "EV.Sidewalk.table_inox",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.5,
+        -0.317,
+        0.0
+      ],
+      [
+        0.5,
+        0.317,
+        0.62
+      ]
+    ],
+    "components": [
+      "top",
+      "cross_legs",
+      "hinge"
+    ],
+    "interactions": [
+      "place",
+      "fold",
+      "wipe"
+    ],
+    "anchors": {
+      "surface": [
+        0.0,
+        0.0,
+        0.62
+      ]
+    }
+  },
+  "table_coc": {
+    "name": "Bàn cà phê cóc",
+    "group": "Bàn ghế",
+    "collection": "EV.Sidewalk.table_coc",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.37,
+        -0.286,
+        0.0
+      ],
+      [
+        0.37,
+        0.286,
+        0.54
+      ]
+    ],
+    "components": [
+      "top",
+      "legs",
+      "rail"
+    ],
+    "interactions": [
+      "place",
+      "move"
+    ],
+    "anchors": {
+      "surface": [
+        0.0,
+        0.0,
+        0.54
+      ]
+    }
+  },
+  "table_round": {
+    "name": "Bàn tròn inox",
+    "group": "Bàn ghế",
+    "collection": "EV.Sidewalk.table_round",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.397,
+        -0.397,
+        0.0
+      ],
+      [
+        0.397,
+        0.397,
+        0.62
+      ]
+    ],
+    "components": [
+      "top",
+      "cross_legs"
+    ],
+    "interactions": [
+      "place",
+      "fold",
+      "wipe"
+    ],
+    "anchors": {
+      "surface": [
+        0.0,
+        0.0,
+        0.62
+      ]
+    }
+  },
+  "cart_banh_mi": {
+    "name": "Xe bánh mì",
+    "group": "Xe bán hàng",
+    "collection": "EV.Sidewalk.cart_banh_mi",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.8355,
+        -0.583,
+        0.0
+      ],
+      [
+        0.894,
+        0.5,
+        2.06
+      ]
+    ],
+    "components": [
+      "body",
+      "glass_case",
+      "roof",
+      "sign",
+      "wheels",
+      "handle",
+      "bread",
+      "price_board"
+    ],
+    "interactions": [
+      "open",
+      "take",
+      "buy",
+      "push"
+    ],
+    "anchors": {
+      "handle": [
+        0.875,
+        0.0,
+        0.94
+      ],
+      "counter": [
+        0.0,
+        0.0,
+        0.94
+      ],
+      "vendor": [
+        0.0,
+        0.72,
+        0.0
+      ],
+      "customer": [
+        0.0,
+        -0.89,
+        0.0
+      ],
+      "grip": [
+        0.32,
+        0.2,
+        1.13
+      ],
+      "panel": [
+        0.555,
+        -0.3756,
+        1.52
+      ]
+    }
+  },
+  "cart_ca_phe": {
+    "name": "Xe cà phê",
+    "group": "Xe bán hàng",
+    "collection": "EV.Sidewalk.cart_ca_phe",
+    "mount": "floor",
+    "bounds": [
+      [
+        -1.1232,
+        -0.573,
+        0.0
+      ],
+      [
+        0.894,
+        0.49,
+        2.06
+      ]
+    ],
+    "components": [
+      "body",
+      "counter",
+      "roof",
+      "sign",
+      "wheels",
+      "handle",
+      "phin",
+      "glasses"
+    ],
+    "interactions": [
+      "brew",
+      "pour",
+      "buy",
+      "push"
+    ],
+    "anchors": {
+      "handle": [
+        0.875,
+        0.0,
+        0.94
+      ],
+      "counter": [
+        0.0,
+        0.0,
+        0.94
+      ],
+      "vendor": [
+        0.0,
+        0.71,
+        0.0
+      ],
+      "customer": [
+        0.0,
+        -0.88,
+        0.0
+      ],
+      "grip": [
+        0.05,
+        -0.14,
+        1.19725
+      ],
+      "spout": [
+        0.22552,
+        -0.12239,
+        1.09225
+      ],
+      "grip_left": [
+        -0.975,
+        -0.2735,
+        0.1872
+      ],
+      "grip_right": [
+        -0.975,
+        0.2335,
+        0.1872
+      ]
+    }
+  },
+  "cart_nuoc_mia": {
+    "name": "Xe nước mía",
+    "group": "Xe bán hàng",
+    "collection": "EV.Sidewalk.cart_nuoc_mia",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.955,
+        -0.852868,
+        0.0
+      ],
+      [
+        1.552868,
+        1.212868,
+        2.36
+      ]
+    ],
+    "components": [
+      "body",
+      "press",
+      "flywheel",
+      "canes",
+      "glasses",
+      "wheels",
+      "sign"
+    ],
+    "interactions": [
+      "press",
+      "pour",
+      "buy",
+      "push"
+    ],
+    "anchors": {
+      "handle": [
+        0.85,
+        0.0,
+        0.9
+      ],
+      "counter": [
+        0.0,
+        0.0,
+        0.9
+      ],
+      "vendor": [
+        0.0,
+        0.71,
+        0.0
+      ],
+      "customer": [
+        0.0,
+        -0.88,
+        0.0
+      ],
+      "crank": [
+        0.3,
+        0.02,
+        1.43
+      ]
+    }
+  },
+  "cart_hu_tieu": {
+    "name": "Xe hủ tiếu",
+    "group": "Xe bán hàng",
+    "collection": "EV.Sidewalk.cart_hu_tieu",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.9355,
+        -0.593,
+        0.0
+      ],
+      [
+        0.994,
+        0.51,
+        2.04
+      ]
+    ],
+    "components": [
+      "body",
+      "stockpot",
+      "glass_case",
+      "roof",
+      "sign",
+      "wheels",
+      "bowls"
+    ],
+    "interactions": [
+      "ladle",
+      "serve",
+      "buy",
+      "push"
+    ],
+    "anchors": {
+      "handle": [
+        0.975,
+        0.0,
+        0.84
+      ],
+      "counter": [
+        0.0,
+        0.0,
+        0.84
+      ],
+      "vendor": [
+        0.0,
+        0.73,
+        0.0
+      ],
+      "customer": [
+        0.0,
+        -0.9,
+        0.0
+      ],
+      "grip_left": [
+        -0.7058,
+        0.02,
+        0.9605
+      ],
+      "grip_right": [
+        -0.2942,
+        0.02,
+        0.9605
+      ],
+      "surface": [
+        -0.13,
+        -0.25,
+        0.903
+      ],
+      "grip": [
+        0.5,
+        -0.24,
+        1.0205
+      ]
+    }
+  },
+  "cart_trai_cay": {
+    "name": "Xe trái cây",
+    "group": "Xe bán hàng",
+    "collection": "EV.Sidewalk.cart_trai_cay",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.7,
+        -0.86178,
+        0.0
+      ],
+      [
+        1.64178,
+        1.30178,
+        2.36
+      ]
+    ],
+    "components": [
+      "body",
+      "ice_tray",
+      "fruit",
+      "parasol",
+      "wheels",
+      "sign"
+    ],
+    "interactions": [
+      "take",
+      "cut",
+      "weigh",
+      "buy",
+      "push"
+    ],
+    "anchors": {
+      "handle": [
+        0.9,
+        0.0,
+        0.84
+      ],
+      "counter": [
+        0.0,
+        0.0,
+        0.84
+      ],
+      "vendor": [
+        0.0,
+        0.73,
+        0.0
+      ],
+      "customer": [
+        0.0,
+        -0.9,
+        0.0
+      ],
+      "grip": [
+        0.4927,
+        0.01602,
+        0.9765
+      ]
+    }
+  },
+  "ganh": {
+    "name": "Gánh hàng rong",
+    "group": "Xe bán hàng",
+    "collection": "EV.Sidewalk.ganh",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.77435,
+        -0.30286,
+        0.001685
+      ],
+      [
+        0.77435,
+        0.27435,
+        0.898967
+      ]
+    ],
+    "components": [
+      "shoulder_pole",
+      "frames",
+      "baskets",
+      "fruit",
+      "non_la"
+    ],
+    "interactions": [
+      "lift",
+      "carry",
+      "place",
+      "buy"
+    ],
+    "anchors": {
+      "grip": [
+        0.45637,
+        0.03224,
+        0.27
+      ],
+      "head": [
+        0.0,
+        -0.1,
+        0.0708
+      ],
+      "shoulder": [
+        0.0,
+        0.0,
+        0.9
+      ],
+      "basket_left": [
+        -0.5,
+        0.0,
+        0.17
+      ],
+      "basket_right": [
+        0.5,
+        0.0,
+        0.17
+      ]
+    }
+  },
+  "coffee_glass": {
+    "name": "Ly cà phê sữa đá",
+    "group": "Đồ uống",
+    "collection": "EV.Sidewalk.coffee_glass",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.039,
+        -0.039,
+        0.0
+      ],
+      [
+        0.039,
+        0.039,
+        0.175638
+      ]
+    ],
+    "components": [
+      "glass",
+      "milk_layer",
+      "coffee_layer",
+      "ice",
+      "straw"
+    ],
+    "interactions": [
+      "hold",
+      "stir",
+      "drink"
+    ],
+    "anchors": {
+      "grip": [
+        0.0,
+        0.0,
+        0.065
+      ]
+    }
+  },
+  "phin": {
+    "name": "Phin cà phê trên ly",
+    "group": "Đồ uống",
+    "collection": "EV.Sidewalk.phin",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.049,
+        -0.049,
+        0.0
+      ],
+      [
+        0.049,
+        0.049,
+        0.176
+      ]
+    ],
+    "components": [
+      "lid",
+      "chamber",
+      "plate",
+      "glass",
+      "milk_layer"
+    ],
+    "interactions": [
+      "open",
+      "pour",
+      "wait"
+    ],
+    "anchors": {
+      "grip": [
+        0.0,
+        0.0,
+        0.13
+      ]
+    }
+  },
+  "tea_glass": {
+    "name": "Ly trà đá",
+    "group": "Đồ uống",
+    "collection": "EV.Sidewalk.tea_glass",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.036,
+        -0.036,
+        0.0
+      ],
+      [
+        0.036,
+        0.036,
+        0.11
+      ]
+    ],
+    "components": [
+      "glass",
+      "tea",
+      "ice"
+    ],
+    "interactions": [
+      "hold",
+      "drink"
+    ],
+    "anchors": {
+      "grip": [
+        0.0,
+        0.0,
+        0.055
+      ]
+    }
+  },
+  "teapot": {
+    "name": "Bình trà",
+    "group": "Đồ uống",
+    "collection": "EV.Sidewalk.teapot",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.09,
+        -0.09,
+        0.0
+      ],
+      [
+        0.146201,
+        0.09,
+        0.218411
+      ]
+    ],
+    "components": [
+      "body",
+      "lid",
+      "spout",
+      "handle"
+    ],
+    "interactions": [
+      "hold",
+      "pour",
+      "open"
+    ],
+    "anchors": {
+      "grip": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "spout": [
+        0.138,
+        0.0,
+        0.122
+      ]
+    }
+  },
+  "tea_jug": {
+    "name": "Ca trà đá",
+    "group": "Đồ uống",
+    "collection": "EV.Sidewalk.tea_jug",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.076,
+        -0.076,
+        0.0
+      ],
+      [
+        0.146599,
+        0.076,
+        0.213
+      ]
+    ],
+    "components": [
+      "jug",
+      "tea",
+      "lid",
+      "handle"
+    ],
+    "interactions": [
+      "hold",
+      "pour"
+    ],
+    "anchors": {
+      "grip": [
+        0.122,
+        0.0,
+        0.115
+      ]
+    }
+  },
+  "condensed_milk": {
+    "name": "Lon sữa đặc",
+    "group": "Đồ uống",
+    "collection": "EV.Sidewalk.condensed_milk",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.0383,
+        -0.0383,
+        0.0
+      ],
+      [
+        0.042636,
+        0.0383,
+        0.130974
+      ]
+    ],
+    "components": [
+      "can",
+      "label",
+      "spoon"
+    ],
+    "interactions": [
+      "open",
+      "pour"
+    ]
+  },
+  "water_jug": {
+    "name": "Bình nước 20 lít",
+    "group": "Đồ uống",
+    "collection": "EV.Sidewalk.water_jug",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.157563,
+        -0.185,
+        0.0
+      ],
+      [
+        0.157563,
+        0.157563,
+        0.965
+      ]
+    ],
+    "components": [
+      "bottle",
+      "stand",
+      "tap"
+    ],
+    "interactions": [
+      "pour",
+      "replace"
+    ]
+  },
+  "banh_mi": {
+    "name": "Ổ bánh mì kẹp",
+    "group": "Món ăn",
+    "collection": "EV.Sidewalk.banh_mi",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.12,
+        -0.048001,
+        -0.001208
+      ],
+      [
+        0.127985,
+        0.048001,
+        0.08431
+      ]
+    ],
+    "components": [
+      "bread",
+      "filling",
+      "paper"
+    ],
+    "interactions": [
+      "take",
+      "give",
+      "eat"
+    ],
+    "anchors": {
+      "grip": [
+        0.06,
+        0.0,
+        0.03
+      ]
+    }
+  },
+  "bread_basket": {
+    "name": "Giỏ bánh mì",
+    "group": "Món ăn",
+    "collection": "EV.Sidewalk.bread_basket",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.2048,
+        -0.2048,
+        0.0
+      ],
+      [
+        0.2048,
+        0.2048,
+        0.19328
+      ]
+    ],
+    "components": [
+      "basket",
+      "bread"
+    ],
+    "interactions": [
+      "take",
+      "refill"
+    ]
+  },
+  "hu_tieu_bowl": {
+    "name": "Tô hủ tiếu",
+    "group": "Món ăn",
+    "collection": "EV.Sidewalk.hu_tieu_bowl",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.092,
+        -0.092,
+        0.0
+      ],
+      [
+        0.092,
+        0.092,
+        0.083723
+      ]
+    ],
+    "components": [
+      "bowl",
+      "broth",
+      "noodles",
+      "shrimp",
+      "herbs"
+    ],
+    "interactions": [
+      "serve",
+      "eat"
+    ],
+    "anchors": {
+      "surface": [
+        0.0,
+        0.0,
+        0.07
+      ]
+    }
+  },
+  "pho_bowl": {
+    "name": "Tô phở",
+    "group": "Món ăn",
+    "collection": "EV.Sidewalk.pho_bowl",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.092,
+        -0.092,
+        0.0
+      ],
+      [
+        0.092,
+        0.092,
+        0.076592
+      ]
+    ],
+    "components": [
+      "bowl",
+      "broth",
+      "noodles",
+      "beef",
+      "onion"
+    ],
+    "interactions": [
+      "serve",
+      "eat"
+    ],
+    "anchors": {
+      "surface": [
+        0.0,
+        0.0,
+        0.07
+      ]
+    }
+  },
+  "herbs": {
+    "name": "Dĩa rau thơm",
+    "group": "Món ăn",
+    "collection": "EV.Sidewalk.herbs",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.125,
+        -0.130466,
+        0.0
+      ],
+      [
+        0.125,
+        0.125,
+        0.070097
+      ]
+    ],
+    "components": [
+      "plate",
+      "leaves",
+      "sprouts"
+    ],
+    "interactions": [
+      "take",
+      "serve"
+    ]
+  },
+  "lime_dish": {
+    "name": "Dĩa chanh ớt",
+    "group": "Món ăn",
+    "collection": "EV.Sidewalk.lime_dish",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.07,
+        -0.07,
+        0.0
+      ],
+      [
+        0.07,
+        0.07,
+        0.049969
+      ]
+    ],
+    "components": [
+      "dish",
+      "lime",
+      "chilli"
+    ],
+    "interactions": [
+      "take",
+      "squeeze"
+    ]
+  },
+  "sugarcane": {
+    "name": "Bó mía",
+    "group": "Trái cây",
+    "collection": "EV.Sidewalk.sugarcane",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.102,
+        -0.102,
+        -0.000161
+      ],
+      [
+        0.102,
+        0.102,
+        1.500152
+      ]
+    ],
+    "components": [
+      "canes",
+      "tie"
+    ],
+    "interactions": [
+      "take",
+      "press"
+    ]
+  },
+  "coconut": {
+    "name": "Dừa xiêm gọt",
+    "group": "Trái cây",
+    "collection": "EV.Sidewalk.coconut",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.085,
+        -0.083709,
+        0.0
+      ],
+      [
+        0.085,
+        0.083709,
+        0.215846
+      ]
+    ],
+    "components": [
+      "husk",
+      "opening",
+      "straw"
+    ],
+    "interactions": [
+      "hold",
+      "drink"
+    ],
+    "anchors": {
+      "grip": [
+        0.0,
+        0.0,
+        0.075
+      ]
+    }
+  },
+  "mango_basket": {
+    "name": "Rổ xoài",
+    "group": "Trái cây",
+    "collection": "EV.Sidewalk.mango_basket",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.19375,
+        -0.19375,
+        0.0
+      ],
+      [
+        0.19375,
+        0.19375,
+        0.210568
+      ]
+    ],
+    "components": [
+      "basket",
+      "fruit"
+    ],
+    "interactions": [
+      "take",
+      "count",
+      "weigh"
+    ]
+  },
+  "banana_bunch": {
+    "name": "Nải chuối",
+    "group": "Trái cây",
+    "collection": "EV.Sidewalk.banana_bunch",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.111365,
+        -0.157028,
+        0.019493
+      ],
+      [
+        0.111365,
+        0.060348,
+        0.142
+      ]
+    ],
+    "components": [
+      "hand",
+      "fingers"
+    ],
+    "interactions": [
+      "take",
+      "count"
+    ],
+    "anchors": {
+      "grip": [
+        0.0,
+        0.035,
+        0.13
+      ]
+    }
+  },
+  "dragon_fruit": {
+    "name": "Rổ thanh long",
+    "group": "Trái cây",
+    "collection": "EV.Sidewalk.dragon_fruit",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.19375,
+        -0.19375,
+        0.0
+      ],
+      [
+        0.19375,
+        0.19375,
+        0.25784
+      ]
+    ],
+    "components": [
+      "basket",
+      "fruit"
+    ],
+    "interactions": [
+      "take",
+      "count",
+      "weigh"
+    ]
+  },
+  "pineapple": {
+    "name": "Trái thơm",
+    "group": "Trái cây",
+    "collection": "EV.Sidewalk.pineapple",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.073339,
+        -0.072489,
+        0.0
+      ],
+      [
+        0.073437,
+        0.072489,
+        0.271426
+      ]
+    ],
+    "components": [
+      "fruit",
+      "crown"
+    ],
+    "interactions": [
+      "take",
+      "peel"
+    ],
+    "anchors": {
+      "grip": [
+        0.0,
+        0.0,
+        0.2
+      ]
+    }
+  },
+  "watermelon": {
+    "name": "Dưa hấu cắt miếng",
+    "group": "Trái cây",
+    "collection": "EV.Sidewalk.watermelon",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.215,
+        -0.12,
+        0.0
+      ],
+      [
+        0.2,
+        0.1325,
+        0.19
+      ]
+    ],
+    "components": [
+      "whole",
+      "half",
+      "slice"
+    ],
+    "interactions": [
+      "take",
+      "cut"
+    ]
+  },
+  "ice_box": {
+    "name": "Thùng đá",
+    "group": "Dụng cụ",
+    "collection": "EV.Sidewalk.ice_box",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.351399,
+        -0.19,
+        0.0
+      ],
+      [
+        0.351399,
+        0.19,
+        0.419
+      ]
+    ],
+    "components": [
+      "body",
+      "lid",
+      "handle",
+      "ice"
+    ],
+    "interactions": [
+      "open",
+      "take",
+      "carry"
+    ],
+    "anchors": {
+      "grip_left": [
+        -0.325,
+        0.0,
+        0.24
+      ],
+      "grip_right": [
+        0.325,
+        0.0,
+        0.24
+      ]
+    }
+  },
+  "tray_inox": {
+    "name": "Khay inox",
+    "group": "Dụng cụ",
+    "collection": "EV.Sidewalk.tray_inox",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.2035,
+        -0.1435,
+        0.0
+      ],
+      [
+        0.2035,
+        0.1435,
+        0.0245
+      ]
+    ],
+    "components": [
+      "tray"
+    ],
+    "interactions": [
+      "hold",
+      "serve"
+    ],
+    "anchors": {
+      "grip_left": [
+        -0.196,
+        0.0,
+        0.016
+      ],
+      "grip_right": [
+        0.196,
+        0.0,
+        0.016
+      ]
+    }
+  },
+  "chopstick_box": {
+    "name": "Hộp đũa muỗng",
+    "group": "Dụng cụ",
+    "collection": "EV.Sidewalk.chopstick_box",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.06575,
+        -0.04325,
+        0.0
+      ],
+      [
+        0.071,
+        0.04325,
+        0.241094
+      ]
+    ],
+    "components": [
+      "box",
+      "chopsticks",
+      "spoons"
+    ],
+    "interactions": [
+      "take",
+      "refill"
+    ]
+  },
+  "spice_set": {
+    "name": "Bộ lọ gia vị",
+    "group": "Dụng cụ",
+    "collection": "EV.Sidewalk.spice_set",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.13,
+        -0.061217,
+        0.0
+      ],
+      [
+        0.13,
+        0.061217,
+        0.194755
+      ]
+    ],
+    "components": [
+      "caddy",
+      "chilli_jar",
+      "sauce_bottle",
+      "pepper"
+    ],
+    "interactions": [
+      "take",
+      "pour"
+    ],
+    "anchors": {
+      "grip": [
+        0.0,
+        0.0,
+        0.19
+      ]
+    }
+  },
+  "fish_sauce": {
+    "name": "Chai nước mắm",
+    "group": "Dụng cụ",
+    "collection": "EV.Sidewalk.fish_sauce",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.03672,
+        -0.0385,
+        0.0
+      ],
+      [
+        0.03672,
+        0.036346,
+        0.2856
+      ]
+    ],
+    "components": [
+      "bottle",
+      "label",
+      "cap"
+    ],
+    "interactions": [
+      "hold",
+      "pour"
+    ],
+    "anchors": {
+      "grip": [
+        0.0,
+        0.0,
+        0.12
+      ]
+    }
+  },
+  "tissue": {
+    "name": "Hộp khăn giấy",
+    "group": "Dụng cụ",
+    "collection": "EV.Sidewalk.tissue",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.08,
+        -0.05,
+        0.0
+      ],
+      [
+        0.08,
+        0.05,
+        0.139887
+      ]
+    ],
+    "components": [
+      "box",
+      "tissue"
+    ],
+    "interactions": [
+      "take"
+    ]
+  },
+  "stockpot": {
+    "name": "Nồi nước lèo",
+    "group": "Dụng cụ",
+    "collection": "EV.Sidewalk.stockpot",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.228784,
+        -0.176,
+        0.0
+      ],
+      [
+        0.228784,
+        0.176,
+        0.472736
+      ]
+    ],
+    "components": [
+      "pot",
+      "lid",
+      "ladle",
+      "handles"
+    ],
+    "interactions": [
+      "open",
+      "ladle"
+    ],
+    "anchors": {
+      "grip_left": [
+        -0.21,
+        0.0,
+        0.225
+      ],
+      "grip_right": [
+        0.21,
+        0.0,
+        0.225
+      ]
+    }
+  },
+  "gas_stove": {
+    "name": "Bếp gas đôi",
+    "group": "Dụng cụ",
+    "collection": "EV.Sidewalk.gas_stove",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.34,
+        -0.205,
+        0.0
+      ],
+      [
+        0.34,
+        0.18,
+        0.1345
+      ]
+    ],
+    "components": [
+      "body",
+      "burners",
+      "knobs"
+    ],
+    "interactions": [
+      "turn_on",
+      "turn_off"
+    ],
+    "anchors": {
+      "surface": [
+        -0.17,
+        0.02,
+        0.1345
+      ]
+    }
+  },
+  "charcoal_stove": {
+    "name": "Bếp than",
+    "group": "Dụng cụ",
+    "collection": "EV.Sidewalk.charcoal_stove",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.185,
+        -0.185,
+        0.0
+      ],
+      [
+        0.185,
+        0.185,
+        0.279706
+      ]
+    ],
+    "components": [
+      "clay_body",
+      "coals",
+      "grill"
+    ],
+    "interactions": [
+      "light",
+      "grill"
+    ]
+  },
+  "kettle": {
+    "name": "Ấm nước inox",
+    "group": "Dụng cụ",
+    "collection": "EV.Sidewalk.kettle",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.11,
+        -0.11,
+        0.0
+      ],
+      [
+        0.177673,
+        0.11,
+        0.272797
+      ]
+    ],
+    "components": [
+      "body",
+      "lid",
+      "spout",
+      "handle"
+    ],
+    "interactions": [
+      "hold",
+      "pour"
+    ],
+    "anchors": {
+      "grip": [
+        0.0,
+        0.0,
+        0.245
+      ],
+      "spout": [
+        0.168,
+        0.0,
+        0.145
+      ]
+    }
+  },
+  "cutting_board": {
+    "name": "Thớt và dao",
+    "group": "Dụng cụ",
+    "collection": "EV.Sidewalk.cutting_board",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.15,
+        -0.15,
+        0.0
+      ],
+      [
+        0.15,
+        0.15,
+        0.054
+      ]
+    ],
+    "components": [
+      "board",
+      "knife"
+    ],
+    "interactions": [
+      "cut",
+      "hold"
+    ],
+    "anchors": {
+      "grip": [
+        -0.085,
+        -0.048,
+        0.045
+      ]
+    }
+  },
+  "basin": {
+    "name": "Thau rửa chén",
+    "group": "Dụng cụ",
+    "collection": "EV.Sidewalk.basin",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.245,
+        -0.245,
+        0.0
+      ],
+      [
+        0.245,
+        0.245,
+        0.204984
+      ]
+    ],
+    "components": [
+      "basin",
+      "water",
+      "bowls"
+    ],
+    "interactions": [
+      "wash",
+      "carry"
+    ]
+  },
+  "parasol": {
+    "name": "Ô che nắng",
+    "group": "Trưng bày",
+    "collection": "EV.Sidewalk.parasol",
+    "mount": "floor",
+    "bounds": [
+      [
+        -1.15,
+        -1.15,
+        0.0
+      ],
+      [
+        1.15,
+        1.15,
+        2.42
+      ]
+    ],
+    "components": [
+      "canopy",
+      "pole",
+      "base"
+    ],
+    "interactions": [
+      "open",
+      "close"
+    ],
+    "anchors": {
+      "pole": [
+        0.0,
+        0.0,
+        1.1
+      ]
+    }
+  },
+  "menu_board": {
+    "name": "Bảng thực đơn",
+    "group": "Trưng bày",
+    "collection": "EV.Sidewalk.menu_board",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.28,
+        -0.143771,
+        0.008996
+      ],
+      [
+        0.28,
+        0.143771,
+        0.957
+      ]
+    ],
+    "components": [
+      "board",
+      "frame",
+      "easel"
+    ],
+    "interactions": [
+      "read",
+      "point"
+    ],
+    "anchors": {
+      "panel": [
+        0.0,
+        -0.16,
+        0.55
+      ]
+    }
+  },
+  "price_board": {
+    "name": "Bảng giá",
+    "group": "Trưng bày",
+    "collection": "EV.Sidewalk.price_board",
+    "mount": "wall",
+    "bounds": [
+      [
+        -0.31,
+        -0.03,
+        -0.21
+      ],
+      [
+        0.31,
+        0.0175,
+        0.4
+      ]
+    ],
+    "components": [
+      "board",
+      "chain"
+    ],
+    "interactions": [
+      "read",
+      "point"
+    ],
+    "anchors": {
+      "panel": [
+        0.0,
+        -0.03,
+        0.0
+      ]
+    }
+  },
+  "string_lights": {
+    "name": "Dây đèn 3 m",
+    "group": "Trưng bày",
+    "collection": "EV.Sidewalk.string_lights",
+    "mount": "hang",
+    "bounds": [
+      [
+        -1.502728,
+        -0.032,
+        -0.442
+      ],
+      [
+        1.502728,
+        0.032,
+        0.007103
+      ]
+    ],
+    "components": [
+      "cable",
+      "bulbs"
+    ],
+    "interactions": [
+      "turn_on",
+      "turn_off"
+    ]
+  },
+  "non_la": {
+    "name": "Nón lá",
+    "group": "Trưng bày",
+    "collection": "EV.Sidewalk.non_la",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.207,
+        -0.207,
+        0.0
+      ],
+      [
+        0.207,
+        0.207,
+        0.185
+      ]
+    ],
+    "components": [
+      "cone",
+      "strap"
+    ],
+    "interactions": [
+      "wear",
+      "take"
+    ],
+    "anchors": {
+      "head": [
+        0.0,
+        0.0,
+        0.06
+      ]
+    }
+  },
+  "bamboo_basket": {
+    "name": "Thúng tre",
+    "group": "Trưng bày",
+    "collection": "EV.Sidewalk.bamboo_basket",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.3045,
+        -0.3045,
+        0.0
+      ],
+      [
+        0.3045,
+        0.3045,
+        0.15856
+      ]
+    ],
+    "components": [
+      "basket",
+      "rim"
+    ],
+    "interactions": [
+      "carry",
+      "place"
+    ]
+  }
+}

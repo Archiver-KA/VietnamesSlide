@@ -1,0 +1,11 @@
+{
+  "stool_red": {"name":"Ghế đẩu nhựa đỏ","group":"Bàn ghế","seat":[0.4,0.36,0.27],"color":"DF4A3F","components":["seat","legs","grip_slot"],"interactions":["sit","stack","move"],"props":["prop_chair"],"words":["ghế"]},
+  "stool_blue": {"name":"Ghế đẩu nhựa xanh","group":"Bàn ghế","seat":[0.4,0.36,0.27],"color":"3B82C4","components":["seat","legs","grip_slot"],"interactions":["sit","stack","move"],"props":["prop_chair"],"words":["ghế"]},
+  "stool_tall": {"name":"Ghế đẩu nhựa cao","group":"Bàn ghế","seat":[0.4,0.36,0.36],"color":"F0B33C","components":["seat","legs","grip_slot"],"interactions":["sit","stack","move"],"props":["prop_chair"],"words":["ghế"]},
+  "chair_red": {"name":"Ghế nhựa có tựa đỏ","group":"Bàn ghế","seat":[0.45,0.38,0.3],"back":0.64,"color":"DF4A3F","components":["seat","legs","back"],"interactions":["sit","stack","move"],"props":["prop_chair"],"words":["ghế"]},
+  "chair_green": {"name":"Ghế nhựa có tựa xanh lá","group":"Bàn ghế","seat":[0.45,0.38,0.3],"back":0.64,"color":"2F9A7E","components":["seat","legs","back"],"interactions":["sit","stack","move"],"props":["prop_chair"],"words":["ghế"]},
+  "stool_wood": {"name":"Ghế gỗ nhỏ","group":"Bàn ghế","seat":[0.4,0.34,0.25],"color":"C98449","components":["seat","legs","rail"],"interactions":["sit","move"],"props":["prop_chair"],"words":["ghế"]},
+  "chair_wood": {"name":"Ghế gỗ cà phê cóc","group":"Bàn ghế","seat":[0.45,0.38,0.31],"back":0.66,"color":"B9713F","components":["seat","legs","back"],"interactions":["sit","move"],"props":["prop_chair"],"words":["ghế"]},
+  "lounger": {"name":"Ghế xếp vải bạt","group":"Bàn ghế","seat":[0.5,0.44,0.3],"back":0.78,"color":"2F8F7B","components":["canvas","frame","hinge"],"interactions":["sit","fold"],"props":["prop_chair"],"words":["ghế"]},
+  "bench_wood": {"name":"Băng ghế gỗ dài","group":"Bàn ghế","seat":[1.2,0.32,0.33],"color":"C98449","components":["seat","legs"],"interactions":["sit","move"],"props":["prop_chair"],"words":["ghế"]}
+}
