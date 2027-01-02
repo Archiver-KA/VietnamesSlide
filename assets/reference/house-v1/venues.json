@@ -1,0 +1,1369 @@
+[
+  {
+    "asset": "house.base_4",
+    "object": "cafe.house.base_4",
+    "at": [
+      -10.0,
+      0.0,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.ground_4",
+    "object": "cafe.house.ground_4",
+    "at": [
+      -10.0,
+      0.0,
+      0.12
+    ],
+    "yaw": 0,
+    "paint": "F0C987"
+  },
+  {
+    "asset": "house.upper_4",
+    "object": "cafe.house.upper_4",
+    "at": [
+      -10.0,
+      0.0,
+      3.22
+    ],
+    "yaw": 0,
+    "paint": "F0C987"
+  },
+  {
+    "asset": "house.window_louver",
+    "object": "cafe.house.window_louver",
+    "at": [
+      -10.95,
+      0.0,
+      4.95
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.window_louver",
+    "object": "cafe.house.window_louver.001",
+    "at": [
+      -9.05,
+      0.0,
+      4.95
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.balcony_iron_4",
+    "object": "cafe.house.balcony_iron_4",
+    "at": [
+      -10.0,
+      0.0,
+      3.4
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.terrace_4",
+    "object": "cafe.house.terrace_4",
+    "at": [
+      -10.0,
+      0.0,
+      6.12
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.shelf_cafe",
+    "object": "cafe.house.shelf_cafe",
+    "at": [
+      -10.1,
+      3.82,
+      1.3
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.counter_cafe",
+    "object": "cafe.house.counter_cafe",
+    "at": [
+      -10.72,
+      2.62,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.cashier",
+    "object": "cafe.house.cashier",
+    "at": [
+      -8.98,
+      2.62,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.table_coc",
+    "object": "cafe.sidewalk.table_coc",
+    "at": [
+      -11.15,
+      1.15,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.chair_wood",
+    "object": "cafe.sidewalk.chair_wood",
+    "at": [
+      -11.15,
+      1.75,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.chair_wood",
+    "object": "cafe.sidewalk.chair_wood.001",
+    "at": [
+      -11.15,
+      0.58,
+      0.126
+    ],
+    "yaw": 180
+  },
+  {
+    "asset": "house.lantern",
+    "object": "cafe.house.lantern",
+    "at": [
+      -11.1,
+      1.15,
+      3.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.lantern",
+    "object": "cafe.house.lantern.001",
+    "at": [
+      -8.9,
+      1.15,
+      3.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.roll_up_4",
+    "object": "cafe.house.roll_up_4",
+    "at": [
+      -10.0,
+      0.0,
+      0.12
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.sign_cafe",
+    "object": "cafe.house.sign_cafe",
+    "at": [
+      -10.0,
+      -0.12,
+      2.99
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.awning_stripe_4",
+    "object": "cafe.house.awning_stripe_4",
+    "at": [
+      -10.0,
+      -0.07,
+      2.66
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.sign_blade",
+    "object": "cafe.house.sign_blade",
+    "at": [
+      -8.14,
+      -0.02,
+      4.75
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.plant_shelf",
+    "object": "cafe.house.plant_shelf",
+    "at": [
+      -8.55,
+      -0.32,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.string_lights",
+    "object": "cafe.sidewalk.string_lights",
+    "at": [
+      -10.0,
+      -1.02,
+      2.16
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.base_3",
+    "object": "banh_mi.house.base_3",
+    "at": [
+      -6.5,
+      0.0,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.ground_3",
+    "object": "banh_mi.house.ground_3",
+    "at": [
+      -6.5,
+      0.0,
+      0.12
+    ],
+    "yaw": 0,
+    "paint": "F3E0B8"
+  },
+  {
+    "asset": "house.upper_tile_3",
+    "object": "banh_mi.house.upper_tile_3",
+    "at": [
+      -6.5,
+      0.0,
+      3.22
+    ],
+    "yaw": 0,
+    "paint": "E9A074"
+  },
+  {
+    "asset": "house.window_glass",
+    "object": "banh_mi.house.window_glass",
+    "at": [
+      -6.5,
+      0.0,
+      4.85
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.air_con",
+    "object": "banh_mi.house.air_con",
+    "at": [
+      -5.6,
+      0.0,
+      3.4
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.roof_tile_3",
+    "object": "banh_mi.house.roof_tile_3",
+    "at": [
+      -6.5,
+      0.0,
+      6.12
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.bread_rack",
+    "object": "banh_mi.house.bread_rack",
+    "at": [
+      -7.05,
+      3.5,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.cashier",
+    "object": "banh_mi.house.cashier",
+    "at": [
+      -5.88,
+      2.5,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.bread_rack",
+    "object": "banh_mi.house.bread_rack.001",
+    "at": [
+      -7.6,
+      1.9,
+      0.126
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "sidewalk.bread_basket",
+    "object": "banh_mi.sidewalk.bread_basket",
+    "at": [
+      -6.2,
+      2.45,
+      0.974
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.roll_half_3",
+    "object": "banh_mi.house.roll_half_3",
+    "at": [
+      -6.5,
+      0.02,
+      0.12
+    ],
+    "yaw": 0,
+    "paint": "E9E1CE"
+  },
+  {
+    "asset": "house.sign_banh_mi",
+    "object": "banh_mi.house.sign_banh_mi",
+    "at": [
+      -6.5,
+      -0.12,
+      2.99
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.awning_stripe_3",
+    "object": "banh_mi.house.awning_stripe_3",
+    "at": [
+      -6.5,
+      -0.07,
+      2.66
+    ],
+    "yaw": 0,
+    "paint": "DC4836"
+  },
+  {
+    "asset": "sidewalk.cart_banh_mi",
+    "object": "banh_mi.sidewalk.cart_banh_mi",
+    "at": [
+      -6.85,
+      -1.02,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.price_board",
+    "object": "banh_mi.sidewalk.price_board",
+    "at": [
+      -5.4,
+      -0.13,
+      1.75
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.base_4",
+    "object": "pho.house.base_4",
+    "at": [
+      -3.0,
+      0.0,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.ground_tiled_4",
+    "object": "pho.house.ground_tiled_4",
+    "at": [
+      -3.0,
+      0.0,
+      0.12
+    ],
+    "yaw": 0,
+    "paint": "D9ECE6"
+  },
+  {
+    "asset": "house.upper_bay_4",
+    "object": "pho.house.upper_bay_4",
+    "at": [
+      -3.0,
+      0.0,
+      3.22
+    ],
+    "yaw": 0,
+    "paint": "8FC0B5"
+  },
+  {
+    "asset": "house.window_glass",
+    "object": "pho.house.window_glass",
+    "at": [
+      -3.72,
+      -0.02,
+      4.67
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.window_arch",
+    "object": "pho.house.window_arch",
+    "at": [
+      -2.22,
+      -0.02,
+      4.75
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.roof_tin_4",
+    "object": "pho.house.roof_tin_4",
+    "at": [
+      -3.0,
+      0.0,
+      6.12
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.kitchen_pho",
+    "object": "pho.house.kitchen_pho",
+    "at": [
+      -3.75,
+      3.25,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.table_inox",
+    "object": "pho.sidewalk.table_inox",
+    "at": [
+      -3.85,
+      1.5,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.stool_blue",
+    "object": "pho.sidewalk.stool_blue",
+    "at": [
+      -4.15,
+      0.95,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.stool_blue",
+    "object": "pho.sidewalk.stool_blue.001",
+    "at": [
+      -3.55,
+      0.95,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.stool_blue",
+    "object": "pho.sidewalk.stool_blue.002",
+    "at": [
+      -4.15,
+      2.05,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.table_inox",
+    "object": "pho.sidewalk.table_inox.001",
+    "at": [
+      -2.0,
+      1.9,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.stool_red",
+    "object": "pho.sidewalk.stool_red",
+    "at": [
+      -2.3,
+      1.35,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.stool_red",
+    "object": "pho.sidewalk.stool_red.001",
+    "at": [
+      -1.7,
+      1.35,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.pho_bowl",
+    "object": "pho.sidewalk.pho_bowl",
+    "at": [
+      -4.05,
+      1.45,
+      0.746
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.chopstick_box",
+    "object": "pho.sidewalk.chopstick_box",
+    "at": [
+      -3.7,
+      1.6,
+      0.746
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.pho_bowl",
+    "object": "pho.sidewalk.pho_bowl.001",
+    "at": [
+      -2.15,
+      1.85,
+      0.746
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.spice_set",
+    "object": "pho.sidewalk.spice_set",
+    "at": [
+      -1.8,
+      2.0,
+      0.746
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.water_jug",
+    "object": "pho.sidewalk.water_jug",
+    "at": [
+      -1.55,
+      3.3,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.roll_up_4",
+    "object": "pho.house.roll_up_4",
+    "at": [
+      -3.0,
+      0.0,
+      0.12
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.sign_pho",
+    "object": "pho.house.sign_pho",
+    "at": [
+      -3.0,
+      -0.12,
+      2.99
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.awning_tin_4",
+    "object": "pho.house.awning_tin_4",
+    "at": [
+      -3.0,
+      -0.02,
+      2.66
+    ],
+    "yaw": 0,
+    "paint": "C7603F"
+  },
+  {
+    "asset": "sidewalk.menu_board",
+    "object": "pho.sidewalk.menu_board",
+    "at": [
+      -1.45,
+      -0.6,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.table_inox",
+    "object": "pho.sidewalk.table_inox.002",
+    "at": [
+      -3.9,
+      -0.75,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.stool_red",
+    "object": "pho.sidewalk.stool_red.002",
+    "at": [
+      -4.2,
+      -1.3,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.stool_red",
+    "object": "pho.sidewalk.stool_red.003",
+    "at": [
+      -3.6,
+      -1.3,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.pho_bowl",
+    "object": "pho.sidewalk.pho_bowl.002",
+    "at": [
+      -4.1,
+      -0.8,
+      0.62
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.spice_set",
+    "object": "pho.sidewalk.spice_set.001",
+    "at": [
+      -3.72,
+      -0.66,
+      0.62
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.base_4",
+    "object": "tap_hoa.house.base_4",
+    "at": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.ground_4",
+    "object": "tap_hoa.house.ground_4",
+    "at": [
+      1.0,
+      0.0,
+      0.12
+    ],
+    "yaw": 0,
+    "paint": "A9CFCE"
+  },
+  {
+    "asset": "house.upper_4",
+    "object": "tap_hoa.house.upper_4",
+    "at": [
+      1.0,
+      0.0,
+      3.22
+    ],
+    "yaw": 0,
+    "paint": "A9CFCE"
+  },
+  {
+    "asset": "house.window_cage",
+    "object": "tap_hoa.house.window_cage",
+    "at": [
+      0.05,
+      0.0,
+      4.85
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.window_cage",
+    "object": "tap_hoa.house.window_cage.001",
+    "at": [
+      1.95,
+      0.0,
+      4.85
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.terrace_4",
+    "object": "tap_hoa.house.terrace_4",
+    "at": [
+      1.0,
+      0.0,
+      6.12
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.water_tank",
+    "object": "tap_hoa.house.water_tank",
+    "at": [
+      1.7,
+      2.4,
+      6.2
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.shelf_grocery",
+    "object": "tap_hoa.house.shelf_grocery",
+    "at": [
+      0.0,
+      3.55,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.shelf_grocery",
+    "object": "tap_hoa.house.shelf_grocery.001",
+    "at": [
+      1.5,
+      3.55,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.shelf_grocery",
+    "object": "tap_hoa.house.shelf_grocery.002",
+    "at": [
+      -0.58,
+      1.75,
+      0.126
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "house.fridge",
+    "object": "tap_hoa.house.fridge",
+    "at": [
+      2.38,
+      2.9,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.cashier",
+    "object": "tap_hoa.house.cashier",
+    "at": [
+      1.85,
+      1.35,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.roll_up_4",
+    "object": "tap_hoa.house.roll_up_4",
+    "at": [
+      1.0,
+      0.0,
+      0.12
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.sign_tap_hoa",
+    "object": "tap_hoa.house.sign_tap_hoa",
+    "at": [
+      1.0,
+      -0.12,
+      2.99
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.awning_roll_4",
+    "object": "tap_hoa.house.awning_roll_4",
+    "at": [
+      1.0,
+      -0.02,
+      2.66
+    ],
+    "yaw": 0,
+    "paint": "E99C43"
+  },
+  {
+    "asset": "house.snack_rack",
+    "object": "tap_hoa.house.snack_rack",
+    "at": [
+      0.3,
+      -0.25,
+      2.3
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.ice_box",
+    "object": "tap_hoa.sidewalk.ice_box",
+    "at": [
+      2.3,
+      -0.42,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.mango_basket",
+    "object": "tap_hoa.sidewalk.mango_basket",
+    "at": [
+      -0.45,
+      -0.42,
+      0.27
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.stool_blue",
+    "object": "tap_hoa.sidewalk.stool_blue",
+    "at": [
+      -0.45,
+      -0.42,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.sugarcane",
+    "object": "tap_hoa.sidewalk.sugarcane",
+    "at": [
+      2.78,
+      -0.3,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.base_3",
+    "object": "may.house.base_3",
+    "at": [
+      4.5,
+      0.0,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.ground_3",
+    "object": "may.house.ground_3",
+    "at": [
+      4.5,
+      0.0,
+      0.12
+    ],
+    "yaw": 0,
+    "paint": "D9C4E0"
+  },
+  {
+    "asset": "house.upper_3",
+    "object": "may.house.upper_3",
+    "at": [
+      4.5,
+      0.0,
+      3.22
+    ],
+    "yaw": 0,
+    "paint": "D9C4E0"
+  },
+  {
+    "asset": "house.window_arch",
+    "object": "may.house.window_arch",
+    "at": [
+      4.5,
+      0.0,
+      4.95
+    ],
+    "yaw": 0,
+    "paint": "8C6A9E"
+  },
+  {
+    "asset": "house.balcony_green_3",
+    "object": "may.house.balcony_green_3",
+    "at": [
+      4.5,
+      0.0,
+      3.4
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.roof_tile_3",
+    "object": "may.house.roof_tile_3",
+    "at": [
+      4.5,
+      0.0,
+      6.12
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.cloth_shelf",
+    "object": "may.house.cloth_shelf",
+    "at": [
+      4.05,
+      3.55,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.sewing_machine",
+    "object": "may.house.sewing_machine",
+    "at": [
+      4.05,
+      1.8,
+      0.126
+    ],
+    "yaw": 25
+  },
+  {
+    "asset": "sidewalk.stool_wood",
+    "object": "may.sidewalk.stool_wood",
+    "at": [
+      4.3,
+      1.28,
+      0.126
+    ],
+    "yaw": 25
+  },
+  {
+    "asset": "house.mannequin",
+    "object": "may.house.mannequin",
+    "at": [
+      5.45,
+      2.5,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.mannequin",
+    "object": "may.house.mannequin.001",
+    "at": [
+      5.4,
+      1.3,
+      0.126
+    ],
+    "yaw": -20,
+    "paint": "F7C745"
+  },
+  {
+    "asset": "house.sign_may",
+    "object": "may.house.sign_may",
+    "at": [
+      4.5,
+      -0.12,
+      2.99
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.awning_stripe_3",
+    "object": "may.house.awning_stripe_3",
+    "at": [
+      4.5,
+      -0.07,
+      2.66
+    ],
+    "yaw": 0,
+    "paint": "8C6A9E"
+  },
+  {
+    "asset": "house.wall_lamp",
+    "object": "may.house.wall_lamp",
+    "at": [
+      3.14,
+      -0.09,
+      2.1
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.mannequin",
+    "object": "may.house.mannequin.002",
+    "at": [
+      5.6,
+      -0.4,
+      0.0
+    ],
+    "yaw": 0,
+    "paint": "4C8FC4"
+  },
+  {
+    "asset": "house.base_3",
+    "object": "thuoc.house.base_3",
+    "at": [
+      7.5,
+      0.0,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.ground_3",
+    "object": "thuoc.house.ground_3",
+    "at": [
+      7.5,
+      0.0,
+      0.12
+    ],
+    "yaw": 0,
+    "paint": "DCEFE7"
+  },
+  {
+    "asset": "house.upper_3",
+    "object": "thuoc.house.upper_3",
+    "at": [
+      7.5,
+      0.0,
+      3.22
+    ],
+    "yaw": 0,
+    "paint": "DCEFE7"
+  },
+  {
+    "asset": "house.window_glass",
+    "object": "thuoc.house.window_glass",
+    "at": [
+      7.15,
+      0.0,
+      4.85
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.vent_blocks",
+    "object": "thuoc.house.vent_blocks",
+    "at": [
+      8.45,
+      0.0,
+      4.85
+    ],
+    "yaw": 0,
+    "paint": "BFDCD2"
+  },
+  {
+    "asset": "house.terrace_3",
+    "object": "thuoc.house.terrace_3",
+    "at": [
+      7.5,
+      0.0,
+      6.12
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.medicine_cabinet",
+    "object": "thuoc.house.medicine_cabinet",
+    "at": [
+      7.2,
+      3.55,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.counter_pharmacy",
+    "object": "thuoc.house.counter_pharmacy",
+    "at": [
+      7.2,
+      1.95,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.chair_green",
+    "object": "thuoc.sidewalk.chair_green",
+    "at": [
+      8.55,
+      1.0,
+      0.126
+    ],
+    "yaw": -60
+  },
+  {
+    "asset": "house.sign_thuoc",
+    "object": "thuoc.house.sign_thuoc",
+    "at": [
+      7.5,
+      -0.12,
+      2.99
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.sign_cross",
+    "object": "thuoc.house.sign_cross",
+    "at": [
+      8.82,
+      -0.05,
+      4.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.awning_tin_3",
+    "object": "thuoc.house.awning_tin_3",
+    "at": [
+      7.5,
+      -0.02,
+      2.66
+    ],
+    "yaw": 0,
+    "paint": "2F9A7E"
+  },
+  {
+    "asset": "flora.mai_1",
+    "object": "thuoc.flora.mai_1",
+    "at": [
+      6.35,
+      -0.45,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.base_3",
+    "object": "nha_dan.house.base_3",
+    "at": [
+      10.5,
+      0.0,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.ground_3",
+    "object": "nha_dan.house.ground_3",
+    "at": [
+      10.5,
+      0.0,
+      0.12
+    ],
+    "yaw": 0,
+    "paint": "EDB98E"
+  },
+  {
+    "asset": "house.upper_3",
+    "object": "nha_dan.house.upper_3",
+    "at": [
+      10.5,
+      0.0,
+      3.22
+    ],
+    "yaw": 0,
+    "paint": "EDB98E"
+  },
+  {
+    "asset": "house.upper_3",
+    "object": "nha_dan.house.upper_3.001",
+    "at": [
+      10.5,
+      0.0,
+      6.12
+    ],
+    "yaw": 0,
+    "paint": "EDB98E"
+  },
+  {
+    "asset": "house.window_louver",
+    "object": "nha_dan.house.window_louver",
+    "at": [
+      10.15,
+      0.0,
+      4.95
+    ],
+    "yaw": 0,
+    "paint": "3C7FB8"
+  },
+  {
+    "asset": "house.window_cage",
+    "object": "nha_dan.house.window_cage",
+    "at": [
+      10.55,
+      0.0,
+      7.6
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.balcony_iron_3",
+    "object": "nha_dan.house.balcony_iron_3",
+    "at": [
+      10.5,
+      0.0,
+      3.4
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.laundry",
+    "object": "nha_dan.house.laundry",
+    "at": [
+      10.6,
+      -0.3,
+      5.75
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.air_con",
+    "object": "nha_dan.house.air_con",
+    "at": [
+      11.48,
+      0.0,
+      6.25
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.roof_tile_3",
+    "object": "nha_dan.house.roof_tile_3",
+    "at": [
+      10.5,
+      0.0,
+      9.02
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.lounger",
+    "object": "nha_dan.sidewalk.lounger",
+    "at": [
+      9.8,
+      2.6,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.table_round",
+    "object": "nha_dan.sidewalk.table_round",
+    "at": [
+      10.9,
+      2.2,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.teapot",
+    "object": "nha_dan.sidewalk.teapot",
+    "at": [
+      10.9,
+      2.2,
+      0.746
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "sidewalk.chair_wood",
+    "object": "nha_dan.sidewalk.chair_wood",
+    "at": [
+      10.9,
+      2.85,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "vehicle.bicycle",
+    "object": "nha_dan.vehicle.bicycle",
+    "at": [
+      11.5,
+      1.6,
+      0.126
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.roll_half_3",
+    "object": "nha_dan.house.roll_half_3",
+    "at": [
+      10.5,
+      0.02,
+      0.12
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.awning_tin_3",
+    "object": "nha_dan.house.awning_tin_3",
+    "at": [
+      10.5,
+      -0.02,
+      2.7
+    ],
+    "yaw": 0,
+    "paint": "6F98A3"
+  },
+  {
+    "asset": "house.meter",
+    "object": "nha_dan.house.meter",
+    "at": [
+      11.87,
+      -0.08,
+      1.75
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.plant_shelf",
+    "object": "nha_dan.house.plant_shelf",
+    "at": [
+      11.35,
+      -0.4,
+      0.0
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "vehicle.cub",
+    "object": "nha_dan.vehicle.cub",
+    "at": [
+      9.9,
+      -1.0,
+      0.0
+    ],
+    "yaw": 90
+  },
+  {
+    "asset": "house.lantern",
+    "object": "nha_dan.house.lantern",
+    "at": [
+      9.3,
+      -0.5,
+      2.5
+    ],
+    "yaw": 0
+  },
+  {
+    "asset": "house.lantern",
+    "object": "nha_dan.house.lantern.001",
+    "at": [
+      11.7,
+      -0.5,
+      2.5
+    ],
+    "yaw": 0
+  }
+]
