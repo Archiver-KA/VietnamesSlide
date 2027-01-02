@@ -133,7 +133,7 @@ def settle(scene, group, rig, b, seat):
     return max(0, seat[2] - natural), natural
 
 
-def posed(scene, key, pose="stand", *, seat=None, table=None, outfit=None, look=None, turn=None, name=None):
+def posed(scene, key, pose="stand", *, seat=None, grips=None, table=None, outfit=None, look=None, turn=None, name=None):
     """Build one baked person. `seat` is (width, depth, height) in metres."""
     b = catalog(outfit)[key]
     result = Posed(None, b)
@@ -151,8 +151,19 @@ def posed(scene, key, pose="stand", *, seat=None, table=None, outfit=None, look=
             for g in p.hands.values():
                 g.wrist += shift - offset
         else:
-            right, left, gaze, head = POSES[pose]
+            right, left, gaze, head = POSES["counter" if grips else pose]
             p = Pose({-1: right(body, -1), 1: left(body, 1)}, {}, gaze, head)
+        if grips:
+            # Metric bar positions, relative to the seated origin on the floor.
+            for s, at in grips.items():
+                palm = V((0, 0.05, 0.045)) * body.height
+                p.hands[s] = Grip(
+                    (V(at) + palm - V((0, 0, result.lift))) / body.height - offset,
+                    down(0.45),
+                    0.9,
+                    62,
+                    0.8,
+                )
         if look is not None:
             p.look = look
         if turn is not None:
@@ -176,6 +187,21 @@ def posed(scene, key, pose="stand", *, seat=None, table=None, outfit=None, look=
     if name:
         result.group.name = name
     return result
+
+
+def rider(scene, key, record, **options):
+    """Seat one person on a vehicle record from its inventory anchors."""
+    a = record["anchors"]
+    seat, foot = V(a["seat"]), V(a["foot_left"])
+    bars = {1: V(a["grip_left"]), -1: V(a["grip_right"])}
+    b = catalog(options.get("outfit"))[key]
+    shoulder, elbow, wrist = b.arm(1)
+    reach = ((elbow - shoulder).length + (wrist - elbow).length) * b.height
+    # Short arms sit further forward on the same saddle.
+    at = V((0, min(seat.y, bars[1].y + 0.86 * reach), foot.z))
+    grips = {s: bars[s] - at for s in SIDES}
+    size = (0.3, 0.36, seat.z - foot.z)
+    return posed(scene, key, seat=size, grips=grips, **options), at
 
 
 def place(scene, person, at, yaw=0):

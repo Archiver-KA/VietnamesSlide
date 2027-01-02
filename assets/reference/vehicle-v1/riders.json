@@ -1,0 +1,38 @@
+{
+  "scooter": {
+    "actor": "minh",
+    "saddle": [
+      0.0,
+      0.1766,
+      0.36
+    ],
+    "feetAboveRest": 0.0299
+  },
+  "cub": {
+    "actor": "vy",
+    "saddle": [
+      0.0,
+      0.0827,
+      0.256
+    ],
+    "feetAboveRest": 0.1315
+  },
+  "ebike": {
+    "actor": "nhi",
+    "saddle": [
+      0.0,
+      0.0528,
+      0.231
+    ],
+    "feetAboveRest": 0.2384
+  },
+  "bicycle": {
+    "actor": "khoi",
+    "saddle": [
+      0.0,
+      0.19,
+      0.261
+    ],
+    "feetAboveRest": 0.17
+  }
+}

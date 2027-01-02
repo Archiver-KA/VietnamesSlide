@@ -1,0 +1,920 @@
+{
+  "scooter": {
+    "name": "Xe tay ga",
+    "group": "Xe máy",
+    "collection": "EV.Vehicle.scooter",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.368,
+        -0.90984,
+        -0.0
+      ],
+      [
+        0.368,
+        0.871544,
+        1.275
+      ]
+    ],
+    "components": [
+      "body",
+      "wheel_front",
+      "wheel_rear",
+      "handlebar",
+      "seat",
+      "stand",
+      "mirrors",
+      "lights"
+    ],
+    "interactions": [
+      "ride",
+      "park",
+      "start",
+      "fuel"
+    ],
+    "anchors": {
+      "grip_right": [
+        -0.28,
+        -0.29,
+        1.035
+      ],
+      "grip_left": [
+        0.28,
+        -0.29,
+        1.035
+      ],
+      "stand": [
+        0.2,
+        0.11,
+        0.0
+      ],
+      "axle_front": [
+        0.0,
+        -0.64,
+        0.235
+      ],
+      "axle_rear": [
+        0.0,
+        0.56,
+        0.235
+      ],
+      "seat": [
+        0.0,
+        0.22,
+        0.711
+      ],
+      "passenger": [
+        0.0,
+        0.54,
+        0.742
+      ],
+      "foot_left": [
+        0.095,
+        -0.2,
+        0.36
+      ],
+      "foot_right": [
+        -0.095,
+        -0.2,
+        0.36
+      ],
+      "helmet": [
+        0.0,
+        0.5,
+        0.74
+      ]
+    }
+  },
+  "cub": {
+    "name": "Xe số",
+    "group": "Xe máy",
+    "collection": "EV.Vehicle.cub",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.368,
+        -0.909542,
+        0.0
+      ],
+      [
+        0.368,
+        0.929544,
+        1.26
+      ]
+    ],
+    "components": [
+      "frame",
+      "leg_shield",
+      "engine",
+      "wheel_front",
+      "wheel_rear",
+      "handlebar",
+      "seat",
+      "rack",
+      "stand"
+    ],
+    "interactions": [
+      "ride",
+      "park",
+      "start",
+      "fuel"
+    ],
+    "anchors": {
+      "grip_right": [
+        -0.28,
+        -0.34,
+        1.02
+      ],
+      "grip_left": [
+        0.28,
+        -0.34,
+        1.02
+      ],
+      "passenger": [
+        0.0,
+        0.46,
+        0.716
+      ],
+      "helmet": [
+        0.0,
+        0.46,
+        0.716
+      ],
+      "stand": [
+        0.18,
+        0.13,
+        0.0
+      ],
+      "axle_front": [
+        0.0,
+        -0.62,
+        0.275
+      ],
+      "axle_rear": [
+        0.0,
+        0.58,
+        0.275
+      ],
+      "seat": [
+        0.0,
+        0.18,
+        0.716
+      ],
+      "foot_left": [
+        0.15,
+        -0.02,
+        0.256
+      ],
+      "foot_right": [
+        -0.15,
+        -0.02,
+        0.256
+      ]
+    }
+  },
+  "cub_delivery": {
+    "name": "Xe số giao hàng",
+    "group": "Xe máy",
+    "collection": "EV.Vehicle.cub_delivery",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.368,
+        -0.909542,
+        0.0
+      ],
+      [
+        0.368,
+        0.929544,
+        1.26
+      ]
+    ],
+    "components": [
+      "frame",
+      "leg_shield",
+      "engine",
+      "wheel_front",
+      "wheel_rear",
+      "handlebar",
+      "seat",
+      "cargo_box",
+      "stand"
+    ],
+    "interactions": [
+      "ride",
+      "park",
+      "load",
+      "deliver"
+    ],
+    "anchors": {
+      "grip_right": [
+        -0.28,
+        -0.34,
+        1.02
+      ],
+      "grip_left": [
+        0.28,
+        -0.34,
+        1.02
+      ],
+      "cargo": [
+        0.0,
+        0.66,
+        0.7
+      ],
+      "helmet": [
+        0.0,
+        0.66,
+        1.115
+      ],
+      "stand": [
+        0.18,
+        0.13,
+        0.0
+      ],
+      "axle_front": [
+        0.0,
+        -0.62,
+        0.275
+      ],
+      "axle_rear": [
+        0.0,
+        0.58,
+        0.275
+      ],
+      "seat": [
+        0.0,
+        0.18,
+        0.716
+      ],
+      "foot_left": [
+        0.15,
+        -0.02,
+        0.256
+      ],
+      "foot_right": [
+        -0.15,
+        -0.02,
+        0.256
+      ]
+    }
+  },
+  "ride_hail": {
+    "name": "Xe ôm công nghệ",
+    "group": "Xe máy",
+    "collection": "EV.Vehicle.ride_hail",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.368,
+        -0.90984,
+        -0.0
+      ],
+      [
+        0.368,
+        0.871544,
+        1.275
+      ]
+    ],
+    "components": [
+      "body",
+      "wheel_front",
+      "wheel_rear",
+      "handlebar",
+      "phone_mount",
+      "seat",
+      "spare_helmet",
+      "stand"
+    ],
+    "interactions": [
+      "book",
+      "ride",
+      "pick_up",
+      "park"
+    ],
+    "anchors": {
+      "grip_right": [
+        -0.28,
+        -0.29,
+        1.035
+      ],
+      "grip_left": [
+        0.28,
+        -0.29,
+        1.035
+      ],
+      "stand": [
+        0.2,
+        0.11,
+        0.0
+      ],
+      "axle_front": [
+        0.0,
+        -0.64,
+        0.235
+      ],
+      "axle_rear": [
+        0.0,
+        0.56,
+        0.235
+      ],
+      "seat": [
+        0.0,
+        0.22,
+        0.711
+      ],
+      "passenger": [
+        0.0,
+        0.54,
+        0.742
+      ],
+      "foot_left": [
+        0.095,
+        -0.2,
+        0.36
+      ],
+      "foot_right": [
+        -0.095,
+        -0.2,
+        0.36
+      ],
+      "helmet": [
+        0.0,
+        0.5,
+        0.74
+      ],
+      "phone": [
+        0.045,
+        -0.34,
+        1.14
+      ]
+    }
+  },
+  "bicycle": {
+    "name": "Xe đạp",
+    "group": "Xe đạp",
+    "collection": "EV.Vehicle.bicycle",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.29019,
+        -0.85,
+        0.0
+      ],
+      [
+        0.29019,
+        0.802,
+        0.983
+      ]
+    ],
+    "components": [
+      "frame",
+      "wheel_front",
+      "wheel_rear",
+      "handlebar",
+      "saddle",
+      "pedals",
+      "basket",
+      "rack",
+      "stand"
+    ],
+    "interactions": [
+      "ride",
+      "park",
+      "push"
+    ],
+    "anchors": {
+      "grip_right": [
+        -0.22,
+        -0.22,
+        0.93
+      ],
+      "grip_left": [
+        0.22,
+        -0.22,
+        0.93
+      ],
+      "basket": [
+        0.0,
+        -0.57,
+        0.69
+      ],
+      "foot_left": [
+        0.13,
+        -0.111,
+        0.261
+      ],
+      "foot_right": [
+        -0.13,
+        0.171,
+        0.301
+      ],
+      "stand": [
+        0.15,
+        0.39,
+        0.0
+      ],
+      "axle_front": [
+        0.0,
+        -0.54,
+        0.31
+      ],
+      "axle_rear": [
+        0.0,
+        0.47,
+        0.31
+      ],
+      "seat": [
+        0.0,
+        0.19,
+        0.735
+      ],
+      "passenger": [
+        0.0,
+        0.46,
+        0.675
+      ],
+      "helmet": [
+        0.0,
+        -0.57,
+        0.7
+      ]
+    }
+  },
+  "ebike": {
+    "name": "Xe đạp điện",
+    "group": "Xe đạp",
+    "collection": "EV.Vehicle.ebike",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.328,
+        -0.776228,
+        -0.0
+      ],
+      [
+        0.328,
+        0.752549,
+        1.21
+      ]
+    ],
+    "components": [
+      "frame",
+      "battery",
+      "wheel_front",
+      "wheel_rear",
+      "handlebar",
+      "seat",
+      "basket",
+      "stand"
+    ],
+    "interactions": [
+      "ride",
+      "park",
+      "charge"
+    ],
+    "anchors": {
+      "grip_right": [
+        -0.24,
+        -0.28,
+        0.97
+      ],
+      "grip_left": [
+        0.24,
+        -0.28,
+        0.97
+      ],
+      "basket": [
+        0.0,
+        -0.6,
+        0.68
+      ],
+      "foot_left": [
+        0.13,
+        -0.1234,
+        0.231
+      ],
+      "foot_right": [
+        -0.13,
+        0.0834,
+        0.271
+      ],
+      "stand": [
+        0.15,
+        0.33,
+        0.0
+      ],
+      "axle_front": [
+        0.0,
+        -0.55,
+        0.225
+      ],
+      "axle_rear": [
+        0.0,
+        0.48,
+        0.225
+      ],
+      "seat": [
+        0.0,
+        0.2,
+        0.697
+      ],
+      "passenger": [
+        0.0,
+        0.5,
+        0.597
+      ],
+      "helmet": [
+        0.0,
+        -0.6,
+        0.69
+      ]
+    }
+  },
+  "cyclo": {
+    "name": "Xích lô",
+    "group": "Xe đạp",
+    "collection": "EV.Vehicle.cyclo",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.505,
+        -0.774016,
+        0.0
+      ],
+      [
+        0.505,
+        1.12,
+        1.591
+      ]
+    ],
+    "components": [
+      "passenger_seat",
+      "canopy",
+      "wheel_left",
+      "wheel_right",
+      "wheel_rear",
+      "saddle",
+      "pedals"
+    ],
+    "interactions": [
+      "ride",
+      "sit",
+      "pick_up"
+    ],
+    "anchors": {
+      "foot_left": [
+        0.13,
+        0.279,
+        0.321
+      ],
+      "foot_right": [
+        -0.13,
+        0.561,
+        0.361
+      ],
+      "axle_front": [
+        0.0,
+        -0.36,
+        0.3
+      ],
+      "axle_rear": [
+        0.0,
+        0.82,
+        0.3
+      ],
+      "seat": [
+        0.0,
+        0.62,
+        0.82
+      ],
+      "passenger": [
+        0.0,
+        -0.1,
+        0.535
+      ],
+      "grip_left": [
+        0.28,
+        0.28,
+        0.99
+      ],
+      "grip_right": [
+        -0.28,
+        0.28,
+        0.99
+      ]
+    }
+  },
+  "taxi": {
+    "name": "Taxi",
+    "group": "Ô tô",
+    "collection": "EV.Vehicle.taxi",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.945,
+        -1.965,
+        -0.06
+      ],
+      [
+        0.945,
+        1.96,
+        1.595
+      ]
+    ],
+    "components": [
+      "body",
+      "cabin",
+      "roof_sign",
+      "wheels",
+      "lights",
+      "doors"
+    ],
+    "interactions": [
+      "book",
+      "stop",
+      "ride"
+    ],
+    "anchors": {
+      "axle_front": [
+        0.0,
+        -1.2,
+        0.3
+      ],
+      "axle_rear": [
+        0.0,
+        1.18,
+        0.3
+      ],
+      "door_driver": [
+        0.85,
+        -0.2,
+        0.0
+      ],
+      "door_passenger": [
+        -0.85,
+        0.6,
+        0.0
+      ],
+      "seat": [
+        0.36,
+        -0.1,
+        0.56
+      ]
+    }
+  },
+  "bus": {
+    "name": "Xe buýt",
+    "group": "Ô tô",
+    "collection": "EV.Vehicle.bus",
+    "mount": "floor",
+    "bounds": [
+      [
+        -1.255,
+        -3.43,
+        -0.06
+      ],
+      [
+        1.255,
+        3.295,
+        2.73
+      ]
+    ],
+    "components": [
+      "body",
+      "windows",
+      "doors",
+      "route_sign",
+      "wheels",
+      "lights"
+    ],
+    "interactions": [
+      "wait",
+      "board",
+      "get_off"
+    ],
+    "anchors": {
+      "axle_front": [
+        0.0,
+        -1.37,
+        0.4
+      ],
+      "axle_rear": [
+        0.0,
+        2.0,
+        0.4
+      ],
+      "door_front": [
+        -1.13,
+        -2.35,
+        0.0
+      ],
+      "door_rear": [
+        -1.13,
+        0.62,
+        0.0
+      ],
+      "seat": [
+        0.6,
+        -2.5,
+        1.0
+      ]
+    }
+  },
+  "truck": {
+    "name": "Xe tải nhỏ",
+    "group": "Ô tô",
+    "collection": "EV.Vehicle.truck",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.95,
+        -2.072,
+        -0.06
+      ],
+      [
+        0.95,
+        2.235,
+        1.725
+      ]
+    ],
+    "components": [
+      "cab",
+      "cargo_bed",
+      "wheels",
+      "lights",
+      "crates"
+    ],
+    "interactions": [
+      "load",
+      "deliver",
+      "park"
+    ],
+    "anchors": {
+      "axle_front": [
+        0.0,
+        -1.36,
+        0.29
+      ],
+      "axle_rear": [
+        0.0,
+        1.3,
+        0.29
+      ],
+      "cargo": [
+        0.0,
+        0.78,
+        0.62
+      ],
+      "seat": [
+        0.36,
+        -1.1,
+        0.72
+      ]
+    }
+  },
+  "ba_gac": {
+    "name": "Xe ba gác",
+    "group": "Xe máy",
+    "collection": "EV.Vehicle.ba_gac",
+    "mount": "floor",
+    "bounds": [
+      [
+        -0.715,
+        -1.483772,
+        -0.0
+      ],
+      [
+        0.715,
+        1.425,
+        1.2
+      ]
+    ],
+    "components": [
+      "front_body",
+      "cargo_bed",
+      "wheel_front",
+      "wheel_left",
+      "wheel_right",
+      "handlebar",
+      "seat"
+    ],
+    "interactions": [
+      "load",
+      "deliver",
+      "park"
+    ],
+    "anchors": {
+      "grip_right": [
+        -0.29,
+        -0.9,
+        0.96
+      ],
+      "grip_left": [
+        0.29,
+        -0.9,
+        0.96
+      ],
+      "axle_front": [
+        0.0,
+        -1.2,
+        0.27
+      ],
+      "axle_rear": [
+        0.0,
+        0.72,
+        0.27
+      ],
+      "seat": [
+        0.0,
+        -0.34,
+        0.71
+      ],
+      "foot_left": [
+        0.19,
+        -0.8,
+        0.307
+      ],
+      "foot_right": [
+        -0.19,
+        -0.8,
+        0.307
+      ],
+      "cargo": [
+        0.0,
+        0.66,
+        0.53
+      ]
+    }
+  },
+  "helmet": {
+    "name": "Nón bảo hiểm",
+    "group": "Phụ kiện",
+    "collection": "EV.Vehicle.helmet",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.150993,
+        -0.201804,
+        0.0
+      ],
+      [
+        0.150993,
+        0.1395,
+        0.188943
+      ]
+    ],
+    "components": [
+      "shell",
+      "visor",
+      "strap"
+    ],
+    "interactions": [
+      "wear",
+      "take_off",
+      "hang"
+    ],
+    "anchors": {
+      "head": [
+        0.0,
+        0.0,
+        0.02
+      ]
+    }
+  },
+  "helmet_green": {
+    "name": "Nón xe ôm công nghệ",
+    "group": "Phụ kiện",
+    "collection": "EV.Vehicle.helmet_green",
+    "mount": "surface",
+    "bounds": [
+      [
+        -0.150993,
+        -0.201804,
+        0.0
+      ],
+      [
+        0.150993,
+        0.1395,
+        0.188943
+      ]
+    ],
+    "components": [
+      "shell",
+      "visor",
+      "strap"
+    ],
+    "interactions": [
+      "wear",
+      "take_off",
+      "give"
+    ],
+    "anchors": {
+      "head": [
+        0.0,
+        0.0,
+        0.02
+      ]
+    }
+  }
+}
