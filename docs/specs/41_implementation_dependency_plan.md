@@ -114,3 +114,6 @@ Reviewed lesson files, vocabulary, TTS, runtime and publication gates stay separ
 ADR-023 joins the offline cast and syllabus to proposed reusable film sets.
 Studio derives task briefs, prop changes and solo scale checks from existing
 sources. Production dressing and review remain open. App gates are unchanged.
+
+Phase 17 uses ADR-024 for a linked offline street library, temporary
+frontages and two scale views. Keep the lesson, app and release gates intact.

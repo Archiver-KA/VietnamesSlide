@@ -1,5 +1,7 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Giai đoạn 17 · Góc phố Sài Gòn](STREET.md) có 35 module, ba ô mặt tiền thay được và sáu mốc gắn cây.
+
 [Easy Viet Studio · Bàn giao phim trường](../curriculum/STUDIO.md) chỉ cách tra một phiên, tái sử dụng vật phẩm và xuất lô thử Blender.
 
 [Giai đoạn 16 · Tư thế ngồi](SEATED.md) dựng hàng loạt 11 nhân vật với bốn động tác theo kích thước bàn ghế và vị trí đạo cụ.
