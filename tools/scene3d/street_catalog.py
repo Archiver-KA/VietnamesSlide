@@ -9,12 +9,21 @@ from room_scenes import save
 from shapes import Model
 
 
-def catalogue(folder, scene, groups, inventory):
-    columns = 7
+def catalogue(
+    folder,
+    scene,
+    groups,
+    inventory,
+    *,
+    columns=7,
+    title="Hạ tầng",
+    library="street-library",
+    pitch=28,
+    tile=232,
+):
     rows = (len(groups) + columns - 1) // columns
-    tile = 232
-    scene.name = "Easy Viet • Hạ tầng"
-    view(scene, columns, columns * tile, rows * tile, pitch=28, yaw=25)
+    scene.name = "Easy Viet • " + title
+    view(scene, columns, columns * tile, rows * tile, pitch=pitch, yaw=25)
     rotation = scene.camera.rotation_euler.to_matrix()
     for i, (key, g) in enumerate(groups.items()):
         scene.collection.children.unlink(g)
@@ -44,4 +53,4 @@ def catalogue(folder, scene, groups, inventory):
                 item.save(path)
                 bpy.ops.ed.lib_id_load_custom_preview(filepath=str(path))
                 path.unlink()
-    save(folder, "street-library", scene)
+    save(folder, library, scene)

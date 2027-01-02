@@ -117,3 +117,7 @@ sources. Production dressing and review remain open. App gates are unchanged.
 
 Phase 17 uses ADR-024 for a linked offline street library, temporary
 frontages and two scale views. Keep the lesson, app and release gates intact.
+
+Phase 18 uses ADR-025 to link a metric vegetation library at the six
+street sockets. Review both static shots before dressing the pavement.
+The offline catalogue leaves lesson content and application gates unchanged.

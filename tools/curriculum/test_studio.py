@@ -63,6 +63,11 @@ class StudioTest(unittest.TestCase):
         self.assertEqual(find("EV.Street.bed")["mount"], "walk")
         with self.assertRaises(ValueError):
             find("EV.Street.missing")
+        plant = find("EV.Flora.me_1")
+        self.assertEqual(plant["mount"], "soil")
+        self.assertTrue(plant["library"].endswith("/flora-library.blend"))
+        with self.assertRaises(ValueError):
+            find("EV.Flora.missing")
         self.assertIn("cafe", find("prop_chair")["stages"])
         self.assertIn("scene_cafe_counter", find("cafe")["scenes"])
         self.assertEqual(len(find("scene_sg_sidewalk_cafe")["lessons"]), 2)

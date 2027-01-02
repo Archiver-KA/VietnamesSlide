@@ -1,0 +1,46 @@
+{
+  "me": {
+    "name":"Cây me", "use":"Vỉa hè, sân trường", "cue":"Lá kép nhỏ, quả nâu cong",
+    "variants":[["Tán gọn",3.3,0.36,0.86],["Tán xòe",5.8,0.48,1.18],["Trĩu quả",4.4,0.42,1.02]]
+  },
+  "bang": {
+    "name":"Cây bàng", "use":"Sân trường, đường ven biển", "cue":"Tán ngang nhiều tầng, lá rộng",
+    "variants":[["Lá non",3.35,0.38,0.87],["Bóng mát",5.2,0.44,1.12],["Mùa thay lá",4.6,0.42,0.94]]
+  },
+  "phuong": {
+    "name":"Cây phượng", "use":"Sân trường, góc phố", "cue":"Cành vươn ngang, chùm hoa đỏ cam",
+    "variants":[["Đầu hè",3.85,0.42,0.85],["Nở rộ",4.7,0.49,1.18],["Tán xanh",5.9,0.52,1.03]]
+  },
+  "sua": {
+    "name":"Cây hoa sữa", "use":"Phố Hà Nội, công viên", "cue":"Lá mọc vòng, chùm hoa trắng ngà",
+    "variants":[["Cây non",3.3,0.23,0.8],["Chớm hoa",4.85,0.27,1.03],["Đang mùa hoa",5.35,0.31,1.16]]
+  },
+  "giay": {
+    "name":"Hoa giấy", "use":"Hiên nhà, phố Hội, bồn cây", "cue":"Cành mảnh, từng chùm lá bắc rực màu",
+    "variants":[["Hồng sen",1.58,0.48,1.12],["Cam san hô",1.22,0.54,0.9],["Trắng hồng",2.15,0.38,1.23]]
+  },
+  "chuoi": {
+    "name":"Cây chuối", "use":"Vườn nhà, bờ kênh", "cue":"Tàu lá rộng, bẹ ôm thân, hoa chuối",
+    "variants":[["Cây con",1.62,0.62,0.83],["Trổ buồng",3.12,0.52,1],["Bụi chuối",3.54,0.56,1.17]]
+  },
+  "dua": {
+    "name":"Cây dừa", "use":"Bến sông, bờ biển", "cue":"Thân đốt, tàu lá lông chim, buồng dừa",
+    "variants":[["Dừa xiêm",3.84,0.45,0.86],["Thân nghiêng",6.48,0.38,1],["Dừa cao",7.85,0.34,1.18]]
+  },
+  "tre": {
+    "name":"Khóm tre", "use":"Hàng rào, lối vào làng", "cue":"Thân rỗng chia đốt, lá thon dài",
+    "variants":[["Tre trúc",2.78,0.17,0.88],["Tre xanh",4.38,0.24,1],["Lũy tre",5.56,0.29,1.23]]
+  },
+  "trau_ba": {
+    "name":"Trầu bà", "use":"Quầy hàng, bàn học, ban công", "cue":"Phiến lá hình tim",
+    "variants":[["Xanh ngọc",0.47,0.72,0.8],["Vàng chanh",0.67,0.7,1.05],["Bụi rậm",0.84,0.79,1.26]]
+  },
+  "mai": {
+    "name":"Mai vàng", "use":"Tết, sân nhà miền Nam", "cue":"Cành uốn, hoa vàng năm cánh",
+    "variants":[["Hé nụ",1.42,0.39,0.8],["Khai xuân",1.95,0.51,1.14],["Lộc mới",2.48,0.45,1.05]]
+  },
+  "dao": {
+    "name":"Hoa đào", "use":"Tết, vườn miền Bắc", "cue":"Hoa hồng mọc dọc cành",
+    "variants":[["Đào phai",1.48,0.46,0.84],["Đào bích",1.9,0.38,1.08],["Đào thế",2.25,0.53,1.16]]
+  }
+}

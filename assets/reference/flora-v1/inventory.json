@@ -1,0 +1,728 @@
+{
+  "me_1": {
+    "name": "Cây me",
+    "species": "me",
+    "variant": "Tán gọn",
+    "cue": "Lá kép nhỏ, quả nâu cong",
+    "use": "Vỉa hè, sân trường",
+    "heightM": 3.3,
+    "collection": "EV.Flora.me_1",
+    "bounds": [
+      [
+        -1.2148,
+        -1.14283,
+        0.0
+      ],
+      [
+        1.3454,
+        1.32463,
+        3.3
+      ]
+    ],
+    "mount": "soil"
+  },
+  "me_2": {
+    "name": "Cây me",
+    "species": "me",
+    "variant": "Tán xòe",
+    "cue": "Lá kép nhỏ, quả nâu cong",
+    "use": "Vỉa hè, sân trường",
+    "heightM": 5.8,
+    "collection": "EV.Flora.me_2",
+    "bounds": [
+      [
+        -2.3712,
+        -2.54528,
+        0.0
+      ],
+      [
+        3.01182,
+        2.548,
+        5.8
+      ]
+    ],
+    "mount": "soil"
+  },
+  "me_3": {
+    "name": "Cây me",
+    "species": "me",
+    "variant": "Trĩu quả",
+    "cue": "Lá kép nhỏ, quả nâu cong",
+    "use": "Vỉa hè, sân trường",
+    "heightM": 4.4,
+    "collection": "EV.Flora.me_3",
+    "bounds": [
+      [
+        -1.84588,
+        -2.05087,
+        0.0
+      ],
+      [
+        1.93798,
+        1.87922,
+        4.4
+      ]
+    ],
+    "mount": "soil"
+  },
+  "bang_1": {
+    "name": "Cây bàng",
+    "species": "bang",
+    "variant": "Lá non",
+    "cue": "Tán ngang nhiều tầng, lá rộng",
+    "use": "Sân trường, đường ven biển",
+    "heightM": 3.35,
+    "collection": "EV.Flora.bang_1",
+    "bounds": [
+      [
+        -1.35283,
+        -1.33229,
+        0.0
+      ],
+      [
+        1.4615,
+        1.33364,
+        3.35
+      ]
+    ],
+    "mount": "soil"
+  },
+  "bang_2": {
+    "name": "Cây bàng",
+    "species": "bang",
+    "variant": "Bóng mát",
+    "cue": "Tán ngang nhiều tầng, lá rộng",
+    "use": "Sân trường, đường ven biển",
+    "heightM": 5.2,
+    "collection": "EV.Flora.bang_2",
+    "bounds": [
+      [
+        -2.65281,
+        -2.58375,
+        0.0
+      ],
+      [
+        2.7916,
+        2.65631,
+        5.2
+      ]
+    ],
+    "mount": "soil"
+  },
+  "bang_3": {
+    "name": "Cây bàng",
+    "species": "bang",
+    "variant": "Mùa thay lá",
+    "cue": "Tán ngang nhiều tầng, lá rộng",
+    "use": "Sân trường, đường ven biển",
+    "heightM": 4.6,
+    "collection": "EV.Flora.bang_3",
+    "bounds": [
+      [
+        -2.00361,
+        -1.96763,
+        0.0
+      ],
+      [
+        2.16743,
+        2.01102,
+        4.6
+      ]
+    ],
+    "mount": "soil"
+  },
+  "phuong_1": {
+    "name": "Cây phượng",
+    "species": "phuong",
+    "variant": "Đầu hè",
+    "cue": "Cành vươn ngang, chùm hoa đỏ cam",
+    "use": "Sân trường, góc phố",
+    "heightM": 3.85,
+    "collection": "EV.Flora.phuong_1",
+    "bounds": [
+      [
+        -1.40161,
+        -1.7892,
+        0.0
+      ],
+      [
+        1.64228,
+        1.52361,
+        3.85
+      ]
+    ],
+    "mount": "soil"
+  },
+  "phuong_2": {
+    "name": "Cây phượng",
+    "species": "phuong",
+    "variant": "Nở rộ",
+    "cue": "Cành vươn ngang, chùm hoa đỏ cam",
+    "use": "Sân trường, góc phố",
+    "heightM": 4.7,
+    "collection": "EV.Flora.phuong_2",
+    "bounds": [
+      [
+        -2.23724,
+        -2.40048,
+        0.0
+      ],
+      [
+        2.65513,
+        2.36833,
+        4.7
+      ]
+    ],
+    "mount": "soil"
+  },
+  "phuong_3": {
+    "name": "Cây phượng",
+    "species": "phuong",
+    "variant": "Tán xanh",
+    "cue": "Cành vươn ngang, chùm hoa đỏ cam",
+    "use": "Sân trường, góc phố",
+    "heightM": 5.9,
+    "collection": "EV.Flora.phuong_3",
+    "bounds": [
+      [
+        -3.19301,
+        -3.54027,
+        0.0
+      ],
+      [
+        3.17391,
+        3.50764,
+        5.9
+      ]
+    ],
+    "mount": "soil"
+  },
+  "sua_1": {
+    "name": "Cây hoa sữa",
+    "species": "sua",
+    "variant": "Cây non",
+    "cue": "Lá mọc vòng, chùm hoa trắng ngà",
+    "use": "Phố Hà Nội, công viên",
+    "heightM": 3.3,
+    "collection": "EV.Flora.sua_1",
+    "bounds": [
+      [
+        -0.59897,
+        -0.75738,
+        0.0
+      ],
+      [
+        0.78743,
+        0.70951,
+        3.3
+      ]
+    ],
+    "mount": "soil"
+  },
+  "sua_2": {
+    "name": "Cây hoa sữa",
+    "species": "sua",
+    "variant": "Chớm hoa",
+    "cue": "Lá mọc vòng, chùm hoa trắng ngà",
+    "use": "Phố Hà Nội, công viên",
+    "heightM": 4.85,
+    "collection": "EV.Flora.sua_2",
+    "bounds": [
+      [
+        -0.94998,
+        -1.33925,
+        0.0
+      ],
+      [
+        1.43891,
+        1.24573,
+        4.85
+      ]
+    ],
+    "mount": "soil"
+  },
+  "sua_3": {
+    "name": "Cây hoa sữa",
+    "species": "sua",
+    "variant": "Đang mùa hoa",
+    "cue": "Lá mọc vòng, chùm hoa trắng ngà",
+    "use": "Phố Hà Nội, công viên",
+    "heightM": 5.35,
+    "collection": "EV.Flora.sua_3",
+    "bounds": [
+      [
+        -1.35124,
+        -1.79563,
+        0.0
+      ],
+      [
+        1.84129,
+        1.57043,
+        5.35
+      ]
+    ],
+    "mount": "soil"
+  },
+  "giay_1": {
+    "name": "Hoa giấy",
+    "species": "giay",
+    "variant": "Hồng sen",
+    "cue": "Cành mảnh, từng chùm lá bắc rực màu",
+    "use": "Hiên nhà, phố Hội, bồn cây",
+    "heightM": 1.58,
+    "collection": "EV.Flora.giay_1",
+    "bounds": [
+      [
+        -0.64501,
+        -0.8015,
+        0.0
+      ],
+      [
+        0.91938,
+        0.67445,
+        1.58
+      ]
+    ],
+    "mount": "soil"
+  },
+  "giay_2": {
+    "name": "Hoa giấy",
+    "species": "giay",
+    "variant": "Cam san hô",
+    "cue": "Cành mảnh, từng chùm lá bắc rực màu",
+    "use": "Hiên nhà, phố Hội, bồn cây",
+    "heightM": 1.22,
+    "collection": "EV.Flora.giay_2",
+    "bounds": [
+      [
+        -0.52728,
+        -0.65489,
+        0.0
+      ],
+      [
+        0.70538,
+        0.56727,
+        1.22
+      ]
+    ],
+    "mount": "soil"
+  },
+  "giay_3": {
+    "name": "Hoa giấy",
+    "species": "giay",
+    "variant": "Trắng hồng",
+    "cue": "Cành mảnh, từng chùm lá bắc rực màu",
+    "use": "Hiên nhà, phố Hội, bồn cây",
+    "heightM": 2.15,
+    "collection": "EV.Flora.giay_3",
+    "bounds": [
+      [
+        -0.84356,
+        -0.80183,
+        0.0
+      ],
+      [
+        1.02298,
+        0.8513,
+        2.15
+      ]
+    ],
+    "mount": "soil"
+  },
+  "chuoi_1": {
+    "name": "Cây chuối",
+    "species": "chuoi",
+    "variant": "Cây con",
+    "cue": "Tàu lá rộng, bẹ ôm thân, hoa chuối",
+    "use": "Vườn nhà, bờ kênh",
+    "heightM": 1.62,
+    "collection": "EV.Flora.chuoi_1",
+    "bounds": [
+      [
+        -1.0384,
+        -1.16427,
+        0.0
+      ],
+      [
+        1.24408,
+        0.99827,
+        1.62
+      ]
+    ],
+    "mount": "soil"
+  },
+  "chuoi_2": {
+    "name": "Cây chuối",
+    "species": "chuoi",
+    "variant": "Trổ buồng",
+    "cue": "Tàu lá rộng, bẹ ôm thân, hoa chuối",
+    "use": "Vườn nhà, bờ kênh",
+    "heightM": 3.12,
+    "collection": "EV.Flora.chuoi_2",
+    "bounds": [
+      [
+        -1.83703,
+        -1.76986,
+        0.0
+      ],
+      [
+        1.95302,
+        1.89204,
+        3.12
+      ]
+    ],
+    "mount": "soil"
+  },
+  "chuoi_3": {
+    "name": "Cây chuối",
+    "species": "chuoi",
+    "variant": "Bụi chuối",
+    "cue": "Tàu lá rộng, bẹ ôm thân, hoa chuối",
+    "use": "Vườn nhà, bờ kênh",
+    "heightM": 3.54,
+    "collection": "EV.Flora.chuoi_3",
+    "bounds": [
+      [
+        -2.23758,
+        -1.96649,
+        0.0
+      ],
+      [
+        2.20952,
+        2.29316,
+        3.54
+      ]
+    ],
+    "mount": "soil"
+  },
+  "dua_1": {
+    "name": "Cây dừa",
+    "species": "dua",
+    "variant": "Dừa xiêm",
+    "cue": "Thân đốt, tàu lá lông chim, buồng dừa",
+    "use": "Bến sông, bờ biển",
+    "heightM": 3.84,
+    "collection": "EV.Flora.dua_1",
+    "bounds": [
+      [
+        -1.30276,
+        -1.48129,
+        0.0
+      ],
+      [
+        1.68566,
+        1.35204,
+        3.84
+      ]
+    ],
+    "mount": "soil"
+  },
+  "dua_2": {
+    "name": "Cây dừa",
+    "species": "dua",
+    "variant": "Thân nghiêng",
+    "cue": "Thân đốt, tàu lá lông chim, buồng dừa",
+    "use": "Bến sông, bờ biển",
+    "heightM": 6.48,
+    "collection": "EV.Flora.dua_2",
+    "bounds": [
+      [
+        -1.01169,
+        -1.57528,
+        0.0
+      ],
+      [
+        3.34988,
+        2.6392,
+        6.48
+      ]
+    ],
+    "mount": "soil"
+  },
+  "dua_3": {
+    "name": "Cây dừa",
+    "species": "dua",
+    "variant": "Dừa cao",
+    "cue": "Thân đốt, tàu lá lông chim, buồng dừa",
+    "use": "Bến sông, bờ biển",
+    "heightM": 7.85,
+    "collection": "EV.Flora.dua_3",
+    "bounds": [
+      [
+        -1.75636,
+        -1.85133,
+        0.0
+      ],
+      [
+        2.87963,
+        2.63006,
+        7.85
+      ]
+    ],
+    "mount": "soil"
+  },
+  "tre_1": {
+    "name": "Khóm tre",
+    "species": "tre",
+    "variant": "Tre trúc",
+    "cue": "Thân rỗng chia đốt, lá thon dài",
+    "use": "Hàng rào, lối vào làng",
+    "heightM": 2.78,
+    "collection": "EV.Flora.tre_1",
+    "bounds": [
+      [
+        -0.60603,
+        -0.5846,
+        0.0
+      ],
+      [
+        0.61138,
+        0.60013,
+        2.78
+      ]
+    ],
+    "mount": "soil"
+  },
+  "tre_2": {
+    "name": "Khóm tre",
+    "species": "tre",
+    "variant": "Tre xanh",
+    "cue": "Thân rỗng chia đốt, lá thon dài",
+    "use": "Hàng rào, lối vào làng",
+    "heightM": 4.38,
+    "collection": "EV.Flora.tre_2",
+    "bounds": [
+      [
+        -1.12737,
+        -1.0005,
+        0.0
+      ],
+      [
+        1.1165,
+        1.10881,
+        4.38
+      ]
+    ],
+    "mount": "soil"
+  },
+  "tre_3": {
+    "name": "Khóm tre",
+    "species": "tre",
+    "variant": "Lũy tre",
+    "cue": "Thân rỗng chia đốt, lá thon dài",
+    "use": "Hàng rào, lối vào làng",
+    "heightM": 5.56,
+    "collection": "EV.Flora.tre_3",
+    "bounds": [
+      [
+        -1.80433,
+        -1.75523,
+        0.0
+      ],
+      [
+        1.59077,
+        1.51169,
+        5.56
+      ]
+    ],
+    "mount": "soil"
+  },
+  "trau_ba_1": {
+    "name": "Trầu bà",
+    "species": "trau_ba",
+    "variant": "Xanh ngọc",
+    "cue": "Phiến lá hình tim",
+    "use": "Quầy hàng, bàn học, ban công",
+    "heightM": 0.47,
+    "collection": "EV.Flora.trau_ba_1",
+    "bounds": [
+      [
+        -0.3096,
+        -0.335,
+        0.0
+      ],
+      [
+        0.35955,
+        0.28412,
+        0.47
+      ]
+    ],
+    "mount": "soil"
+  },
+  "trau_ba_2": {
+    "name": "Trầu bà",
+    "species": "trau_ba",
+    "variant": "Vàng chanh",
+    "cue": "Phiến lá hình tim",
+    "use": "Quầy hàng, bàn học, ban công",
+    "heightM": 0.67,
+    "collection": "EV.Flora.trau_ba_2",
+    "bounds": [
+      [
+        -0.45387,
+        -0.48361,
+        0.0
+      ],
+      [
+        0.51037,
+        0.42402,
+        0.67
+      ]
+    ],
+    "mount": "soil"
+  },
+  "trau_ba_3": {
+    "name": "Trầu bà",
+    "species": "trau_ba",
+    "variant": "Bụi rậm",
+    "cue": "Phiến lá hình tim",
+    "use": "Quầy hàng, bàn học, ban công",
+    "heightM": 0.84,
+    "collection": "EV.Flora.trau_ba_3",
+    "bounds": [
+      [
+        -0.61132,
+        -0.64667,
+        0.0
+      ],
+      [
+        0.67783,
+        0.5739,
+        0.84
+      ]
+    ],
+    "mount": "soil"
+  },
+  "mai_1": {
+    "name": "Mai vàng",
+    "species": "mai",
+    "variant": "Hé nụ",
+    "cue": "Cành uốn, hoa vàng năm cánh",
+    "use": "Tết, sân nhà miền Nam",
+    "heightM": 1.42,
+    "collection": "EV.Flora.mai_1",
+    "bounds": [
+      [
+        -0.39895,
+        -0.52258,
+        0.0
+      ],
+      [
+        0.63284,
+        0.43655,
+        1.42
+      ]
+    ],
+    "mount": "soil"
+  },
+  "mai_2": {
+    "name": "Mai vàng",
+    "species": "mai",
+    "variant": "Khai xuân",
+    "cue": "Cành uốn, hoa vàng năm cánh",
+    "use": "Tết, sân nhà miền Nam",
+    "heightM": 1.95,
+    "collection": "EV.Flora.mai_2",
+    "bounds": [
+      [
+        -0.72595,
+        -0.88888,
+        0.0
+      ],
+      [
+        1.08086,
+        0.77885,
+        1.95
+      ]
+    ],
+    "mount": "soil"
+  },
+  "mai_3": {
+    "name": "Mai vàng",
+    "species": "mai",
+    "variant": "Lộc mới",
+    "cue": "Cành uốn, hoa vàng năm cánh",
+    "use": "Tết, sân nhà miền Nam",
+    "heightM": 2.48,
+    "collection": "EV.Flora.mai_3",
+    "bounds": [
+      [
+        -0.93972,
+        -1.01024,
+        0.0
+      ],
+      [
+        1.22416,
+        0.94678,
+        2.48
+      ]
+    ],
+    "mount": "soil"
+  },
+  "dao_1": {
+    "name": "Hoa đào",
+    "species": "dao",
+    "variant": "Đào phai",
+    "cue": "Hoa hồng mọc dọc cành",
+    "use": "Tết, vườn miền Bắc",
+    "heightM": 1.48,
+    "collection": "EV.Flora.dao_1",
+    "bounds": [
+      [
+        -0.54703,
+        -0.61295,
+        0.0
+      ],
+      [
+        0.74662,
+        0.54981,
+        1.48
+      ]
+    ],
+    "mount": "soil"
+  },
+  "dao_2": {
+    "name": "Hoa đào",
+    "species": "dao",
+    "variant": "Đào bích",
+    "cue": "Hoa hồng mọc dọc cành",
+    "use": "Tết, vườn miền Bắc",
+    "heightM": 1.9,
+    "collection": "EV.Flora.dao_2",
+    "bounds": [
+      [
+        -0.62096,
+        -0.66817,
+        0.0
+      ],
+      [
+        0.89738,
+        0.64958,
+        1.9
+      ]
+    ],
+    "mount": "soil"
+  },
+  "dao_3": {
+    "name": "Hoa đào",
+    "species": "dao",
+    "variant": "Đào thế",
+    "cue": "Hoa hồng mọc dọc cành",
+    "use": "Tết, vườn miền Bắc",
+    "heightM": 2.25,
+    "collection": "EV.Flora.dao_3",
+    "bounds": [
+      [
+        -0.82311,
+        -1.00087,
+        0.0
+      ],
+      [
+        1.4658,
+        0.99453,
+        2.25
+      ]
+    ],
+    "mount": "soil"
+  }
+}

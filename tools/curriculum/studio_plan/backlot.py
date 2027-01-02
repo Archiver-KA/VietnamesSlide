@@ -108,14 +108,15 @@ def brief(plan, reports, query):
     """Return just one production task for a person, asset, set or lesson session."""
     uid, sep, sid = query.partition("/")
     if not sep:
-        if uid.startswith("EV.Street."):
-            inventory = read(REF / "street-v1/inventory.json")
-            key = uid.removeprefix("EV.Street.")
+        if uid.startswith(("EV.Street.", "EV.Flora.")):
+            _, family, key = uid.split(".", 2)
+            family = family.lower()
+            inventory = read(REF / f"{family}-v1/inventory.json")
             if key not in inventory:
-                raise ValueError(f"Unknown street asset: {uid}")
+                raise ValueError(f"Unknown {family} asset: {uid}")
             return {
                 **inventory[key],
-                "library": "assets/reference/street-v1/street-library.blend",
+                "library": f"assets/reference/{family}-v1/{family}-library.blend",
                 "unit": "m",
             }
         if uid in plan["parts"]:
