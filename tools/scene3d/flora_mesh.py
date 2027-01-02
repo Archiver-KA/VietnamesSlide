@@ -1,7 +1,11 @@
-"""Compact clay meshes. Build in plant-relative coordinates, then calibrate once in metres."""
+"""Soft clay plant meshes. Build in plant-relative units, then calibrate once in metres.
+
+Every primitive is closed, rounded and smooth shaded so foliage reads like the
+café tree and the eleven characters. There are no single-sided or pointed blades.
+"""
 
 from collections import defaultdict
-from math import cos, sin, tau
+from math import cos, pi, sin, tau
 from random import Random
 
 from mathutils import Vector
@@ -37,12 +41,33 @@ class Plant:
             polys.append(tuple(n + i for i in f))
             materials.append(colour)
 
-    def tube(self, points, radii, colour, n=7, role="Stem"):
+    def rings(self, role, c, verts, n):
+        f = [tuple(reversed(range(n))), tuple(range(len(verts) - n, len(verts)))]
+        for j in range(0, len(verts) - n, n):
+            for i in range(n):
+                a = j + i
+                b = j + (i + 1) % n
+                f.append((a, b, b + n, a + n))
+        self.patch(role, c, verts, f)
+
+    def tube(self, points, radii, colour, n=10, role="Stem"):
+        """A limb with domed ends. Control points are smoothed once."""
+        pts, rad = [points[0]], [radii[0]]
+        for j in range(len(points) - 1):
+            a, b = points[j], points[j + 1]
+            before = points[max(j - 1, 0)]
+            after = points[min(j + 2, len(points) - 1)]
+            pts.append((a + b) * 0.5625 - (before + after) * 0.0625)
+            rad.append((radii[j] + radii[j + 1]) / 2)
+            pts.append(b)
+            rad.append(radii[j + 1])
+        first = (pts[0] - pts[1]).normalized() * rad[0]
+        last = (pts[-1] - pts[-2]).normalized() * rad[-1]
+        pts = [pts[0] + first * 0.55] + pts + [pts[-1] + last * 0.55]
+        rad = [rad[0] * 0.6] + rad + [rad[-1] * 0.6]
         lines = []
-        for j, (pos, r) in enumerate(zip(points, radii, strict=True)):
-            normal = (
-                points[min(j + 1, len(points) - 1)] - points[max(j - 1, 0)]
-            ).normalized()
+        for j, (pos, r) in enumerate(zip(pts, rad, strict=True)):
+            normal = (pts[min(j + 1, len(pts) - 1)] - pts[max(j - 1, 0)]).normalized()
             if j == 0:
                 u, v = axes(normal)
             else:
@@ -54,67 +79,101 @@ class Plant:
             )
         self.rings(role, colour, lines, n)
 
-    def rings(self, role, c, verts, n):
-        f = [tuple(reversed(range(n))), tuple(range(len(verts) - n, len(verts)))]
-        for j in range(0, len(verts) - n, n):
-            for i in range(n):
-                a = j + i
-                b = j + (i + 1) % n
-                f.append((a, b, b + n, a + n))
-        self.patch(role, c, verts, f)
-
-    def oval(self, p, w, h, c, role="Canopy", n=8):
+    def oval(self, p, w, h, c, role="Canopy", n=16, axis=Z):
+        """A smooth ball, flattened or stretched along its axis."""
+        u, v = (Vector((1, 0, 0)), Vector((0, 1, 0))) if axis is Z else axes(axis)
+        rows = max(5, n // 2 + 1)
         verts = []
-        for z, t in [
-            (-0.965, 0.26),
-            (-0.59, 0.82),
-            (0, 1),
-            (0.59, 0.82),
-            (0.965, 0.26),
-        ]:
-            verts.extend(p + polar(i * tau / n, w * t, z * h) for i in range(n))
+        for j in range(rows):
+            t = (j / (rows - 1) - 0.5) * 0.93 * pi
+            verts.extend(
+                p
+                + (u * cos(i * tau / n) + v * sin(i * tau / n)) * (w * cos(t))
+                + axis.normalized() * (h * sin(t) / sin(0.465 * pi))
+                for i in range(n)
+            )
         self.rings(role, c, verts, n)
 
-    def leaf(self, p, ray, width, c, normal=Z, role="Leaves", heart=False):
-        # A slightly folded blade with a raised centre vein and a turned tip.
-        side = normal.cross(ray).normalized() * width
-        mid = ray.normalized().cross(side)
-        edge = p + ray * (0.26 if heart else 0.46)
-        pts = [p, edge - side, edge + mid * 0.26, edge + side, p + ray - mid * 0.28]
-        faces = [(0, 1, 2), (0, 2, 3), (1, 4, 2), (2, 4, 3)]
-        if heart:
-            pts.extend([p + side * 0.58 - ray * 0.18, p - side * 0.58 - ray * 0.18])
-            faces.extend([(0, 3, 5), (0, 6, 1)])
-        self.patch(role, c, pts, faces)
+    def pad(
+        self, p, ray, width, c, *, normal=Z, bend=0.18, thick=0.3, tip=0.5, role="Leaves", n=10, rows=7
+    ):
+        """A thick paddle leaf. `tip` places the widest point along the blade."""
+        length = ray.length
+        d = ray.normalized()
+        side = normal.cross(d)
+        side = (side if side.length > 1e-3 else d.orthogonal()).normalized()
+        up = d.cross(side)
+        verts = []
+        for j in range(rows):
+            t = 0.012 + 0.976 * j / (rows - 1)
+            # Blend two quarter ellipses at the widest point for a blunt end.
+            s = t / tip if t < tip else (1 - t) / (1 - tip)
+            w = width * max(0.1, (1 - (1 - s) ** 2) ** 0.5)
+            centre = p + d * (length * t) - up * (bend * length * t * t)
+            for i in range(n):
+                a = i * tau / n
+                # Dish the upper face so the centre vein catches the light.
+                x, y = cos(a), sin(a)
+                lift = y * thick * (1 - 0.35 * (1 - abs(x)) * (y > 0)) + 0.16 * x * x
+                verts.append(centre + side * (x * w) + up * (lift * w))
+        self.rings(role, c, verts, n)
 
-    def flower(self, p, r, c, count=5):
-        axis = polar(self.unit(0, tau), 1, self.unit(0.18, 1.3)).normalized()
-        u, v = axes(axis)
-        for i in range(count):
-            angle = i * tau / count
-            d = u * cos(angle) + v * sin(angle)
-            s = axis.cross(d) * r * 0.38
-            edge = p + d * r * 0.78 + axis * r * 0.28
-            self.patch(
-                "Bloom",
-                c,
-                [
-                    p,
-                    edge - s,
-                    p + d * r + axis * r * 0.21,
-                    edge + s,
-                    edge - axis * r * 0.18,
-                ],
-                [(0, 1, 4), (1, 2, 4), (2, 3, 4), (3, 0, 4)],
-            )
-        self.oval(
-            p + axis * r * 0.22,
-            r * 0.225,
-            r * 0.215,
-            "F8BB38" if c != "FFCE29" else "D6761D",
-            "Bloom",
-            5,
+    def heart(self, p, ray, width, c, vein):
+        """A cushioned heart with two round shoulders beside the stem."""
+        length = ray.length
+        d = ray.normalized()
+        side = Z.cross(d).normalized()
+        up = d.cross(side)
+        n = 28
+        verts = []
+        for scale, lift in ((0.55, -0.11), (0.9, -0.09), (1, 0), (0.9, 0.09), (0.5, 0.14)):
+            for i in range(n):
+                a = i * tau / n
+                x = 16 * sin(a) ** 3 / 16
+                y = (13 * cos(a) - 5 * cos(2 * a) - 2 * cos(3 * a) - cos(4 * a)) / 17
+                along = 0.36 - 0.56 * y
+                droop = 0.2 * along * abs(along) + 0.14 * x * x
+                verts.append(
+                    p
+                    + d * (length * (0.36 + (along - 0.36) * scale))
+                    + side * (width * x * scale)
+                    + up * (width * lift - length * droop * scale)
+                )
+        self.rings("Leaves", c, verts, n)
+        self.tube(
+            [
+                p + up * width * 0.1,
+                p + d * length * 0.36 + up * (width * 0.13 - length * 0.03),
+                p + d * length * 0.8 + up * (width * 0.06 - length * 0.15),
+            ],
+            [width * 0.06, width * 0.05, width * 0.02],
+            vein,
+            6,
+            "Veins",
         )
+
+    def flower(self, p, r, c, count=5, axis=None, heart="FFC247"):
+        """Round petals around a button centre."""
+        axis = (axis or polar(self.unit(0, tau), 1, self.unit(0.4, 1.4))).normalized()
+        u, v = axes(axis)
+        turn = self.unit(0, tau)
+        for i in range(count):
+            angle = turn + i * tau / count
+            d = u * cos(angle) + v * sin(angle)
+            self.pad(
+                p + d * r * 0.08,
+                d * r * 0.95 + axis * r * 0.3,
+                r * (0.43 if count > 3 else 0.56),
+                c,
+                normal=axis,
+                bend=0.05,
+                thick=0.38,
+                tip=0.6,
+                role="Bloom",
+                n=8,
+                rows=5,
+            )
+        self.oval(p + axis * r * 0.2, r * 0.27, r * 0.22, heart, "Bloom", 8, axis)
 
     def publish(self, g, height):
         points = [p for vertices, _, _ in self.data.values() for p in vertices]

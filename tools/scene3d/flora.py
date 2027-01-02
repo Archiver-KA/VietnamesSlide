@@ -38,7 +38,7 @@ def rows(config):
 
 def make(folder, config):
     scene = setup()
-    scene.view_settings.exposure = -0.78
+    scene.view_settings.exposure = -0.4
     groups = {}
     inventory = {}
     for uid, key, record, j, variant in rows(config):

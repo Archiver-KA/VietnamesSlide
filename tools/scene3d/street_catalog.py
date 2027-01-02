@@ -7,6 +7,24 @@ from PIL import Image
 from room_library import view
 from room_scenes import save
 from shapes import Model
+from studio import link, rgb
+
+
+def daylight(scene, rotation):
+    """Even, directional light. Area lamps would sit between the tiles."""
+    for light in [o for o in scene.objects if o.type == "LIGHT"]:
+        bpy.data.objects.remove(light, do_unlink=True)
+    for name, ray, power, color in [
+        ("key", (0.55, -0.62, -0.72), 3.1, "#FFE9CF"),
+        ("fill", (-0.8, -0.12, -0.6), 0.95, "#DDEEFF"),
+        ("rim", (-0.25, -0.5, 0.75), 0.9, "#FFF2D7"),
+    ]:
+        data = bpy.data.lights.new(name, "SUN")
+        data.energy, data.color, data.angle = power, rgb(color), 0.35
+        obj = link(scene.collection, name, data, (0, 0, 0))
+        obj.rotation_euler = (
+            (rotation @ Vector(ray)).to_track_quat("-Z", "Y").to_euler()
+        )
 
 
 def catalogue(
@@ -25,6 +43,7 @@ def catalogue(
     scene.name = "Easy Viet • " + title
     view(scene, columns, columns * tile, rows * tile, pitch=pitch, yaw=25)
     rotation = scene.camera.rotation_euler.to_matrix()
+    daylight(scene, rotation)
     for i, (key, g) in enumerate(groups.items()):
         scene.collection.children.unlink(g)
         low, high = map(Vector, inventory[key]["bounds"])
