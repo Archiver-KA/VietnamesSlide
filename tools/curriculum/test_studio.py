@@ -60,6 +60,9 @@ class StudioTest(unittest.TestCase):
 
         self.assertEqual(find("vy")["fit"]["actor"], "vy")
         self.assertEqual(find("chair")["collection"], "EV.Room.chair")
+        self.assertEqual(find("EV.Street.bed")["mount"], "walk")
+        with self.assertRaises(ValueError):
+            find("EV.Street.missing")
         self.assertIn("cafe", find("prop_chair")["stages"])
         self.assertIn("scene_cafe_counter", find("cafe")["scenes"])
         self.assertEqual(len(find("scene_sg_sidewalk_cafe")["lessons"]), 2)
